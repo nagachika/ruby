@@ -1,0 +1,1 @@
+ZJIT で使う Integer#downto の Ruby 実装を C 実装に合わせて、比較を < で行うようにしています。to が NaN の場合の挙動も C 実装と揃い、比較が nil を返した場合は ArgumentError を出すようにしています。 https://github.com/ruby/ruby/pull/19787
