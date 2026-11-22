@@ -1,0 +1,1 @@
+同じく、Refinements で定義されたモジュールのメソッドを、そのモジュールを include していないクラスに UnboundMethod#bind すると、元のクラスの refinement iclass がそのまま使われて super が元のクラスの祖先から探索されてしまう不具合を修正しています。レシーバのクラスの上に refine 対象モジュールの iclass を作り、その上に refinement iclass を作るようにしています。 [ruby-core:127650] [Bug #22614]
