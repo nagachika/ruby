@@ -1,0 +1,1 @@
+GitHub Actions の Windows ジョブで、MSVC 14.52 の STL が Clang 22 以上を要求するようになったのに単体の LLVM 20.1.8 の clang-cl が使われてコンパイルに失敗していたため、Visual Studio 同梱の clang-cl を優先して使うようにしています。
