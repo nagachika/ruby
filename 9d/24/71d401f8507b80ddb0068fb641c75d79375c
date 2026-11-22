@@ -1,0 +1,1 @@
+エンコーディング CESU-8 の left_adjust_char_head で、low surrogate の先頭バイトや2バイト目を指す位置では high surrogate まで戻らず、サロゲートペアの途中が文字の先頭として扱われる問題を修正しています。
