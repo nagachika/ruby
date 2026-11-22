@@ -1,0 +1,1 @@
+Regexp#to_s での部分コンパイルで $VERBOSE を false にしていたため、$VERBOSE に依存しない警告が Warning.warn に届いてしまい、そこで例外が起きると $VERBOSE が false のまま残る問題を修正しています。nil を設定してすべての警告を抑制するようにしています。
