@@ -1,0 +1,1 @@
+ext/.document で openssl のソースファイルの明示リストを openssl/*.c に置き換えています。新しいファイルがリストに漏れて OpenSSL::Provider と OpenSSL::HPKE のドキュメントが生成されていなかったため。
