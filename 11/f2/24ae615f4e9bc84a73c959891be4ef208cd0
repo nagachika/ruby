@@ -1,0 +1,1 @@
+rb_classext_t に has_struct_inline_field というメンバーを追加して、これが真の時には struct RClass を埋め込む slot に構造体のあとに 1つ VALUE を埋め込めるようにする inline field という機構を導入し、Struct と Data でこれを利用して __members__ という内部的インスタンス変数で管理していた属性名の配列や属性位置の検索テーブル、keyword_init オプションなどをこの inline field に TypedData 型オブジェクトとして持つようにしています。メンバーアクセスのたびにクラスのインスタンス変数の参照を不要にする最適化目的のようです。 https://github.com/ruby/ruby/pull/19907
