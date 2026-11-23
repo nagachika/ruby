@@ -1,0 +1,1 @@
+ZJIT で Regexp#to_s の戻り値が(再定義されていなければ)常に String で子クラスでもないことを StringExact として annotate しています。 https://github.com/ruby/ruby/pull/19869 https://github.com/Shopify/ruby/issues/1108
