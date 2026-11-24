@@ -1,0 +1,1 @@
+NEWS に標準添付ライブラリ shellwords 0.3.0 の変更内容として、Shellwords.split が行継続を取り除くようになったことを追記し、default gems のバージョンリストにもリリースへのリンクを追加しています。
