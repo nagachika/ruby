@@ -1,0 +1,1 @@
+doc/extension.rdoc で、RGenGC と write barrier のガイドとして挙げていたリンクがリンク切れになっていたため、その案内を削除しています。
