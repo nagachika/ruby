@@ -1,0 +1,1 @@
+Ractor::Port で初期化済みのポートに対して initialize や initialize_copy を再び呼べてしまう不具合を修正しています。Ractor::Port は shareable なため、受け取った Ractor が再初期化すると所有者が書き換わって元の所有者宛てのメッセージを横取りできてしまうもので、allocate を未定義にして Ractor::Port.new で確保から凍結までを一度に行うようにしています。
