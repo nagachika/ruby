@@ -1,0 +1,1 @@
+870224b29227d293cc724eb10adf3e543cb5a38c の続きで、標準添付ライブラリ shellwords の Shellwords.shellsplit の行継続の処理を整理しています。field_started フラグを廃止し、field が nil かどうかで単語が始まっているかを区別するようにして、ダブルクォート内の unescape も残す文字だけを捕捉する形に書き換えています。挙動の変更はありません。
