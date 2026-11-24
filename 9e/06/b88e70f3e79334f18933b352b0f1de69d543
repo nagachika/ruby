@@ -1,0 +1,1 @@
+41159be1d315b67137c846f27f1f41730c2e50ae の続きで、標準添付ライブラリ shellwords の Shellwords.shelljoin と Shellwords.join のドキュメントに、Shellwords.shellescape の Encoding considerations 節へのリンクを追加しています。
