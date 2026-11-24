@@ -1,0 +1,1 @@
+標準添付ライブラリ ipaddr で、IPAddr.new("::ffff:192.168.1.2%eth0").native のように IPv6 の zone ID 付きの IPv4-mapped アドレスを IPv4 に変換した結果に zone ID が残る不具合を修正しています。IPv4 では #hash に zone ID が含まれるため IPAddr.new("192.168.1.2") と == でも eql? にならなかったもので、変換時に zone ID を落とすようにしています。
