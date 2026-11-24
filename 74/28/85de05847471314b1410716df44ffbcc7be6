@@ -1,0 +1,1 @@
+rubyspec の Array#find_index と Array#rindex の offset: キーワード引数のテストは、Ruby 4.1 での新規追加された機能なので  ruby_version_is によるガードを追加しています。 [ruby-core:99380] [Feature #17056]
