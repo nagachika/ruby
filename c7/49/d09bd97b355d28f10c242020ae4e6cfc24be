@@ -1,0 +1,1 @@
+拡張ライブラリ openssl の OpenSSL::X509::Store#verify_callback で例外が握りつぶされて警告が出るだけだったのを、Fiber ローカルに状態を保存して呼び出し元に伝播させるようにしています。
