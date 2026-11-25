@@ -1,0 +1,1 @@
+Ractor shareable な MatchData のオフセットを複数の Ractor が同時に初めて参照すると、未初期化の値を読んでしまう race condition を修正しています。オフセットの配列の内容をセットしてから atomic にセットするようにしています。
