@@ -1,0 +1,1 @@
+e9ce844bbb4ffc0f28395c36b7cc84e038551dd2 の続きで、prism で TracePoint の :class と :end イベントを出す条件を、AST のノード種別から ISeq の種別の判定に置き換えています。
