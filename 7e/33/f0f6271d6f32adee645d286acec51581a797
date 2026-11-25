@@ -1,0 +1,1 @@
+標準添付ライブラリ prettyprint の gemspec で、gem に含めるファイルを lib 以下とライセンス・README のみに減らしています。
