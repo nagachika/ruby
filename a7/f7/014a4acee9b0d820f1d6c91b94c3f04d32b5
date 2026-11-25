@@ -1,0 +1,1 @@
+bundler でレガシーなインデックスからロックする際に選ばれたバージョンが Ruby や RubyGems の要求を満たすか確認するようにしています。満たさない場合は擬似依存として登録して再解決するようにしています。 https://github.com/ruby/rubygems/pull/10111
