@@ -1,0 +1,1 @@
+bundler で、Gemfile の評価中に require で gem が activate されてバージョンの衝突が起きた場合に、その旨をエラーメッセージで説明するようにしています。 https://github.com/ruby/rubygems/pull/10109
