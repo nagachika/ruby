@@ -1,0 +1,1 @@
+bundler の依存解決で、推移的依存の prerelease 版でしか解決できない場合に解決に失敗する不具合を修正しています。再試行の際に衝突の導出に現れる satisfier 側のパッケージも prerelease の許可対象にするようにしています。 https://github.com/ruby/rubygems/pull/10110
