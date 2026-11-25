@@ -1,0 +1,1 @@
+e10a8eea54c38f0326472d7266e9e81ecc7d7bf9 の続きで、Module#define_method で同じ定義の method entry が再利用される場合に、visibility が適用されず古い visibility とキャッシュが残るケースがあった不具合を修正しています。再利用する箇所で visibility を再適用するようにしています。
