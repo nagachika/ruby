@@ -1,0 +1,1 @@
+拡張ライブラリ openssl の OpenSSL::SSL::SSLContext#renegotiation_cb を呼ぶ info_callback が rb_protect() で保護されておらず、コールバックからの大域脱出で SSL_accept() などを途中脱出してしまう不具合を修正しています。
