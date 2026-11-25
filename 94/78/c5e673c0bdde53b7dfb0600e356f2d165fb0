@@ -1,0 +1,1 @@
+bundler の frozen インストールで、ロックファイルが content-addressed な行しか持たない gem がロックされていないプラットフォーム gem や ruby gem にフォールバックすると、チェックサムの検証なしにインストールされてしまう不具合を修正しています。チェックサムがない場合はエラーを出すようにしています。 https://github.com/ruby/rubygems/pull/10120
