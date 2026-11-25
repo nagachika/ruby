@@ -1,0 +1,1 @@
+prism から printf 形式で整形する pm_buffer_append_format() を削除しています。残っていた呼び出し元も置き換えています。
