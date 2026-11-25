@@ -1,0 +1,1 @@
+rubygems の Gem::RequestSet#sorted_requests で、解決済みの prerelease 版の依存が照合から外れて依存順序が失われる不具合を修正しています。 https://github.com/ruby/rubygems/pull/10100
