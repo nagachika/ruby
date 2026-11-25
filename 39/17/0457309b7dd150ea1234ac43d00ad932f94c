@@ -1,0 +1,1 @@
+bundler で、bundle install --prefer-local の際にプラットフォーム用の spec を補完するときもインストール済みの gem を優先するようにしています。 https://github.com/ruby/rubygems/pull/10108
