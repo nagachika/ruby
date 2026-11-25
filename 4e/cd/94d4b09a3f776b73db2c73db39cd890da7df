@@ -1,0 +1,1 @@
+Set#collect! と Set#flatten! で、一時的な Set がコピーの途中で GC に回収されて use-after-free になる可能性があった不具合を修正しています。RB_GC_GUARD() で参照を最適化から保護して GC の mark がされるようにしています。 [ruby-core:127687] [Bug #22631]
