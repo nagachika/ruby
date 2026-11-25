@@ -1,0 +1,1 @@
+9478c5e673c0bdde53b7dfb0600e356f2d165fb0 の続きで、bundler でチェックサム付きロックファイルの content-addressed な行の一部にダイジェストがない場合に、frozen インストールで検証なしにインストールできてしまう不具合を修正しています。ダイジェストのない行を空のエントリとして扱うようにしています。 https://github.com/ruby/rubygems/pull/10122
