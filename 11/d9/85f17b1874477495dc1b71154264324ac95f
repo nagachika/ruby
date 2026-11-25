@@ -1,0 +1,1 @@
+Set#initialize と Set#initialize_copy で frozen かどうかを確認しておらず、凍結済みの Set の中身を書き換えることができてしまう不具合を修正しています。
