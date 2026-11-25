@@ -1,0 +1,1 @@
+bundler の gem で URI と YAML シリアライザのエントリファイルを同梱するのをやめています。古い RubyGems では require が Bundler gem 内のファイルで解決されて別の Bundler gem が activate されてしまうためで、yaml_serializer を分割して Bundler 側は core を直接読むようにしています。 https://github.com/ruby/rubygems/pull/10113
