@@ -1,0 +1,1 @@
+prism で Float の文字列化を printf から自前の実装に置き換えています。Ruby の Float#to_s と同じ表記になるようにしています。
