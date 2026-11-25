@@ -1,0 +1,1 @@
+rubygems の YAML パーサで、複数のドキュメントを含む YAML ストリームを読むと後続のドキュメントまで最初のマッピングにマージされてしまう不具合を修正しています。 https://github.com/ruby/rubygems/pull/10088
