@@ -1,0 +1,1 @@
+prism の prism/buffer.c から未使用の関数 pm_buffer_prepend_string() を削除しています。
