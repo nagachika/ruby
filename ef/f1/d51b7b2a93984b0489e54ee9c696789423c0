@@ -1,0 +1,1 @@
+6481f4ea48697e3e594fa9b5793b40a736958276 の続きで、prism のバイト検索を libc の memchr() からベクトル化した自前実装の pm_memchr() に置き換えています。エンコーディングを考慮する版は pm_memchr_boundary() に分離しています。
