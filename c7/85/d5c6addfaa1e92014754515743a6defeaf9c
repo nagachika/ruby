@@ -1,0 +1,1 @@
+eca3208cedd79533d5407e59b58145c4c3500018 の続きで、bundler のテストに、Bundler と RubyGems が同じ vendored URI を共有することの回帰テストを追加しています。
