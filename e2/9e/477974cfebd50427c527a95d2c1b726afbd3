@@ -1,0 +1,1 @@
+ZJIT で、インライン化されたメソッドのキーワード引数の kw_bits が定数になる場合に、checkkeyword の分岐を畳み込めるようにしています。 https://github.com/ruby/ruby/pull/19859
