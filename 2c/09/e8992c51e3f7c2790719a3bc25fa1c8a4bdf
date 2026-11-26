@@ -1,0 +1,1 @@
+拡張ライブラリ zlib の Zlib::ZStream#avail_out= で負のサイズを渡せてしまったため、ArgumentError を投げるようにしています。
