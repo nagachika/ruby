@@ -1,0 +1,1 @@
+Enumerator#peek_values で、Fiber.yield で渡された配列でない値を常に配列として rb_ary_dup() に渡していたため、T_ARRAY 型オブジェクトでなければそのまま返すようにしています。 [ruby-core:127696] [Bug #22633]
