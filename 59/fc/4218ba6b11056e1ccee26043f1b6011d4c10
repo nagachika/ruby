@@ -1,0 +1,1 @@
+prism の pm_shebang_find で strlen(3) を使わないようにしています。
