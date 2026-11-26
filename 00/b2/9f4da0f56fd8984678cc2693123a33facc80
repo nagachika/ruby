@@ -1,0 +1,1 @@
+1ed05952d2a61dfa0a27123374ab3448e13098fa と同様に ZJIT でも String#<< でコードレンジが失われる fast path があったため、常に rb_str_buf_append() を呼ぶようにしています。
