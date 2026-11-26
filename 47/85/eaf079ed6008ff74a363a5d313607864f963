@@ -1,0 +1,1 @@
+prism の pm_serialize_parse_errors_format() で符号を維持するようにしています。
