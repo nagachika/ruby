@@ -1,0 +1,1 @@
+prism の scan_identifier_ascii で SWAR の借り換えと範囲外のポインタ演算を修正しています。
