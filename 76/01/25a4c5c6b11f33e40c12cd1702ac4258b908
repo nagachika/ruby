@@ -1,0 +1,1 @@
+GC で初期サイズより小さいヒープでも major GC が強制されることがあったため、その場合は強制しないようにしています。 https://github.com/ruby/ruby/pull/20110
