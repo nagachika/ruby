@@ -1,0 +1,1 @@
+String#scan と String#gsub で、検索中に例外が発生すると隠された MatchData が $~ に残っていたため、MatchData を隠すのは文字列が未設定の場合だけにしています。
