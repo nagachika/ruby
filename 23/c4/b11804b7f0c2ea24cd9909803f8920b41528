@@ -1,0 +1,1 @@
+prism でコマンドの do ブロックの後の shorthand 呼び出しを parse.y に合わせています。
