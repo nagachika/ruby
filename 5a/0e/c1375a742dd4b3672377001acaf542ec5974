@@ -1,0 +1,1 @@
+1ed05952d2a61dfa0a27123374ab3448e13098fa と 00b29f4da0f56fd8984678cc2693123a33facc80 の続きで、使われなくなった rb_jit_str_simple_append() を削除しています。
