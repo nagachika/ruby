@@ -1,0 +1,1 @@
+GitHub Actions の tarball-windows ワークフローで、不要になった MSYS2 のインストールをやめています。
