@@ -1,0 +1,1 @@
+prism で endless メソッド内の bare not の rescue 修飾子の優先順位を修正しています。
