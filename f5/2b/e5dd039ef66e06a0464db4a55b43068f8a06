@@ -1,0 +1,1 @@
+prism で endless def の not や in 式の昇格が必要な場合を認識するようにしています。
