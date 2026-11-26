@@ -1,0 +1,1 @@
+エンコーディング Big5 で Big5-UAO の判定ができていなかったのと、EUC-JP と Shift_JIS の left_adjust_char_head() で壊れた文字に対して負の長さを使って位置がずれていたのを修正しています。
