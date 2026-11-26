@@ -1,0 +1,1 @@
+702491276459137b70172a0bedb0ca25ffbf94da の続きで、File.open の "bom|" プレフィックスの除去と FMODE_SETENC_BY_BOM の判定を分離しています。
