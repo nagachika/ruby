@@ -1,0 +1,1 @@
+prism で return、break、next の後の呼び出しチェーンを修正しています。
