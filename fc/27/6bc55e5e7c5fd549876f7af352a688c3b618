@@ -1,0 +1,1 @@
+標準添付ライブラリとしての prism の Ripper 変換で、heredoc の dedent で空行を保持するようにしています。
