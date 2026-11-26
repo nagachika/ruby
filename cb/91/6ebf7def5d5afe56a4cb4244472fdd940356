@@ -1,0 +1,1 @@
+rubygems の gem 展開で umask を適用しておらず world-writable なディレクトリができる恐れがあったため、umask を適用し、展開先の検証もディレクトリ作成の前に行なうようにしています。 https://github.com/ruby/rubygems/pull/10128
