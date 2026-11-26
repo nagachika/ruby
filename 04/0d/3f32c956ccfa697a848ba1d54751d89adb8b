@@ -1,0 +1,1 @@
+String#tr に Hash を渡す形式で、Hash の壊れたエンコーディングのキーや値を検査していなかったため、ArgumentError を投げるようにしています。
