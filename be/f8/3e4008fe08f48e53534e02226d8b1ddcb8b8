@@ -1,0 +1,1 @@
+ZJIT で、yield (invokeblock) で呼ばれるブロック本体もメソッドと同様にインライン化できるようにしています。 https://github.com/ruby/ruby/pull/20137
