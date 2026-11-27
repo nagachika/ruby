@@ -1,0 +1,1 @@
+prism で、バッククォートのヒアドキュメントの xstring が # frozen_string_literal: true の下で static literal と見なされていた不具合を修正しています。XStringNode に変換する際に PM_NODE_FLAG_STATIC_LITERAL を外すようにしています。
