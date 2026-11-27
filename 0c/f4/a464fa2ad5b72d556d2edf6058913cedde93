@@ -1,0 +1,1 @@
+67320f5f171dabb5bf9be3ec53a4bad244430b30 の続きで、拡張ライブラリ zlib のテストで Encoding.default_internal が設定されているとテストの期待値が EUC-JP にならないため、EOF 前の read が返した文字列のエンコーディングと比較するようにしています。
