@@ -1,0 +1,1 @@
+IO の書き込みで、io_allocate_write_buffer() が必ず write_lock を作るため write_lock が nil の場合の分岐が到達不能となっていたので削除しています。
