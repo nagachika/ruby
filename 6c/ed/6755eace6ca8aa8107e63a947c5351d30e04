@@ -1,0 +1,1 @@
+8b1fb03edf04d07edbc18ef6d8bb3bf8798abe11 の続きで、Prism.parse_stream で shebang の探索を考慮せず、ruby を含む shebang 行より前の __END__ で読み込みを止めてしまう不具合を修正しています。shebang 探索中は __END__ を無視するようにしています。
