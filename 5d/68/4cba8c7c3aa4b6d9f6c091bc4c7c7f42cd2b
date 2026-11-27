@@ -1,0 +1,1 @@
+拡張ライブラリ zlib で、Zlib::GzipReader#each_line や #readlines に limit 0 を渡すと、何も消費しない gets(0) を呼び続けてメモリを食い潰してしまう不具合を修正しています。IO#each_line や IO#readlines と同様に ArgumentError を投げるようにしています。
