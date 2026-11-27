@@ -1,0 +1,1 @@
+Object Shapes の shape の rb_shape_t::edge_name メンバーを 64 ビットの ID から 32 ビットの rb_id_serial_t で持つようにして、構造体 rb_shape_t のサイズを 32 バイトから 24 バイトに縮小しています。
