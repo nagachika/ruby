@@ -1,0 +1,1 @@
+b367b54a09c13031064f40c75089b13f01541b02 の続きで、拡張ライブラリ zlib のエンコーディング変換のテストを TruffleRuby では pend にしています。TruffleRuby では Zlib::GzipReader のエンコーディング指定が無視されるためです。
