@@ -1,0 +1,1 @@
+拡張ライブラリ zlib で、辞書 ID が入力の末尾で終わる場合に Zlib::Inflate#add_dictionary した展開で Zlib::BufError になる不具合を修正しています。入力が残っているときだけ展開を再試行するようにしています。 https://github.com/ruby/zlib/pull/173
