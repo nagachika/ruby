@@ -1,0 +1,1 @@
+cb1811165e7e2eaac4cab34b1f4f96d8ca3492eb の続きで、GC の mmtk 実装利用時の解放処理で、T_SYMBOL を obj_free の呼び出しが不要な型に追加しています。
