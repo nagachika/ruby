@@ -1,0 +1,1 @@
+拡張ライブラリ coverage の Coverage.line_stub でファイルをコンパイルする際に、$VERBOSE が有効だとソース中のパーサ・コンパイラの警告が出てしまうので、コンパイル中だけ $VERBOSE を nil にして抑制するようにしています。 [ruby-core:126539] [Bug #22278]
