@@ -1,0 +1,1 @@
+prism で、改行のないファイル末尾の行にある shebang を見つけた場合に、shebang 行自体の "coding:bogus" がエンコーディングコメントとして解釈される不具合を修正しています。shebang に終端の改行がない場合は encoding_comment_start を NULL にするようにしています。
