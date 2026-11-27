@@ -1,0 +1,1 @@
+Marshal.load で、TYPE_UCLASS で指定されたクラスが Regexp でなくても TYPE_REGEXP がそのクラスでオブジェクトを確保してしまい、不正なバイナリを読み込むとクラスが String の T_REGEXP が作れてしまい異常終了する不具合を修正しています。Regexp とそのサブクラスのみを受け付けるようにしています。
