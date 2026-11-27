@@ -1,0 +1,1 @@
+String#slice! で途中や末尾を取り除いたときに coderange がクリアされず、ascii_only? や Hash のキー検索が壊れる不具合を修正しています。memmove(3) した時も coderange をクリアするようにしています。 [Bug #19739]
