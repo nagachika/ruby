@@ -1,0 +1,1 @@
+拡張ライブラリ zlib で、Zlib::GzipReader#each_line にブロックなしで渡した引数が Enumerator に引き継がれず、区切りや limit が既定値のまま回ってしまう不具合を修正しています。RETURN_ENUMERATOR() に引数を渡すようにしています。
