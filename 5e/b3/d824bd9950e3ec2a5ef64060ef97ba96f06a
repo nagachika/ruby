@@ -1,0 +1,1 @@
+標準添付ライブラリ uri で、RFC 2396 用の正規表現に他の繰り返しの内側の有界繰り返しがあって match cache が適用されず、URI.extract などがサイズの二乗時間になる問題を修正しています。有界繰り返しを省略可能なアトムの並びで書き下して Regexp.linear_time? が真になる正規表現になるようにしています。 https://github.com/ruby/uri/pull/271
