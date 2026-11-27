@@ -1,0 +1,1 @@
+40cfb2d18b802d0fe5cb0b9404fc383c52ffd248 の続きで、Zlib::Deflate#params の Z_BUF_ERROR の再試行で出力バッファが一杯になってブロックに yield するパスのテストを追加しています。
