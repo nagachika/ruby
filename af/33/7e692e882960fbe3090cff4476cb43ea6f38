@@ -1,0 +1,1 @@
+Encoding Emacs-Mule で、format("%c") が Integer#chr が拒否するコードポイントを受け付け、確保したバッファの外に書き込む不具合を修正しています。code_to_mbclen() が数える各バイトがすべて 0x80 以上であることを要求するようにしています。 [ruby-core:127368] [Bug #22516]
