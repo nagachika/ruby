@@ -1,0 +1,1 @@
+拡張ライブラリ zlib で、Zlib::GzipReader#gets(limit) がバッファ末尾のマルチバイト文字を途中で切ってしまう不具合を修正しています。不足分を読み足す際に、現在のバッファ長に不足バイト数を加えた長さを要求するようにしています。 https://github.com/ruby/zlib/issues/92
