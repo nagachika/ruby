@@ -1,0 +1,1 @@
+拡張ライブラリ zlib で、Zlib::GzipReader#read が outbuf に String 以外を渡されても型チェックせずに書き込んでいた不具合を修正しています。Check_Type() で String か確認するようにしています。
