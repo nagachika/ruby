@@ -1,0 +1,1 @@
+拡張ライブラリ zlib で、Zlib::GzipReader.zcat にオプションを渡すと ArgumentError になる不具合を修正しています。rb_funcallv_kw() でキーワード引数として GzipReader.new に引き渡すようにしています。
