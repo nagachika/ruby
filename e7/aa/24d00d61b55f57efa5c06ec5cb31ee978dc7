@@ -1,0 +1,1 @@
+27fed6224e16ffa3980c0596ac60aa8b17fe44d2 の続きで、shape の赤黒木のノードの値をポインタから shape ID に変えて、redblack_node_t を 24 バイトから 16 バイトに縮小しています。
