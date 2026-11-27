@@ -1,0 +1,1 @@
+e46acc6036450cc63d14d5049f2e8dc00c95ff89 の続きで、Zlib::GzipReader#read(nil, outbuf) で outbuf に結果が格納されず、展開結果とは別の String が返っていた不具合を修正しています。IO#read と同様に outbuf に格納して返すようにしています。
