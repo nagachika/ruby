@@ -1,0 +1,1 @@
+12cbef40817f89ddc28a5dbef119fb6eff990e88 の続きで、クラスの shape_id の更新が他の Ractor のフラグ書き込みと重なると shape_id が壊れて異常終了する可能性があった不具合を修正しています。rb_obj_flags_update_atomic() で atomic に更新するようにしています。
