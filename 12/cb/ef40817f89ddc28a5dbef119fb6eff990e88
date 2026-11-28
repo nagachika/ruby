@@ -1,0 +1,1 @@
+internal/object.h に、オブジェクトの struct RBasic::flags を CAS でアトミックに更新する rb_obj_flags_update_atomic() を追加しています。
