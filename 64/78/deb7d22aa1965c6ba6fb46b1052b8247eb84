@@ -1,0 +1,1 @@
+File.expand_path などで使う append_fspath() で、dirname のバッファが結果へのコピー中に GC で回収されて use-after-free になる可能性があった不具合を修正しています。RB_GC_GUARD() でコピーが終わるまで保持するようにしています。
