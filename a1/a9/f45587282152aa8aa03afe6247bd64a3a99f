@@ -1,0 +1,1 @@
+array.c から、transient heap のアサーション用だった RARRAY_PTR_IN_USE_FLAG と rb_ary_ptr_use_start()、rb_ary_ptr_use_end() を削除しています。transient heap は削除済みでフラグはどこからも参照されていなかったので、RARRAY_PTR_USE マクロは関数呼び出しなしに RARRAY_CONST_PTR で直接ポインタを得て RB_GC_GUARD() で配列を生存させる実装にし、公開シンボルの減少にあわせて RUBY_ABI_VERSION を 7 に上げています。
