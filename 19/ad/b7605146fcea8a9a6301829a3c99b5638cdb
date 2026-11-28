@@ -1,0 +1,1 @@
+拡張ライブラリ zlib のテスト test_gets_separator_modified_by_io の修正。 GC の mmtk 実装利用時は文字列が常に? embed されるため、区切り文字列 rs を replace してもポインタが変わらず "rs modified" の RuntimeError を発生させることができず、テストがときどき失敗していたので、rs を frozen 文字列の部分文字列として作ってオブジェクト外のバッファを共有する shared string にし、必ずポインタが変わるようにしています。
