@@ -1,0 +1,1 @@
+VM 命令 opt_getconstantpath のインラインキャッシュの定数パスを const_path.c と const_path.h で新規追加した構造体 rb_const_path_t で表すようにしています。セグメントは ID ではなく rb_id_serial_t で保持し、1 セグメントのパスはヒープに確保せずポインタにタグ付きで埋め込み、絶対参照は先頭の idNULL セグメントではなくフラグで表すようにしています。使用メモリの削減のための変更。
