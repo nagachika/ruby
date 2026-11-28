@@ -1,0 +1,1 @@
+begin...ensure の中の return でスタック調整を行なうかどうかと直接 return にするかの判断が別々の条件で行われていたため、VM スタックを捨てた状態で大域脱出でスタック巻き戻しが起きて argument stack underflow などの SyntaxError になったり、保留中のオペランドが失われて誤った結果になったりする不具合を修正しています。compile.c と prism_compile.c の両方で同じ判定 can_inline_return() を使うようにし、直接 return にしない場合はスタックを調整せずオペランドを残したまま throw するようにしています。 [ruby-core:127735] [Bug #22644]
