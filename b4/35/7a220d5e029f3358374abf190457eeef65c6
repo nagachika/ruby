@@ -1,0 +1,1 @@
+Ractor.select で他の Ractor が作った Ractor::Port を渡すと、ID が偶然一致して他の Ractor の Port 宛てのメッセージを受信できる可能性があった不具合を修正しています。作成した Ractor 以外からの select は Ractor::Error にしています。
