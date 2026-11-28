@@ -1,0 +1,1 @@
+rb_str_subseq() で、マルチバイト文字の途中で切り出した部分文字列にも coderange が VALID のままコピーされ、壊れた文字列なのに valid_encoding? が true になる不具合を修正しています。元の文字列が ENC_CODERANGE_7BIT でない場合は coderange をクリアするようにしています。
