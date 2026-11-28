@@ -1,0 +1,1 @@
+RubyVM::InstructionSequence.load_from_binary で、RubyVM::InstructionSequence.compile と同様に file と path を指定して __FILE__ や __dir__ を差し替えられるようにしています。 [ruby-core:102310] [Feature #17593]
