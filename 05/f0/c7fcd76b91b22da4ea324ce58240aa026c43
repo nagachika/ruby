@@ -1,0 +1,1 @@
+Ractor.make_shareable で、ルートのオブジェクトが子より先に shareable になると、他の Ractor がまだ shareable でない子を触る可能性があった不具合を修正しています。post-order で子から先に shareable にするようにしています。
