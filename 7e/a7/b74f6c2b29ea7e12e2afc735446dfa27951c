@@ -1,0 +1,1 @@
+e0373ae469ecbfe444bc9404760ae5ca7fbe2e28 の続きで、Windows 版の File.utime のテストで、末尾にスラッシュを付けた通常ファイルのパスに対して Errno::EINVAL を返す環境もあるため、Errno::ENOTDIR と Errno::EINVAL のどちらも受け入れるようにし、代わりにタイムスタンプが変わっていないことを確認するようにしています。
