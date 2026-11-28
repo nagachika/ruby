@@ -1,0 +1,1 @@
+515e5af0b1e9a2ae5a51bef51e108bf1bf4abb5b の続きで、rubyspec の String#bit_get の領域指定形式の spec を追加しています。 [ruby-dev:52251] [Feature #22483]
