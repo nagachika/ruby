@@ -1,0 +1,1 @@
+string.c で、String の bit 操作系メソッドの lsb_first: キーワード引数の検証に rb_bool_expected() を使うようにリファクタリングして、真偽値以外を渡したときの ArgumentError のメッセージを他の真偽値キーワードと同じ形式に揃えています。
