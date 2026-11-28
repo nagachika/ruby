@@ -1,0 +1,1 @@
+rubyspec の File.ctime のテストで Windows では File.ctime がファイルの作成時刻を返すのに合わせて比較対象の stat の時刻を作成時刻に変更しています。
