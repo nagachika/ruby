@@ -1,0 +1,1 @@
+Windows 版の Socket.getifaddrs で、GetAdaptersAddresses() を呼ぶ際のバッファを 15,000 バイトで先に確保するようにし、必要サイズが増えた場合は確保し直してリトライするようにしています。
