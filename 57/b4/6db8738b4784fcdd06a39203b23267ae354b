@@ -1,0 +1,1 @@
+fork(2) が使えない環境で、ractor.c の fork 後処理用の関数 shareable_p_requests_atfork() と ractor_reply_port_atfork() がどこからも呼ばれず unused function の警告が出ていたため、定義を HAVE_WORKING_FORK の preprocessor 分岐で囲むようにしています。
