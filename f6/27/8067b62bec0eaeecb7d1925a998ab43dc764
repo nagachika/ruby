@@ -1,0 +1,1 @@
+4535fe0d9f0d3297fe42752d89164e2421e50bc5 の続きで、shape.c の rb_shape_object_id_child_exists_p() で get_next_shape_internal() に ID ではなく rb_shape_tree.serial_object_id を渡すようにして、-Wshorten-64-to-32 の警告を修正しています。
