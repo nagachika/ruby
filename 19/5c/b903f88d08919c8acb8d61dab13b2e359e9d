@@ -1,0 +1,1 @@
+17eecca74a586156acebb8b06417f4df17cdedfc の続きで、test/ruby/test_iseq.rb で独自に定義していた COMPILERS 定数を削除し、tool/lib/core_assertions.rb に既にある COMPILE_METHODS を使うようにリファクタリングしています。
