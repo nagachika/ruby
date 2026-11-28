@@ -1,0 +1,1 @@
+拡張ライブラリ zlib のテストで、Zlib::GzipReader の external_encoding に UTF-8 を明示して、デフォルトの外部エンコーディングが UTF-8 でない環境でも文字境界のテストが失敗しないようにしています。
