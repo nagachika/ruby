@@ -1,0 +1,1 @@
+compile.c の compile_loop() と compile_ensure() で、コンパイルエラーが発生すると ensure_node_stack やループ用ラベルが復元されず、その後のコンパイルで無効なスタック領域を読んで異常終了する可能性があった不具合を修正しています。エラー時も状態を元に戻してから return するようにしています。 [ruby-core:127732] [Bug #22642]
