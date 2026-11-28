@@ -1,0 +1,1 @@
+Windows 版の File.utime で、GENERIC_WRITE でファイルを開いていたため、ACL でデータ書き込みが拒否されているとタイムスタンプの更新まで失敗していたのを、FILE_WRITE_ATTRIBUTES だけで開くようにして修正しています。
