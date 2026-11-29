@@ -1,0 +1,1 @@
+array.c の rb_get_values_at() で、Struct#values_at(0, 0..(2**63 - 2)) のように範囲外の大きな Range を渡すと、結果の長さの計算が整数オーバーフローして IndexError にならず空の配列が返ってしまう不具合を修正しています。
