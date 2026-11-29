@@ -1,0 +1,1 @@
+80343e1cf52997cbfcb0a279ee5c330cd630d029 の続きで、valgrind での誤検知を抑えるため、Fiber や M:N Threads のマシンスタックを valgrind に登録したり、GC の mark やヒープページの追加で未初期化メモリを定義済みとして扱うようにしたりしています。
