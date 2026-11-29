@@ -1,0 +1,1 @@
+a1a9f45587282152aa8aa03afe6247bd64a3a99f の続きで、internal/array.h に宣言だけ残っていた ARY_PTR_USING_P() を削除しています。
