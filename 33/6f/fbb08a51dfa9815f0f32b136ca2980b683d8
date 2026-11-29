@@ -1,0 +1,1 @@
+8c839cb259002299060d727e809112b250d16206 の続きで、GC の mmtk 実装で、オブジェクトを並列に解放できるかどうかを判定する obj_can_parallel_free_p() にも T_IMEMO の分類を追加し、imemo_env や imemo_tmpbuf などは並列に解放できるようにしています。
