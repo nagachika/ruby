@@ -1,0 +1,1 @@
+標準添付ライブラリ ipaddr に prefix 長とアドレスファミリからネットマスク文字列を生成するクラスメソッド IPAddr.netmask を追加しています。IPAddr.netmask(24, Socket::AF_INET) で "255.255.255.0" のような結果が得られます。
