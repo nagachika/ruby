@@ -1,0 +1,1 @@
+拡張ライブラリ json で、JSON.generate に rfc8785: true を指定したときに、キー変換で重複したキーが検出されても JSON::GeneratorError ではなく NoMethodError になっていた不具合を修正しています。 https://github.com/ruby/json/issues/1152
