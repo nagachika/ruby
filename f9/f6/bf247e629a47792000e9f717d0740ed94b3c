@@ -1,0 +1,1 @@
+a52c1f17fb2e2571e36e5dff9803187b4640cf64 の続きで、internal/io_buffer.h から DLL リンケージの指定が食い違う rb_cIOBuffer の重複した宣言を削除しています。
