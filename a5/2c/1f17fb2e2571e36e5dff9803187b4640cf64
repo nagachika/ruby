@@ -1,0 +1,1 @@
+internal/io_buffer.h と internal/scheduler.h では #pragma once という pragma を使って二重 #include を抑制するように書かれていましたが、従来の #ifndef + #define による include guard を追加しています。#pragma once は C 標準で保証されていないため。
