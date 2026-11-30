@@ -1,0 +1,1 @@
+MatchData#values_at で、終端の大きな範囲を渡したときに長さの計算が整数オーバーフローし、ArgumentError になっていた不具合を修正しています。本来の IndexError を発生させるようにしています。
