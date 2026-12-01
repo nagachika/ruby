@@ -1,0 +1,1 @@
+962e77fa11a79f20f92d6ebaf4da5128bb563bb7 の続きで、rb_iseq_constant_body の param.rest_start と param.post_start は他の値から計算できるためフィールドを削除し構造体サイズを 8 バイト削減しています。
