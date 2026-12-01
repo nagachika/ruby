@@ -1,0 +1,1 @@
+8f4baa331c34a5752c7d85496b6f9c2cf993c301 の続きで、shareable な MatchData に対して遅延生成した Regexp はどこにも格納されないため、shareable にせずそのまま返すようにしています。
