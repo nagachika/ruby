@@ -1,0 +1,1 @@
+f6be39f3ff71f93b82b4e7609bbac13c78da3c76 の続きで、ISeq の命令情報テーブルの実装を選ぶ VM_INSN_INFO_TABLE_IMPL マクロを削除し、Ruby 2.6 以降使われてきた succinct bitvector の実装だけにしてコード整理するリファクタリング。
