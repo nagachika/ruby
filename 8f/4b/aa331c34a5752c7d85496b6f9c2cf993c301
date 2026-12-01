@@ -1,0 +1,1 @@
+Ractor.make_shareable で MatchData の参照する Regexp がチェックされず shareable にならないままだったので、Regexp もチェック/置換するように修正しています。あわせて copy: true での Regexp の shallow copy と、shareable な MatchData での MatchData#regexp の遅延生成にも対応しています。
