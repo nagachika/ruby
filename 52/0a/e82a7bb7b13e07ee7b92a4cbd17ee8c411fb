@@ -1,0 +1,1 @@
+Hash#dup などで st_table のコピー中に entries の確保に失敗するとコピー元と entries を共有したままになり、use-after-free や double free の原因になっていたので、メモリ確保が成功してからヘッダ部分をコピーするように修正しています。
