@@ -1,0 +1,1 @@
+iseq.c の rb_iseq_memsize() で、constant body に埋め込まれている mark_bits まで二重に数えていたのを、ヒープに確保されている場合だけ数えるように修正しています。
