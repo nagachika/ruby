@@ -1,0 +1,1 @@
+955bf008d2045429fd38b5f25dfb3c736ccfb1e6 の続きで、ごく一部の builtin ISeq でしか使われない mandatory_only_iseq を rb_iseq_constant_body から rb_iseq_variable へ移し多くの ISeq で 8 バイト削減できるようにしています。
