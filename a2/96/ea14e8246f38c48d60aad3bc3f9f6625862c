@@ -1,0 +1,1 @@
+coverage が有効な時に RubyVM::InstructionSequence#to_binary を直接呼ぶテストが失敗していたのを、適宜 skip するように対応されているヘルパーメソッド iseq_to_binary 経由で呼ぶようにしています。
