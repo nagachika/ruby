@@ -1,0 +1,1 @@
+拡張ライブラリ socket で、Windows では connect timeout が効かず Winsock のタイムアウトまで待っていたのを、タイムアウト指定時は非ブロッキングで接続するように修正しています。 [ruby-core:113302] [Bug #19609]
