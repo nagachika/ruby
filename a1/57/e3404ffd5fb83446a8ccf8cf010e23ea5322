@@ -1,0 +1,1 @@
+Regexp.new の rdoc 用コメントで、引数に渡した Regexp の timeout はコピーされないという説明に修正しています。
