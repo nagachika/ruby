@@ -1,0 +1,1 @@
+282c7784a5d22250bd82f0f8e0267316aff5b21e の続きで、拡張ライブラリ openssl の x509store の verify_callback で Ruby コードを実行する前後に OpenSSL のエラーキューを退避・復元するようにしています。
