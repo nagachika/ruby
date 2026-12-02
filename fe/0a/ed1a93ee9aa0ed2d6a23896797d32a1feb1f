@@ -1,0 +1,1 @@
+460409f073592d938127bfb25a6049f8907cf4ef の続きで、vm_core.h の構造体 rb_iseq_constant_body の type を 1 バイトに縮めて詰め直し、構造体をちょうど 256 バイトにしています。
