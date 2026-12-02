@@ -1,0 +1,1 @@
+5a46b5904ce88da3fc13a3c63e110ae4706e5066 の続きで、拡張ライブラリ openssl の OpenSSL::KDF と OpenSSL::PKey で、GVL の再取得をまたいで OpenSSL のエラーキューを保持するようにしています。
