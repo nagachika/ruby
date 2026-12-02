@@ -1,0 +1,1 @@
+Windows で BasicSocket#sendmsg と BasicSocket#recvmsg が EINVAL で失敗していたのを、WSASend と WSARecv を使って実装するように対応しています。
