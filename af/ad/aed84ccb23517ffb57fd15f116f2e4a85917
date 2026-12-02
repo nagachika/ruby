@@ -1,0 +1,1 @@
+Enumerable#to_h の rdoc 用コメントのサンプルコードで Hash リテラルの Symbol キーの時の記法を新しいものに差し替えています。
