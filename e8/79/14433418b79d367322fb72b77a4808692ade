@@ -1,0 +1,1 @@
+拡張ライブラリ socket の Socket.getnameinfo で、短い AF_UNIX の sockaddr を渡すと未初期化のスタック領域がサービス名として返る可能性があったので sockaddr の後ろをゼロ埋めするように修正しています。
