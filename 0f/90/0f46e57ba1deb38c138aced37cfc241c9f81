@@ -1,0 +1,1 @@
+拡張ライブラリ openssl の OpenSSL::X509::Store#verify で、検証用に作った StoreContext が証明書チェーンの変換中に GC で回収されて use-after-free になる可能性があったので、RB_GC_GUARD() で変換が終わるまで保持するように修正しています。
