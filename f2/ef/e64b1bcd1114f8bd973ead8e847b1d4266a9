@@ -1,0 +1,1 @@
+configure の実行時に GNU の config.guess と config.sub をダウンロードしていたのをやめています。 [ruby-core:127677] [Feature #22628]
