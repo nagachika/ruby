@@ -1,0 +1,1 @@
+Thread::Queue#initialize で、初期値の要素を write barrier なしにコピーしていたため要素が GC で回収され得たのを、コピー後に rb_gc_writebarrier_remember() を呼ぶように修正しています。
