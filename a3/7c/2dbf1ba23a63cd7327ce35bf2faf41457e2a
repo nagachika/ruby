@@ -1,0 +1,1 @@
+prism の pm_parser_init() で、source が NULL で長さ 0 の memcpy(3) という未定義動作があったのを、長さが正のときだけコピーするように修正しています。
