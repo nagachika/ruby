@@ -1,0 +1,1 @@
+ZJIT で Array#[]= をインライン最適化していましたが、side-exit になることが多かったようで、インライン化はやめて C 関数 rb_ary_store() を呼ぶ HIR 命令 ArrayStore 命令を導入してこれを使うようにしています。 https://github.com/ruby/ruby/pull/19863
