@@ -1,0 +1,1 @@
+標準添付ライブラリ unicode_normalize の NFD 正規化で、チベット文字の母音記号のように分解すると結合文字になる文字が標準順序に並べ替えられなかったのを修正しています。 https://github.com/ruby/ruby/pull/22664
