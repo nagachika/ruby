@@ -1,0 +1,1 @@
+625a6874054ea19be8eaee3c724db9d9737d2b72 の続きで、拡張ライブラリ psych の !str マッピングで str の値が String でなければ TypeError を発生させるようにしています。
