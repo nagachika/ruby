@@ -1,0 +1,1 @@
+拡張ライブラリ openssl に、OpenSSL のエラーキューを退避・復元するユーティリティ関数 ossl_err_state_save() と ossl_err_state_restore() を追加しています。
