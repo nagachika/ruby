@@ -1,0 +1,1 @@
+sprintf.c で、type-limits 警告を抑えるため長さのオーバーフロー検査を ADD_OVERFLOW_LEN_P() で書き直しています。
