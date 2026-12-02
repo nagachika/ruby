@@ -1,0 +1,1 @@
+prism の正規表現 parser で、式埋め込みがネストした正規表現も static literal と判定され評価のたびに同じ Regexp が返っていたのを、parse.y と同じく毎回新しい Regexp を作るように修正しています。
