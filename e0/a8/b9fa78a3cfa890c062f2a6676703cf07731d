@@ -1,0 +1,1 @@
+f2efe64b1bcd1114f8bd973ead8e847b1d4266a9 の続きで、autoreconf で config.guess と config.sub が設置されなかった場合にだけ configure でダウンロードするようにしています。
