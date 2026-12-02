@@ -1,0 +1,1 @@
+re.c で、format-overflow 警告を抑えるため RBIMPL_ASSERT_OR_ASSUME() を追加しています。
