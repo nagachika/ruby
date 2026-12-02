@@ -1,0 +1,1 @@
+ZJIT で Kernel#hash の戻り値が Fixnum であるという型アノテーションを追加しています。 https://github.com/ruby/ruby/pull/20176
