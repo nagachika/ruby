@@ -1,0 +1,1 @@
+ee2d811ee046150125310dec09830dd9fbb4280a の続きで、rubyspec の UNIXSocket#recvfrom の [Bug #21702] 用の Windows 向けガードを外しています。
