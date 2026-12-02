@@ -1,0 +1,1 @@
+tool/lib/core_assertions.rb の assert_raise_kind_of で、test-unit gem には存在しない pass を呼んでいたのを assert(true) に置き換えています。
