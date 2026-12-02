@@ -1,0 +1,1 @@
+拡張ライブラリ socket の Socket.unpack_sockaddr_in で、短い文字列を渡すとバッファの範囲外を読み出す可能性があったので、sockaddr_in や sockaddr_in6 より短ければ ArgumentError を発生させるように修正しています。
