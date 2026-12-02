@@ -1,0 +1,1 @@
+IO.foreach などの open_args の処理で、#to_ary で変換された配列が GC で回収される可能性があったのを、RB_GC_GUARD() で保持するように修正しています。
