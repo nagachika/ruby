@@ -1,0 +1,1 @@
+拡張ライブラリ openssl で、OpenSSL::X509::StoreContext だけが残ると元の OpenSSL::X509::Store が GC で回収され解放済みメモリを参照する可能性があったのを、StoreContext が Store への参照を保持するように修正しています。
