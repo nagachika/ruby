@@ -1,0 +1,1 @@
+3960e5e7162ba9becf6bd81c2614d35ee8ee928f の続きで、拡張ライブラリ date の Date#marshal_load で受け付ける jd の上限を CM_PERIOD + 38 に緩めています。
