@@ -1,0 +1,1 @@
+51c7f9f989a97551723b651fdd1ebacd4ac0c1b5 の続きで、Enumerable#slice_before などでも内部情報を保持する T_IMEMO 型オブジェクトを RB_GC_GUARD() で保持するように修正しています。
