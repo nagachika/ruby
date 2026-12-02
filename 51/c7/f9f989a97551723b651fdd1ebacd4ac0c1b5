@@ -1,0 +1,1 @@
+Enumerable#minmax で内部情報を引き回すための T_IMEMO オブジェクトが GC で回収されて use-after-free になる可能性があったのを、RB_GC_GUARD() で保護するように修正しています。
