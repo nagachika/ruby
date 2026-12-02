@@ -1,0 +1,1 @@
+Windows の getifaddrs() で Socket::Ifaddr#netmask が常に nil だったのを、OnLinkPrefixLength からネットマスクを作って返すようにしています。
