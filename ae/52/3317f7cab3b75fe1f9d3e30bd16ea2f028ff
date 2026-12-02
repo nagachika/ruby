@@ -1,0 +1,1 @@
+ZJIT で String、Array、Hash のメソッド呼び出し命令処理を埋め込みかどうかによる shape の違いで分割して多相的に処理していましたが、slot への埋め込みをしているかどうかでも分かれてしまうので shape ID の違いの区別は不要なので分けないようにしています。 https://github.com/ruby/ruby/pull/20192
