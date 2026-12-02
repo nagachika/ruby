@@ -1,0 +1,1 @@
+a0b1a8686c958ee281c72040d2fe2d6210ff7c3c の続きで、prism の正規表現 parser で GCC の静的解析器が警告する NULL 参照の可能性を、前提を assert で明示して解消しています。
