@@ -1,0 +1,1 @@
+0545c2fd00ecfc79d01e5500104d70d3b6f657d9 の続きで、netmask の回帰テストを rubyspec から test/socket に移しています。
