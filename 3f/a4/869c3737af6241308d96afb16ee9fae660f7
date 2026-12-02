@@ -1,0 +1,1 @@
+ISeq の各命令に対応する AST の node_id を記録するかどうかを切り替える USE_ISEQ_NODE_ID フラグを vm_core.h から削除し、常に記録するようにしています。
