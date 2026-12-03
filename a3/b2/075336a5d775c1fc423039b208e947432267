@@ -1,0 +1,1 @@
+NEWS に、Windows で拡張ライブラリ etc の Etc.uname と Etc.nprocessors が正確な情報を返すようになったことを追記しています。
