@@ -1,0 +1,1 @@
+0126c5a8462724f7b8c631a44da00539bfccc22a の続きで、insns_info を構築する rb_iseq_insn_info_new() を iseq body を受け取る rb_iseq_insn_info_setup() に置き換え、構築した insns_info を iseq body に直接設定するようにしています。
