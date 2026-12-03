@@ -1,0 +1,1 @@
+rubygems の AtomicFileWriter のテストで、Windows で削除済みの一時ファイルが一覧に残らないよう、アサーションの前に一時ファイルを閉じるようにしています。
