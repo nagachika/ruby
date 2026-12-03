@@ -1,0 +1,1 @@
+NEWS に Windows では resolv が /etc/resolv.conf よりレジストリの DNS 設定を優先するようになったことを追記しています。
