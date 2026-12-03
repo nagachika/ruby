@@ -1,0 +1,1 @@
+ebc7d13b802b251d809b62626be409fb0e8eb63d の続きで、File.unlink の recursive: true の Windows 実装で、祖先と対象を排他ハンドルで開いたまま走査するようにし、走査中のディレクトリの差し替えを防ぐようにしています。
