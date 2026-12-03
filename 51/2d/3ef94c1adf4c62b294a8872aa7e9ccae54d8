@@ -1,0 +1,1 @@
+prism で Pratt parser のループを抜ける判定をノードの型ではなく reduction の kind で行うようにリファクタリングしています。
