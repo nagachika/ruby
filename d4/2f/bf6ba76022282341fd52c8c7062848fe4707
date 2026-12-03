@@ -1,0 +1,1 @@
+ZJIT で Array#[]= のインライン化で、frozen なレシーバに範囲外の負インデックスを代入するとインタプリタと異なる例外になっていたので、先に frozen のチェックを入れるように修正し、未使用になった HIR の ArrayAset 命令を削除しています。 https://github.com/ruby/ruby/pull/20320
