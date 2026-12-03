@@ -1,0 +1,1 @@
+Dir.rmdir に parents: と ignore_non_empty: オプションを追加し、空の親ディレクトリを連鎖的に削除できるようにしています。
