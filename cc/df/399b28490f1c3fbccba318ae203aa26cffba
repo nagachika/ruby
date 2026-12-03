@@ -1,0 +1,1 @@
+ZJIT でプロファイルする型情報から未使用の embedded フラグを削除しています。 https://github.com/ruby/ruby/pull/20316
