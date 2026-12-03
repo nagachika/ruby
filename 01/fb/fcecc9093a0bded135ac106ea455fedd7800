@@ -1,0 +1,1 @@
+512d3ef94c1adf4c62b294a8872aa7e9ccae54d8 の続きで prism で shareable_constant_value 下で implicit array を右辺に持つ定数代入が文として扱われず、後ろの and/or を受け付けて parse.y と優先順位が食い違っていたのを修正しています。
