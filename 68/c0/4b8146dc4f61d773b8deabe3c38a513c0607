@@ -1,0 +1,1 @@
+bundled gems や default gems の更新についての NEWS のエントリを更新するツール tool/update-NEWS-github-release.rb で、RubyGems のリポジトリの移管に合わせてリンク先を ruby/rubygems に変更し、Bundler は RubyGems のタグで一緒にリリースされるようになったみたいなのでそれに追随しています。
