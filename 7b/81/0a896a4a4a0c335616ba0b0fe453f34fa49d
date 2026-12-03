@@ -1,0 +1,1 @@
+prism で ensure 節の末尾に付く例外の再送出命令の行番号が iseq の first_lineno より前になることがあったのを、ensure 節の最初の文の行を使うように修正しています。
