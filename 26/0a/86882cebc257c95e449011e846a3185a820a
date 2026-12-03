@@ -1,0 +1,1 @@
+prism で defined? の中で class などのスコープ境界をまたぐ yield がエラーになっていたのを、parse.y と同様に許すように修正しています。
