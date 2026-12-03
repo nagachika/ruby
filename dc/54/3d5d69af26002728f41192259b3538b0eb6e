@@ -1,0 +1,1 @@
+File.unlink と File.delete に recursive: true オプションを追加し、シンボリックリンクを辿らずにディレクトリツリーを再帰的に削除できるようにしています。
