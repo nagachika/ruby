@@ -1,0 +1,1 @@
+ZJIT で LIR の linearization を scratch split の中ではなく、すべての命令変更が終わった後の最後のステップとして行うようにリファクタリングしています。 https://github.com/ruby/ruby/pull/20355
