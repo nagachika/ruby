@@ -1,0 +1,1 @@
+946ab0276f9fa130f87b9c60f405eb26d8cfbbfa の続きで、文字列を shareable にする前に coderange を計算しておき、遅延書き込みが他の Ractor と競合しないようにしています。
