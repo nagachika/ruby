@@ -1,0 +1,1 @@
+tool/sync_default_gems.rb で、rdoc-ref で表現できないアンカーを持つドキュメント URL は変換せず元の URL のまま残すように修正しています。
