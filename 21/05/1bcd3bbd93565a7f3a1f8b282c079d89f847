@@ -1,0 +1,1 @@
+65b46484ab8b91d9f71ca39ce0d9e561fb758a04 の続きで、String#initialize の capacity: 指定でも同様に、chilled string のチェックの後に終端長を計算するように修正しています。
