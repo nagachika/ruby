@@ -1,0 +1,1 @@
+GC で page_pool_reclaim() が major GC の後にしか呼ばれず、minor GC で解放されたページがシステムに返却されないことがあったので minor GC でも呼ぶように修正しています。
