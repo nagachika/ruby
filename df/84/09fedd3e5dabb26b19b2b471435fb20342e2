@@ -1,0 +1,1 @@
+GC.stat の統計情報のキーに :collectible_wb_unprotected_objects を追加して回収可能な RGenGC の WB-unprotected なオブジェクトの数を数えるようにしています。
