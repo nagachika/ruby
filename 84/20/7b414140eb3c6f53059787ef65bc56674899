@@ -1,0 +1,1 @@
+拡張ライブラリ zlib の Zlib::Deflate や Zlib::Inflate で、ストリーム実行中に他のメソッドから状態を変更できて異常終了する可能性があったのを、実行中なら Zlib::InProgressError を発生させるように修正しています。
