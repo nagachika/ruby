@@ -1,0 +1,1 @@
+tool/update-NEWS-gemlist.rb で、追加された bundled gem がすべて default gem からの昇格だった場合に項目のない見出しが出力されていたので追加分が空のときは見出しごと出力しないように修正しています。
