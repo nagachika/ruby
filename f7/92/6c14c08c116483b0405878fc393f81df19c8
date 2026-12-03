@@ -1,0 +1,1 @@
+prism で、rescue 節や ensure 節を持つ begin を特異メソッド定義のレシーバに書けるように修正しています。
