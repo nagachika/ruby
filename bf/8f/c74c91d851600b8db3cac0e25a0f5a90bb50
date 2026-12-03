@@ -1,0 +1,1 @@
+標準添付ライブラリ error_highlight が Ractor と RubyVM を無条件に参照していて、両方を持たない実装では NameError になっていたので、defined? でチェックして定義されている場合だけ参照するように修正しています。
