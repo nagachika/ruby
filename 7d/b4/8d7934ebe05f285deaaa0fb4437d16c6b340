@@ -1,0 +1,1 @@
+拡張ライブラリ socket のテストで、切り詰めた AF_UNIX の sockaddr の sa_len を長さに合わせてから Socket.getnameinfo に渡すようにしています。
