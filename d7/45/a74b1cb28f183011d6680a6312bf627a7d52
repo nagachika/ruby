@@ -1,0 +1,1 @@
+84207b414140eb3c6f53059787ef65bc56674899 の続きで、拡張ライブラリ zlib の Zlib::GzipFile のメソッドでも、ストリーム実行中なら Zlib::InProgressError を発生させるようにしています。
