@@ -1,0 +1,1 @@
+標準添付ライブラリ resolv の Resolv::DNS::Message::MessageEncoder#put_length16 で、データが 65535 バイトを超えると長さが切り詰められて書かれていたのを、ArgumentError を発生させるように修正しています。
