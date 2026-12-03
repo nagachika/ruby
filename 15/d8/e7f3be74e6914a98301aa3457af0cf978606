@@ -1,0 +1,1 @@
+prism で式埋め込みの中の唯一の式を取り出す処理を pm_statements_node_single_expression_unwrap() として切り出して使うようにリファクタリングしています。
