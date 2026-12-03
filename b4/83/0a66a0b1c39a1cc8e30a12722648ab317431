@@ -1,0 +1,1 @@
+NEWS に tsort と win32-registry が bundled gem になったため Bundler 環境下では Gemfile への追加が必要になることを追記しています。 [ruby-core:122552] [Feature #21442] [ruby-core:124646] [Bug #21855]
