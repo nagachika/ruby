@@ -1,0 +1,1 @@
+NEWS に mswin でも名前解決が専用スレッドで行われるようになり Addrinfo.getaddrinfo の timeout キーワード引数が効くようになったことを追記しています。
