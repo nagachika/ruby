@@ -1,0 +1,1 @@
+d42fbf6ba76022282341fd52c8c7062848fe4707 の続きで、ZJIT で範囲内の Array#[]= は rb_ary_store() を呼ばずに直接書き込むようにしています。 https://github.com/ruby/ruby/pull/20317
