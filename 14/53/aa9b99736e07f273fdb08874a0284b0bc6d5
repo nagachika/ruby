@@ -1,0 +1,1 @@
+Array#rindex の offset: キーワードの意味を、探索の下限から String#rindex と同様に探索の開始位置に変更しています。 [ruby-core:99380] [Feature #17056]
