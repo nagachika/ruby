@@ -1,0 +1,1 @@
+prism で文脈判定の context_p() を prism/internal/parser.h の pm_parser_context_p() として共有するようにリファクタリングしています。
