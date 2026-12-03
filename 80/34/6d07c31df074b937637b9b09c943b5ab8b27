@@ -1,0 +1,1 @@
+77e34d0de4aea15bc15bd3ddacf05ac4bc03f9e7 の続きで、File.unlink の recursive: true で直近 8 階層までの祖先の記述子は開いたまま保持するようにし、親の開き直しを減らしています。
