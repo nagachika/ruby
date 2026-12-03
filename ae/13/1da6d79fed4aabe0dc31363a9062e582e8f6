@@ -1,0 +1,1 @@
+多バイト文字の Encoding の文字列が Ractor 境界を越える際に、rb_str_new_owned() が容量を二重に換算してバッファを誤ったサイズで解放していたので、rb_enc_associate_index() の代わりに rb_enc_raw_set() でエンコーディングを設定するように修正しています。
