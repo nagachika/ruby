@@ -1,0 +1,1 @@
+Integer#floor と Integer#ceil に引数を渡す呼びかたで、結果が 0 になるとわかっている符号(-1.ceil(-20) とか 1.floor(-20))でも巨大な 10**-ndigits を先に計算するため長時間固まってしまっていたので int_round_zero_p() で判定して早期に 0 を返すように修正しています。 [ruby-core:118699] [Bug #20654]
