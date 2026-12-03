@@ -1,0 +1,1 @@
+bf8fc74c91d851600b8db3cac0e25a0f5a90bb50 の続きで、標準添付ライブラリ error_highlight のテストで、子プロセスが起動時に error_highlight を先読みしないよう --disable-gems を付けて RUBYOPT を外して起動するようにしています。
