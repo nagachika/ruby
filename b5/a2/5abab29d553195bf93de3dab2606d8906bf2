@@ -1,0 +1,1 @@
+NEWS に標準添付ライブラリ net/http が resolv を読み込まなくなったので、Resolv を使う場合は明示的に追加で require "resolv" する必要があることを追記しています。
