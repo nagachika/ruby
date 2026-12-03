@@ -1,0 +1,1 @@
+792ddcd46c7b6e26bc3bc833d4cd35fecc788852 の続きで、include/ruby/internal/event.h で RUBY_EVENT_RESERVED_FOR_INTERNAL_USE の定義を RUBY_EVENT_TRACEPOINT_ALL より前に移動しています。マクロを定義順に評価する bindgen が定数を export しそこなうそうです。
