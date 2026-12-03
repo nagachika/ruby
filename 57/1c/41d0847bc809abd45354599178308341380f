@@ -1,0 +1,1 @@
+e455b1f64447920a373ba26a8c4dcd20181e33ae の続きで、Process.warmup でも page_pool_reclaim() を呼んで解放済みページをシステムに返すようにしています。
