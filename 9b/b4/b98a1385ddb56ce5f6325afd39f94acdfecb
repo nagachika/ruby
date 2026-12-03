@@ -1,0 +1,1 @@
+ea058c7b3fe94193b9e685953ab37abb3ea2b750 の続きで、Dir.mkdir の parents: true のテストで、Windows では EEXIST も許容するようにしています。
