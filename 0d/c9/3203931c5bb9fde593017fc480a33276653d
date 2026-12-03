@@ -1,0 +1,1 @@
+NEWS の対応プラットフォームに、arm64 Windows 向けの MSVC ビルドが CI でテストされるようになったことを追記しています。 [ruby-core:121699] [Feature #21277]
