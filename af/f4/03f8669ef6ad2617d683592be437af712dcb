@@ -1,0 +1,1 @@
+2423c5cc573310a3688dbe67f3f794435b8e1cfd の続きで、NEWS から項目のない bundled gems と default gem の空の見出しを削除し gem の更新履歴の比較基準を Ruby 4.0.0 に修正しています。
