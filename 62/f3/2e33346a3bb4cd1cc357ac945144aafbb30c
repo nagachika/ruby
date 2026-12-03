@@ -1,0 +1,1 @@
+d5ff6ca8dd08f6bc9c40edf7102c46dff9c57a36 の続きで、prism のエラーテストが Ruby 4.0 未満でも失敗しないよう、parse に version: "4.0" を明示するようにしています。
