@@ -1,0 +1,1 @@
+ZJIT で attr_reader に由来する時の HIR 命令 GetIvar にはインラインキャッシュがないため毎回 rb_ivar_get() を呼んでいたのを専用のキャッシュを導入して rb_vm_getinstancevariable() を呼ぶようにしています。 https://github.com/ruby/ruby/pull/20359
