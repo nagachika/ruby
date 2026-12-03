@@ -1,0 +1,1 @@
+8189934a849e8cb6680cab2f9124adec75d6eb83 の続きで、文字列の coderange の遅延書き込みを、shareable でないことを assert する str_memoize_coderange() 経由にしています。
