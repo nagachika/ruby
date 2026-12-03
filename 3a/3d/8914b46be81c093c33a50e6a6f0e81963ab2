@@ -1,0 +1,1 @@
+BasicObject 上のメソッドから super を呼ぶと、method_missing の理由が設定されず「undefined method」と誤って報告されていたのを、「super: no superclass method」と報告するように修正しています。
