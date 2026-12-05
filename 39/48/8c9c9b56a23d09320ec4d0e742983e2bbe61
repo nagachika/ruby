@@ -1,0 +1,1 @@
+ZJIT で HIR のダンプで特異クラスが単に Class と表示されていたのを get_class_name() を呼んで #<Class:Foo> のように inspect メソッドと同じ形式で表示するように修正しています。 https://github.com/ruby/ruby/pull/20450
