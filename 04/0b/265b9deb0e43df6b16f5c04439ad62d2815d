@@ -1,0 +1,1 @@
+f399d6954a5c745b58570fde9579dca31e318b3a の続きで、空の UTF-16 文字列などに String#size や IO#read のバッファ経由で 7bit の coderange が付いて ascii_only? が true になることがあったのを修正しています。 非 ASCII-compatible な Encoding だと空文字列でも ascii_only? は false なんですね。 [ruby-core:127853] [Bug #22722]
