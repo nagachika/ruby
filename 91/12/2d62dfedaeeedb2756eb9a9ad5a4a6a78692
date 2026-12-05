@@ -1,0 +1,1 @@
+標準添付ライブラリ cgi の CGI.escapeHTML で ASCII 互換でないエンコーディングの文字列は Ruby 実装に fallback するのですが、置換表に使う Hash が Ractor shareable でないため複数 Ractor 利用時に子 Ractor で Ractor::IsolationError が発生していたので定数の Hash を freeze するように修正しています。 [ruby-core:127783] [Bug #22666]
