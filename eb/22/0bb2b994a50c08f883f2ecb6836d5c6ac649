@@ -1,0 +1,1 @@
+internal/gc.h の rb_gc_mark_and_move_ptr()、rb_gc_update_moved_ptr()、rb_gc_mark_and_move_ptr_ctx()、rb_gc_update_moved_ptr_ctx() などの関数マクロに GC compaction によるオブジェクトの移動を扱うヘルパーであることの説明コメントを追加しています。
