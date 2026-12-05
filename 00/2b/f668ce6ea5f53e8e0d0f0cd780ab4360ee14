@@ -1,0 +1,1 @@
+bcd243e8e85dae34fe25a9c677fa12bd89da8453 の続きで、String#bytesplice でコピー元の文字列の部分文字列を挿入したときにコピー元全体の coderange が結果に設定されてしまっていたので、挿入する部分文字列の部分だけから新しい coderange を決めるように修正しています。String#[]= に Regexp を渡した場合の同じ不具合も修正しています。 [ruby-core:127822] [Bug #22711]
