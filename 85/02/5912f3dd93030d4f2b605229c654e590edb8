@@ -1,0 +1,1 @@
+internal_encoding を指定した IO で Encoding converter が文字をバッファリングしているのに IO#eof? が true を返して最後の文字を取りこぼすことがあり、ファイル終端では converter の内容も flush してから EOF かどうかを判定するように修正しています。
