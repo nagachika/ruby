@@ -1,0 +1,1 @@
+ZJIT でキーワード引数の kw_bits をあちこちで特別扱いしていたのを通常の引数として渡すようにしてコードをシンプルにしています。 https://github.com/ruby/ruby/pull/19889
