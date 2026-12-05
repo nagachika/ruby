@@ -1,0 +1,1 @@
+prism で class/module の ISeq の Node につけるラベル用の文字列を rb_sprintf() で作っていたのを、ちょうどの長さで組み立てて intern するようにしてメモリを削減しています。
