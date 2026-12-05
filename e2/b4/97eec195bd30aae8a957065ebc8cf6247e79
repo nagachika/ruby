@@ -1,0 +1,1 @@
+1dbf2b48bca42b730aae532b21b8ed8e378e91c3 の続きで、prism で class 名の continuable 判定で末尾の ':' や行コメントを挟んだ続きも考慮するようにして名前自体がない class のエラーの二重報告も直しています。
