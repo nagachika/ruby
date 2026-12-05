@@ -1,0 +1,1 @@
+ここから標準添付ライブラリとしての prism の型検査まわりの修正が続きます。まず relocation.rb の Relocation::Entry で repository が reify しなかった場合に InternalError を発生させるようにし、各地の steep:ignore を外しています。
