@@ -1,0 +1,1 @@
+リリース時の Docker Official Images の自動化に使うトークンの設定を修正しています。 https://github.com/ruby/ruby/pull/20457
