@@ -1,0 +1,1 @@
+同じく標準添付ライブラリとしての prism の parse_result.rb で Source#line_start の配列参照を Array#fetch に変えて Sorbet の型検査に通るようにしています。
