@@ -1,0 +1,1 @@
+巨大な Bignum の Integer#fdiv で引数が 0 や Infinity の場合に ZeroDivisionError や FloatDomainError になっていたのをdouble に収まる数値の時と同じく ±Infinity や符号付きの 0 を返すように修正しています。
