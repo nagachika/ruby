@@ -1,0 +1,1 @@
+組み込みメソッドの ruby 実装から使う Primitive.local_self! が Primitive.arg! とほぼ同様の処理だったので Primitive.arg!(:self) と引数の違いで吸収するようにして local_self! を削除しています。
