@@ -1,0 +1,1 @@
+Time#localtime などでタイムゾーンオブジェクトから取り出した year が Bignum の場合に RGenGC 用の Write Barrier が効いておらず、minor GC で回収されてしまう可能性があったので RB_OBJ_WRITE_UNALIGNED() での保護を追加しています。
