@@ -1,0 +1,1 @@
+同じく標準添付ライブラリとしての prism の String#unpack1 の polyfill で offset を文字単位で処理していたためマルチバイト文字列で位置がずれていたのを、byteslice でバイト単位に切り出すように修正しています。
