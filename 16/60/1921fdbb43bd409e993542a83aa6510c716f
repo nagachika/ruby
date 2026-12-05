@@ -1,0 +1,1 @@
+compile.c で path と realpath が異なるファイルでは ISeq ごとに [path, realpath] の配列を作っていたのですが、ファイル内の全 ISeq で同じオブジェクトを共有するようにしてメモリ削減しています。
