@@ -1,0 +1,1 @@
+b3869b3c9b8ee0c03fca0a7e7ef9a81464a5b350 の続きで、ISeq のバイナリフォーマットの local table も ID 幅の配列で書いていたのを varint で書くようにしてダンプを小さくしています。
