@@ -1,0 +1,1 @@
+97a89398875190169b82b46f0f4ce01eb4dd6399 の続きで、拡張ライブラリ io/console でソースディレクトリ内でビルドした場合は make clean で生成済みの win32_vk.inc と win32_vk.chksum を消さないようにしています。
