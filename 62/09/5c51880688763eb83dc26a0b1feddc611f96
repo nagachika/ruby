@@ -1,0 +1,1 @@
+ZJIT の arm64 バックエンドで asm.mov(Reg, Imm(0)) が add x1, sp, #0 と誤ってエンコードされてスタックポインタの値が入っていたのを、小さな符号付き即値も MOVZ で出力するように修正しています。 https://github.com/ruby/ruby/pull/20233
