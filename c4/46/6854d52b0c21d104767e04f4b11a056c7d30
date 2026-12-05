@@ -1,0 +1,1 @@
+Encoding::Converter で前の呼び出しの出力がまだ残っているときに after_output: true で入力を打ち切ると、入力が残っているのに変換が終了してしまっていたので、打ち切り時に ECONV_PARTIAL_INPUT フラグを付けるように修正しています。
