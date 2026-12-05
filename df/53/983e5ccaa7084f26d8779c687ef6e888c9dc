@@ -1,0 +1,1 @@
+String#encode で同じエンコーディングへの変換時には常に coderange は壊れないという前提だったのですが、universal_newline や crlf_newline などの改行オプションを指定した場合には不正なバイト列が valid_encoding? で true と判定される場合があったので必要に応じで coderange の再スキャンを行うように修正しています。
