@@ -1,0 +1,1 @@
+c488cca8426536e57de3d51d19d54a8bba46c8be の続きで VM ループに direct threaded code 利用時に struct rb_iseq_constant_body::iseq_encoded の各要素の空いた上位ビットに各命令の行番号とイベントを詰め込むようにして insns_info に行番号とイベントを持たせないようにして構造体サイズを削減しています。
