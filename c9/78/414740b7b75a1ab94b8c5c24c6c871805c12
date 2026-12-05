@@ -1,0 +1,1 @@
+拡張ライブラリ stringio で文字の途中から切り出した部分文字列が元の文字列の coderange を引き継いでいて valid_encoding? が誤って true になる場合があったのを、coderange をクリアして必要になったら再スキャンするように修正しています。 https://github.com/ruby/stringio/pull/248 [ruby-core:127788] [Bug #22700]
