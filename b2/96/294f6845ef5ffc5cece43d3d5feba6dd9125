@@ -1,0 +1,1 @@
+拡張ライブラリ json で parser と generator で長さや深さを表すのに使っていた long や int などの型を size_t などに統一し、max_nesting に負の値を指定すると ArgumentError になるようにしています。
