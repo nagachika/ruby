@@ -1,0 +1,1 @@
+IO の rdoc 用コメントで存在しない IO#getline への参照があったのを IO#gets に修正しています。 https://github.com/ruby/ruby/pull/16039
