@@ -1,0 +1,1 @@
+拡張ライブラリ openssl の OpenSSL::SSL::SSLSocket で socket の IO オブジェクトを通常のインスタンス変数に保持していたのを "@" ではじまらない内部的インスタンス変数に保持し C 関数により参照するようにして instance_variable_set などで変更されるのを防ぐようにしています。
