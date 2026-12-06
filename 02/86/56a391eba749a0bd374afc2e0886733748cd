@@ -1,0 +1,1 @@
+拡張ライブラリ json で JSON::GeneratorError#detailed_message が #inspect の結果のエンコーディングを UTF-8 と仮定していて Encoding::CompatibilityError になることがあったのを、互換性がない場合はエンコーディングを変換するように修正しています。
