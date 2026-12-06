@@ -1,0 +1,1 @@
+標準添付ライブラリ net/http で接続先が p_no_proxy オプションの指定に一致してプロキシを使わない場合にもプロキシの user/password が残って Proxy-Authorization ヘッダを設定してしまっていたのをクリアするように修正しています。
