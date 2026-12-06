@@ -1,0 +1,1 @@
+dup や clone で複製用に作ったオブジェクトの Object Shapes の complex fields の owner がコピー元のままになっていたので、コピー先につけなおすように修正しています。 https://github.com/ruby/ruby/pull/20465
