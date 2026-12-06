@@ -1,0 +1,1 @@
+拡張ライブラリ json で、JSON::State の #as_json= や #max_nesting= などでオプション値の変換中にレシーバが freeze されても書き込んでしまっていたので、変換後に freeze 状態を再チェックするように修正しています。
