@@ -1,0 +1,1 @@
+ZJIT で BasicObject のメソッド内の super をコンパイルすると assertion に引っかかって異常終了していたのを動的 send に fallback するように修正しています。
