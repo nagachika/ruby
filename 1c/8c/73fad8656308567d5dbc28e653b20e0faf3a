@@ -1,0 +1,1 @@
+Ractor ごと標準入出力($stdin/$stdout/$stderr) を保持する構造体 rb_ractor_t のメンバーへの設定で Ractor Local GC 用の Write Barrier を設定していたのですが、rb_ractor_t から直接 mark されるため Write Barrier をやめてただの代入に変更しています。
