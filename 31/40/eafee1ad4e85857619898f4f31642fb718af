@@ -1,0 +1,1 @@
+288c46dab648561b86622ec5fbb5a0754f6f11af の続きで、Windows で GetFullPathNameW() が失敗する長いパスなどでは汎用の実装で正規化するようにしています。
