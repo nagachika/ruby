@@ -1,0 +1,1 @@
+bootstraptest の fork のテストを OpenBSD の RubyCI では skip するようにしています。
