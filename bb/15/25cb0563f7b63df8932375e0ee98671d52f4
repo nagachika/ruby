@@ -1,0 +1,1 @@
+RubyVM オブジェクトがメイン Ractor の objspace に非 shareable として作られていたため shareable として指定するようにしています。
