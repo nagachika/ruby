@@ -1,0 +1,1 @@
+rubyspec の Set の compare_by_identity の spec で 4.0 へのバックポートに合わせてガードを更新し、4.0 でもテストされるようにしています。
