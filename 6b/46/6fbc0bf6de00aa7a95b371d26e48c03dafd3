@@ -1,0 +1,1 @@
+String#dedup の rdoc 用コメントの例が実際には FrozenError の発生する例だったのを修正しています。
