@@ -1,0 +1,1 @@
+Object Shapes の shape ツリーのオブジェクトが main Ractor の objspace に非 shareable として作られていたため子 Ractor からツリー操作すると write barrier が発生していたので、shareable としてマークするようにしています。
