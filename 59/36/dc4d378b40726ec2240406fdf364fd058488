@@ -1,0 +1,1 @@
+ブロック引数のプロキシ rb_block_param_proxy が ObjectSpace.each_object で参照できてしまい、ブロックのないスタックフレームの環境から呼ぶと異常終了していたので、内部的なオブジェクト(klass=0)として ruby レベルから隠して、仮に呼ばれてもチェックして LocalJumpError になるようにしています。
