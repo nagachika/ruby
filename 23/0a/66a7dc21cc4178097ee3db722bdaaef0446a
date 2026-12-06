@@ -1,0 +1,1 @@
+File.identical? の rdoc 用コメントの例で、File.link と File.symlink の説明が逆になっていたのを修正しています。
