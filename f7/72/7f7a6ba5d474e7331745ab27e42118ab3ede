@@ -1,0 +1,1 @@
+拡張ライブラリ json で凍結済みの JSON::State に対して initialize_copy を呼ぶと設定が書き換えられてしまっていたので FrozenError を発生させるように修正しています。
