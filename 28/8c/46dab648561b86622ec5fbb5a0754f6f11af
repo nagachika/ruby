@@ -1,0 +1,1 @@
+e8cf118d986098b34a4d503b6bfbe7c628216cfb の続きで、汎用の File.expand_path の実装のパス正規化を、Windows では GetFullPathNameW() と同じ挙動（UNC ルートや末尾のドット・空白の扱いなど）になるように調整しています。
