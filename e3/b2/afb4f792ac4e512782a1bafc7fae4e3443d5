@@ -1,0 +1,1 @@
+cc22c0b9d952359d8f70057280de313be042c912 の続きで、拡張ライブラリ openssl で内部のソケットが予期せず close された後に OpenSSL が同じ fd を使い続けることがあったので、SSL_*() を呼ぶ前に IO が閉じていれば例外を発生させるように修正しています。 https://github.com/ruby/openssl/issues/1156
