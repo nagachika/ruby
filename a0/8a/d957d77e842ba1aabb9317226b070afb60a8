@@ -1,0 +1,1 @@
+compile.c と prism で jump 命令が連鎖する時に省略する jump threading 最適化で catch テーブルのスタックの深さの管理が誤った状態になり、break でループを抜けたときなどにスタックが壊れることがあったのを修正しています。 [ruby-core:127770] [Bug #22658]
