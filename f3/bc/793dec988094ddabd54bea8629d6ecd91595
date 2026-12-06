@@ -1,0 +1,1 @@
+ISeq のインスタンス変数用 inline cache から iv_set_name を削除して Object Shapes の shape を決めるための rb_estimate_iv_count() はバイトコードをスキャンしてインスタンス変数名を集めるようにしています。
