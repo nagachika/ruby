@@ -1,0 +1,1 @@
+拡張ライブラリ json でどこからも参照されていなかった JSON::Generator::State の as_json_single_arg フラグを削除しています。
