@@ -1,0 +1,1 @@
+ここから Windows でも汎用の File.expand_path の実装を fallback として使えるようにする変更が続きます。まず file.c の汎用実装を rb_file_expand_path_generic() として切り出し、全プラットフォームでコンパイルするようにしています。
