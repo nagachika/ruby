@@ -1,0 +1,1 @@
+標準添付ライブラリ ipaddr で、IPAddr.new や IPAddr#mask でマスク文字列に Zone ID を書くと黙って無視されていたのを、IPAddr::InvalidAddressError を発生させるように修正しています。
