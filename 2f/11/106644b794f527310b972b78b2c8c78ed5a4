@@ -1,0 +1,1 @@
+Integer#pow で 0.pow(3, 0) が 0 を返していたのを receiver が 0以外の時と同様に ZeroDivisionError を発生させるように修正しています。 [ruby-core:127826] [Bug #22714]
