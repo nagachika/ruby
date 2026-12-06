@@ -1,0 +1,1 @@
+ZJIT で **kw のような keyword splat つきで Proc#call の呼び出しを最適化する実装で本体での引数の渡し方が異なることがあったので、keyword splat つき呼び出しは Send 利用に fallback するようにしています。 https://github.com/ruby/ruby/pull/20414
