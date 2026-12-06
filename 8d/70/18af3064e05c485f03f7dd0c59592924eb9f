@@ -1,0 +1,1 @@
+Struct や Data の struct info が複数 Ractor 利用時に子 Ractor でサブクラスを作ると Ractor をまたがる Object Space への参照になるため、サブクラス化したクラスや要素リストの配列を shareable としてマークするようにしています。
