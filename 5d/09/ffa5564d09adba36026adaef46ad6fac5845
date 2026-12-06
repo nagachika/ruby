@@ -1,0 +1,1 @@
+ZJIT で C メソッド呼び出しの前に JIT のオペランドスタックを VM スタックへ書き出していたのを Stack maps で復元できるため抑制しています。 https://github.com/ruby/ruby/pull/20506
