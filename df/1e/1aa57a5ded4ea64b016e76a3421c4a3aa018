@@ -1,0 +1,1 @@
+ZJIT で HIR の CCall 命令の結果を退避するかどうかの判定を変更し、pop で C_RET が書き換えられる場合だけに限定しています。 https://github.com/ruby/ruby/pull/20468
