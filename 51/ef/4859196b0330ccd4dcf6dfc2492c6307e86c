@@ -1,0 +1,1 @@
+拡張ライブラリ json で JSON::State#max_nesting に Fixnum の範囲を超える値を設定すると壊れていたのを Bignum として正しく扱うように修正しています。
