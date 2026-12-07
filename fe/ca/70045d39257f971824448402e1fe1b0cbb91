@@ -1,0 +1,1 @@
+拡張ライブラリ json で json_num2size() というサイズを表す整数の size_t への変換用の inline 関数を導入して、JSON.generate の max_nesting や depth などのオプションの値の範囲を環境によらず 32bit の範囲に統一しています。
