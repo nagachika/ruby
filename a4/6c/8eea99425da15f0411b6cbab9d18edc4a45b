@@ -1,0 +1,1 @@
+configure で OpenBSD の arm64 で BTI の landing pad が出力されずビルド中に異常終了していたので -mbranch-protection=standard をコンパイラフラグに追加するように修正しています。
