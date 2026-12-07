@@ -1,0 +1,1 @@
+Ractor#close の rdoc 用コメントの call-seq で戻り値が true/false になっていたので Ractor::Port がかえるような表記に修正しています。
