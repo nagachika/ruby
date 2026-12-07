@@ -1,0 +1,1 @@
+6257a1d963dbc9f59794bc806d42d748db4fbc55 の続きで feature ごとの mutex の確認と作成が GVL の下で atomic に行われる前提チェックする assertion を追加しています。
