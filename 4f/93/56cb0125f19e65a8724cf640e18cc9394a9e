@@ -1,0 +1,1 @@
+String#bit_get に対応する書き込みメソッド String#bit_put を追加して文字列に対してビットパターンでの設定可能にしています。領域に収まらない値は切り詰めずに RangeError になります。 https://github.com/ruby/ruby/pull/20270 [ruby-dev:52260] [Feature #22549]
