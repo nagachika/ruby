@@ -1,0 +1,1 @@
+ed7b2ab7e7457c44ad7130d651d321dc2bb26e03 の続きで、String#initialize でも Primitive.unset! を使うようにし、Primitive を 1 つにまとめています。
