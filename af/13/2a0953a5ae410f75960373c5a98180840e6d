@@ -1,0 +1,1 @@
+2dc2d791a58adb434620cdd37580378baf9e729a の Hash#initialize と同様に、Monitor#synchronize の ruby 実装でも無名のブロック引数を受け取るのをやめて Primitive.attr! :use_block を使うようにして引数処理が fast path を通るようにしています。
