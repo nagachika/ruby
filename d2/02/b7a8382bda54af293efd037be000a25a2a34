@@ -1,0 +1,1 @@
+拡張ライブラリ socket で OpenBSD では AF_UNIX のアドレスに対する Socket.getnameinfo が Errno::EINVAL になっていたのを、Socket::ResolutionError を発生させるように修正しています。
