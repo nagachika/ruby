@@ -1,0 +1,1 @@
+f6dd6820f8eb3237cb28dbcf006240b29009890e の続きで、autoload のグローバルな mutex を削除しています。判定中に $FEATURES 内の要素の to_str 呼び出しなどで Ruby コードが実行されて再入すると deadlock になるなどの不具合がありました。 [ruby-core:127098] [Bug #22435]
