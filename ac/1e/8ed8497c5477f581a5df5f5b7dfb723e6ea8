@@ -1,0 +1,1 @@
+388ea3c3cf19380bf47916a4e6babc16886cd8bc の続きで Set#^ では要素を削除した後の compaction が結果ではなく receiver に対して行われていたので、結果として返す Set に対して行うように修正しています。 [ruby-core:126156] [Bug #22210]
