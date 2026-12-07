@@ -1,0 +1,1 @@
+ISeq の構造体のサイズ削減の続き。 insns_info が node id の列を持つだけだったので短い場合は構造体 rb_iseq_constant_body の中に埋め込んで保持するようにしています。
