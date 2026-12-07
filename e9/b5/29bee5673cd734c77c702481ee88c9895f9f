@@ -1,0 +1,1 @@
+Hash.new(**nil) や String.new(**nil) が opt_new の最適化で TypeError になっていたのを修正しています。
