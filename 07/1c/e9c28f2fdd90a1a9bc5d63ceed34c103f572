@@ -1,0 +1,1 @@
+String の bit 操作系メソッドに指定した値のビット(0 or 1)が最初に現れる位置を返す String#bit_index を追加しています。 offset や length での探索範囲の指定や Range での指定も受け付けるようにしています。 https://github.com/ruby/ruby/pull/19750 [ruby-dev:52250] [Feature #22482]
