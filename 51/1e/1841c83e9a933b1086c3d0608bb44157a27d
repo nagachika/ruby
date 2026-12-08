@@ -1,0 +1,1 @@
+NEWS に Dir.mkdir と Dir.rmdir の parents キーワード引数と File.unlink の recursive キーワード引数の追加について追記しています。 [ruby-core:126687] [Feature #22312]
