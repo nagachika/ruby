@@ -1,0 +1,1 @@
+RbConfig::SIZEOF に RUBY_REPLACE_TYPE で扱われる pid_t や time_t などの型のサイズも追加しています。プラットフォームにその型が無い場合は rb_ prefix つきの代替型のサイズを使うようにしています。
