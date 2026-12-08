@@ -1,0 +1,1 @@
+標準添付ライブラリとしての prism で、location が Location オブジェクトでなく packed な Integer のまま保持される場合がある実態に合わせて、RBS のシグネチャを修正しています。
