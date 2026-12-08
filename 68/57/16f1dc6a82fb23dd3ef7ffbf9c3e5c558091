@@ -1,0 +1,1 @@
+d4679a817b098324d7eb5e020b5956d5e890dfde の続きで、Hash#replace で空になった st_table 形式の Hash が ar_table 形式に戻されると、st.c 側が st_table のつもりで読み続けて異常終了につながる可能性があったので st_table のまま保持するように修正しています。
