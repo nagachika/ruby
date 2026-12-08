@@ -1,0 +1,1 @@
+default gems を同期する tool/sync_default_gems.rb のテストで、署名用の GPG 鍵の有効期限が 30 秒しかなく遅い CI では期限切れで署名に失敗していたので 1 時間に延長しています。
