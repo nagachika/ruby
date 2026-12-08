@@ -1,0 +1,1 @@
+Set#delete_if や Set#merge などでブロックや Enumerable の実行中にレシーバが freeze されてもそのまま Set を変更できてしまっていたので、変更の直前に凍結状態を再チェックするように修正しています。
