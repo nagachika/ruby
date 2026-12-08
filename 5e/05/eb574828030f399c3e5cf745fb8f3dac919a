@@ -1,0 +1,1 @@
+Enumerator::ArithmeticSequence#size の rdoc 用コメントで無限列の場合の戻り値が nil でなく Float::INFINITY であるように修正しています。
