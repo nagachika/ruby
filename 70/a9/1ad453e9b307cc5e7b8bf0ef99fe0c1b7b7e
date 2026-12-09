@@ -1,0 +1,1 @@
+GC の default 実装の malloc の統計情報の管理で確保時は要求サイズ、解放時は malloc_usable_size() の値で数えていたためカウンタがずれていたので、常に malloc_usable_size() を使って数えるように修正しています。 [ruby-core:127861] [Bug #22725]
