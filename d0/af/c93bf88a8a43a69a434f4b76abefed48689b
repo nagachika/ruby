@@ -1,0 +1,1 @@
+同じく rb_require_internal_silent() で LoadError 以外の例外まで握りつぶしていたのを、SignalException などの非同期例外は伝播させるように修正しています。 [ruby-core:125141] [Bug #21967]
