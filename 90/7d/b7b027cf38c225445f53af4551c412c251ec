@@ -1,0 +1,1 @@
+parse.y で parser のデバッグ出力のチェックを UNLIKELY() で囲み、デバッグ用のコードを hot paths から外すようにしています。 https://github.com/ruby/ruby/pull/20556
