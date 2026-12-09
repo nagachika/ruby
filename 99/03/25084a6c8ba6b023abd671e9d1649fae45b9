@@ -1,0 +1,1 @@
+モジュールの refinements の iclass キャッシュが Ractor shareable でない WeakMap で作られていたのを、shareable な hidden WeakMap で作るように修正しています。
