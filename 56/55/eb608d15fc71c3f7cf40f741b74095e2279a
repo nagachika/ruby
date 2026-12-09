@@ -1,0 +1,1 @@
+クロスコンパイル用の設定で、どこからも使われていなかった XRUBY_LIBDIR を configure.ac と template/Makefile.in から削除しています。 [ruby-core:127673] [Feature #22626]
