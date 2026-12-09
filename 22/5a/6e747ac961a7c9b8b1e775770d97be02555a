@@ -1,0 +1,1 @@
+未実装の抽象メソッドが呼ばれたことを表す例外クラス AbstractMethodError を ScriptError のサブクラスとして追加しています。確か RubyKaigi 2026 の Ruby Committers and the World などで話題に挙がってたやつですね。 [ruby-core:109207] [Feature #18915]
