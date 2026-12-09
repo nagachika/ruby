@@ -1,0 +1,1 @@
+78163ffdd0601c0627ad58727d0157eec3bd7714 の続きで、NEWS に Windows の File::Stat#dev と File::Stat#rdev がボリュームシリアル番号を持つようになったことを追記しています。
