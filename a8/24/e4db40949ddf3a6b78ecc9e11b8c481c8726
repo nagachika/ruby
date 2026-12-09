@@ -1,0 +1,1 @@
+最近 afe46b7056603a24e19ca0731e6503e1d9ed4d56 で定数パス(A::B::C のような名前空間)の共通の prefix 部分を共有して tree 構造で管理するようにして作ったツリーオブジェクトを wrap している T_TYPEDDATA 型オブジェクトを Ractor shareable としてマークするようにしています。
