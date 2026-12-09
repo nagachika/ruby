@@ -1,0 +1,1 @@
+ruby_stack_overflowed_p() で実際の利用箇所ではありえない th が NULL の場合のパスを削除しています。
