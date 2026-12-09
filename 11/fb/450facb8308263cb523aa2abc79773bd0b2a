@@ -1,0 +1,1 @@
+Object Shapes の赤黒木のキャッシュ用の約 384MB の mmap を、環境変数 RUBY_SHAPE_REDBLACK_CACHE=disable で抑止できるようにしています。 [ruby-core:127219] [Feature #22466]
