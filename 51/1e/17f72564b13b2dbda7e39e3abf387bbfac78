@@ -1,0 +1,1 @@
+String の bit 操作系メソッドのエラーメッセージを他の String メソッドと同様に問題の値を表示する形式に揃えています。 https://github.com/ruby/ruby/pull/20546
