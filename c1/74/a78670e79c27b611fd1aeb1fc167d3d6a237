@@ -1,0 +1,1 @@
+標準添付ライブラリ net/http のテストに、ML-KEM と ML-DSA を使う TLS 接続のテストを追加しています。 [ruby-core:125491] [Feature #22068]
