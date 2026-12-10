@@ -1,0 +1,1 @@
+拡張ライブラリ openssl で peer 証明書の subjectAltName が不正な形の場合に例外が漏れていたのを、ホスト名検証が false を返すように修正しています。
