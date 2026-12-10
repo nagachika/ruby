@@ -1,0 +1,1 @@
+acbaa64efe6eb99fdfae628e9581c2f39592eae1 の続きで、prism でも Windows-1253 の 0xB6 を定数の先頭文字として扱わないようにしています。 [ruby-core:127296] [Bug #22493]
