@@ -1,0 +1,1 @@
+同じく prism で補間文字列の重複排除を shareable_constant_value の literal モードの場合だけに限定しています。
