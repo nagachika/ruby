@@ -1,0 +1,1 @@
+同じく include/ruby/atomic.h の重複した Doxygen の @cond を削除しています。
