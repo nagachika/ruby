@@ -1,0 +1,1 @@
+同じく include/ruby/ruby.h の errno 処理の Doxygen グループで、開く側の @{ がなかったのを補っています。
