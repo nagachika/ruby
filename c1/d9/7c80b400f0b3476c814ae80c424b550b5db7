@@ -1,0 +1,1 @@
+rubygems で不要になった Kernel#warn の上書き lib/rubygems/core_ext/kernel_warn.rb を削除しています。
