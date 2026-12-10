@@ -1,0 +1,1 @@
+同じく prism でshareable_constant_value の対象に畳み込まれる補間文字列なども含めるようにしています。
