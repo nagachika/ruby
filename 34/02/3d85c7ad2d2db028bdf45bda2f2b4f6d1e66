@@ -1,0 +1,1 @@
+同じく rb_data_define() のドキュメントコメントで、対応する @internal のない @endinternal を削除しています。
