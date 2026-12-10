@@ -1,0 +1,1 @@
+thread_pthread.c で STACK_GROW_DIR_DETECTION を STACK_DIR_UPPER() より前に移動し、汎用構成でビルドできるように修正しています。
