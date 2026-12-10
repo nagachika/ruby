@@ -1,0 +1,1 @@
+rubygems で gem install で最新版が Ruby や RubyGems の要件を満たさず古いバージョンが選ばれる場合に、その理由を表示するようにしています。
