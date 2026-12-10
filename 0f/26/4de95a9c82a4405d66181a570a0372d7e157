@@ -1,0 +1,1 @@
+prism で pm_hash_elements_append() の switch 文に default を追加し、網羅性チェックの警告が出ないようにしています。
