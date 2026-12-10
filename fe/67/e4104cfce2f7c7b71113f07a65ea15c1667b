@@ -1,0 +1,1 @@
+rubygems で gem update --system に指定した --[no-]env-shebang を setup.rb に引き継ぐようにしています。
