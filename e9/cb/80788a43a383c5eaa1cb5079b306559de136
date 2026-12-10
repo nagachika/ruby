@@ -1,0 +1,1 @@
+compile.c の peephole 最適化で、コンパイル中のリスト構造の ADJUST ノードを INSN としてアクセスしてしまうことがあった不具合を修正しています。 [ruby-core:125150] [Bug #21970]
