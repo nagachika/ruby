@@ -1,0 +1,1 @@
+shape.c でクラスの shape ID を取得する際に、読むだけでも box 用の writable な classext が作られてしまうことがあったのを、作らずに読むように修正しています。
