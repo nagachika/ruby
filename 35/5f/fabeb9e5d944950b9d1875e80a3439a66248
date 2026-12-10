@@ -1,0 +1,1 @@
+12a273ec77c59a3bc74d1c67af1f3275ccc9b1c4 の続きで、prism で pm_raise_syntax_error() に printf 形式の属性を付け、書式文字列と引数の不一致をコンパイラがチェックできるようにしています。
