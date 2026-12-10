@@ -1,0 +1,1 @@
+rubygems で allowed_push_host のホスト名を大文字小文字を区別せずに比較するようにしています。
