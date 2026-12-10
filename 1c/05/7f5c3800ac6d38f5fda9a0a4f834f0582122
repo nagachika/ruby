@@ -1,0 +1,1 @@
+bootstraptest の fork のテストで、RubyCI の OpenBSD では最後のテストも skip するようにしています。 [ruby-core:118823] [Bug #20670]
