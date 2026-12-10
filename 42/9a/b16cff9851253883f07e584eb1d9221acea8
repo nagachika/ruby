@@ -1,0 +1,1 @@
+bundler で bundle outdated --group に複数のグループを指定できるようにしています。
