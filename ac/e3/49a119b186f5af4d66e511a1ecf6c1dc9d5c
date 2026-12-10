@@ -1,0 +1,1 @@
+rubygems で gem install -g で git ソースの gem が指定されていたらエラーにするようにしています。
