@@ -1,0 +1,1 @@
+同じく CREF の shareable 検証で、これまで辿っていなかった self と refinements も検証対象にするようにしています。
