@@ -1,0 +1,1 @@
+bundler で gem のメタデータや post_install_message を表示する際に制御文字を置き換えるようにしています。
