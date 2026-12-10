@@ -1,0 +1,1 @@
+String#prepend の rdoc 用コメントで戻り値が self であるように call-seq を修正しています。
