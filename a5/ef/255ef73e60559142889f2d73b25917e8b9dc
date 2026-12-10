@@ -1,0 +1,1 @@
+同じく削除済みの C API シンボルを指す互換マクロ FL_UNTRUSTED、CLONESETUP、DUPSETUP を include/ruby/internal/fl_type.h と include/ruby/internal/newobj.h から削除しています。
