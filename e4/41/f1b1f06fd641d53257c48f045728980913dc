@@ -1,0 +1,1 @@
+rubygems で gem update --system で RubyGems のインストールに失敗した場合は終了ステータス 1 で終わるようにしています。
