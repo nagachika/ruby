@@ -1,0 +1,1 @@
+53d94331a045b25a8f0b02b725cf857ed5a2b0a0 の続きで、prism で補間文字列の畳み込みで使う命令を frozen_string_literal の設定で選ぶようにしています。
