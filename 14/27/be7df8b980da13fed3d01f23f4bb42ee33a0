@@ -1,0 +1,1 @@
+rubygems で gem 署名用の鍵の既定アルゴリズムを RSA から ML-DSA-65 に変更し、使えない環境で RSA に fallback するようにしています。
