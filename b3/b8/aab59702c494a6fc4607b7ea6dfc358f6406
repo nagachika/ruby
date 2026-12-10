@@ -1,0 +1,1 @@
+bundler で、Bundler.definition の構築時に Gemfile の探索を 1 回で済ませるようにしています。
