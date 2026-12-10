@@ -1,0 +1,1 @@
+同じく gc/default/default.c の GC の mark のコメントでマークアップの閉じ漏れを修正しています。
