@@ -1,0 +1,1 @@
+ここから CREF の Ractor shareable 化まわりの変更が続きます。共有不可なレシーバへの instance_exec などでも CREF が常に shareable として作られていたのを、self と next が shareable な場合だけ shareable として作り、他の Ractor に公開される時点で shareable 化するようにしています。
