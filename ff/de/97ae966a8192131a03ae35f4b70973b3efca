@@ -1,0 +1,1 @@
+NEWS の Dir.mkdir と Dir.rmdir の項目でキーワード引数が recursive と誤って書かれていたのを parents に修正しています。 [ruby-core:126687] [Feature #22312]
