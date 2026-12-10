@@ -1,0 +1,1 @@
+ここから C API ドキュメントの Doxygen 警告まわりの修正が続きます。template/Doxyfile.tmpl から、Doxygen 1.17.0 で廃止された DOT_MULTI_TARGETS オプションを削除しています。
