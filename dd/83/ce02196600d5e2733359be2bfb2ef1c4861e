@@ -1,0 +1,1 @@
+同じく rb_postponed_job_trigger() のドキュメントコメントで、存在しない Doxygen コマンド @params[in] を @param[in] に修正しています。
