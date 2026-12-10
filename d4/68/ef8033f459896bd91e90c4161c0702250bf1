@@ -1,0 +1,1 @@
+同じく rb_reg_match_pre() の Doxygen 用コメントで、Perl の prematch 変数の表記を Doxygen で崩れないように修正しています。
