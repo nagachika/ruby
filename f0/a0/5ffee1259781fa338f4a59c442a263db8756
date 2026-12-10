@@ -1,0 +1,1 @@
+同じく include/ruby/internal/warning_push.h の対応する @cond のない @endcond を削除しています。
