@@ -1,0 +1,1 @@
+bundler の fetcher の spec で、rubygems/request を読み込んでから HTTP クライアントを退避するように修正しています。
