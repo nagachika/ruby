@@ -1,0 +1,1 @@
+rubygems で gem signin で API キーのスコープをカスタマイズする際に、対象の gem を指定できるようにしています。
