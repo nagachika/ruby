@@ -1,0 +1,1 @@
+同じく他の Ractor に公開される CREF の refinements テーブルも freeze して shareable にするようにしています。
