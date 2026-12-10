@@ -1,0 +1,1 @@
+同じく include/ruby/internal/dllexport.h の対応する @cond のない @endcond を削除しています。
