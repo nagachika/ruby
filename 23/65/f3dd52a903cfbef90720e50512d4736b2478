@@ -1,0 +1,1 @@
+ZJIT で RubyVM::ZJIT.max_compile_time_ns を引き上げても、一度上限に達して止まったコンパイルが再開されていなかったのを修正しています。 [ruby-core:127942] [Bug #22739]
