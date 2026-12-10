@@ -1,0 +1,1 @@
+同じく VM_CHECK_MODE のビルドで、到達可能な CREF が shareable か自 Ractor のものであることをアサーションで確認するようにしています。
