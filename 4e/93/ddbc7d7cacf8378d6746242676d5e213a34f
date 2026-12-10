@@ -1,0 +1,1 @@
+拡張ライブラリ openssl で OpenSSL::SSL::SSLContext#sigalgs= と #client_sigalgs= の rdoc 用コメントに、対応する OpenSSL の man page への参照と設定例を追加しています。
