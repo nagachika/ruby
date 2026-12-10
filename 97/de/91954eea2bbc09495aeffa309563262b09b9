@@ -1,0 +1,1 @@
+標準添付ライブラリ net/http で Net::HTTP#key の rdoc 用コメントを、クライアント証明書の秘密鍵で RSA と DSA しか書いてなかったのを任意の OpenSSL::PKey::PKey を受け付けるという説明に修正しています。 [ruby-core:125491] [Feature #22068]
