@@ -1,0 +1,1 @@
+ここから tool/gen-github-release.rb の改善が続きます。GitHub Release の本文が上限の 125,000 文字を超えないよう、収まる分だけ項目をピックアップするようにしています。
