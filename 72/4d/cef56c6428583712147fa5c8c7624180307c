@@ -1,0 +1,1 @@
+同じく拡張ライブラリ openssl の DTLS 対応で、OpenSSL::SSL::DTLSSocket のブロッキングメソッドが下位ソケットを待つだけだったためハンドシェイクメッセージの喪失時に再送されなかったのを、OpenSSL::SSL::SSLSocket#blocking を上書きして OpenSSL::SSL::DTLSSocket#event_timeout を上限に待ち OpenSSL::SSL::DTLSSocket#handle_events で再送してから再試行するようにし、呼び出し側のタイムアウトは操作全体の上限として維持しています。
