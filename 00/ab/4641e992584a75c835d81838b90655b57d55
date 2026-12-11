@@ -1,0 +1,1 @@
+同じく Hash#transform_keys! で、ブロックの中で receiver が freeze されても古いキーが削除されてしまう不具合を修正しています。古いキーを削除する直前に rb_hash_modify_check() で変更可能か確認し、freeze されていれば削除の前に FrozenError を発生させるようにしています。
