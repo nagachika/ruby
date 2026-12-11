@@ -1,0 +1,1 @@
+super の呼び出し先が attr_reader や attr_writer で定義されたメソッドだった場合に、Ractor 間で共有される call cache の cc->call が呼び出しのたびに書き換えられ、別 Ractor と競合して assertion で異常終了になることがあった不具合を修正しています。attr のインデックスキャッシュが receiver の shape と照合されるようになり super 経由でも高速パスが安全になったため、vm_search_super_method() で cc->call を vm_call_super_method() に戻すリセットを削除しています。
