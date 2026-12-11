@@ -1,0 +1,1 @@
+同じく Hash#default_proc= で引数の to_proc の中で receiver が freeze されても default proc が設定されてしまう不具合を修正しています。to_proc による変換の後、設定する直前に rb_hash_modify_check() で変更可能か確認し直すようにしています。
