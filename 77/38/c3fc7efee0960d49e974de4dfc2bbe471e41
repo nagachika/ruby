@@ -1,0 +1,1 @@
+拡張ライブラリ date で日付文字列の解析に使う Regexp やテーブルを初回使用時に static 変数へ遅延構築していたため、複数 Ractor から使うと不整合が起き、構築したオブジェクトも shareable でなく最初に構築した Ractor の所有物になっていた不具合を修正しています。static の読み出しを atomic load にし、新しく作ったオブジェクトは rb_ractor_make_shareable() してから compare-and-swap で atomic に共有するようにしています。
