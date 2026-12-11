@@ -1,0 +1,1 @@
+ae83c6d4ab6c341e95c9b611fffb6b5ec8d8ffd2 の続きで、ZJIT で定数が変更されたときに不要に GC を無効化しないようにしています。rb_zjit_constant_state_changed() が常に全 Ractor を止める barrier と GC の無効化を行なっていたのを、まず VM lock だけを取って、その定数名に依存する patch point がなければそのまま戻り、ある場合だけ barrier と GC の無効化を行なうようにしています。 https://github.com/ruby/ruby/pull/20651
