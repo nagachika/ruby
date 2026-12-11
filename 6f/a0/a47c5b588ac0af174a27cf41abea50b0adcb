@@ -1,0 +1,1 @@
+f55e0e8f88d3bfbbca5853b252159ce85e8028f3 の続きで、ZJIT で GC の root mark の際に全 JITFrame ではなく JITFrame が参照する ISeq の重複のない集合を mark するようにして、同じ ISeq を何度も mark するコストを削減しています。
