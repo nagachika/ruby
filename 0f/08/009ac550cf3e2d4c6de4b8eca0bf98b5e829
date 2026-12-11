@@ -1,0 +1,1 @@
+ISeq のバイナリフォーマットからの load 時の rb_iseq_load_from_binary() でバッファが struct ibf_header より短い場合にヘッダぶんをバッファの領域外まで読んでしまう可能性があったため、共通の ibf_load_setup_bytes() でヘッダサイズをチェックして RuntimeError を発生させるようにしています。
