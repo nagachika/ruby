@@ -1,0 +1,1 @@
+ここから拡張ライブラリ openssl の DTLS 対応の関連の修正が続きます。まず OpenSSL::SSL::Session.new が引数の判定に rb_obj_is_instance_of() を使っていたため OpenSSL::SSL::SSLSocket のサブクラスのインスタンスを文字列として扱い TypeError になっていた不具合を、rb_obj_is_kind_of() を使うようにして修正しています。
