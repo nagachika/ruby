@@ -1,0 +1,1 @@
+同じ Dir オブジェクトを複数スレッドから同時に操作すると close と競合してディレクトリストリームの状態が壊れたり use-after-free になったりする可能性があった不具合を修正しています。構造体 dir_data に使用中スレッドを記録し、別スレッドが使用中なら IOError を発生させるようにして、Dir#read、Dir#each、Dir#rewind、Dir#seek、Dir#tell、Dir#close などを使用区間内で行なうようにしています。Dir.open のブロック形式ではブロック実行中は開いたスレッドに固定されます。
