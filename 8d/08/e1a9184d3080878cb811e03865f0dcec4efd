@@ -1,0 +1,1 @@
+同じく拡張ライブラリ openssl の DTLS 対応で、これまで OpenSSL::SSL::SSLContext は常に TLS_method() で作成され DTLS を使えなかったため、DTLS_method() で作成する OpenSSL::SSL::SSLContext.dtls と OpenSSL::SSL::SSLSocket のサブクラス OpenSSL::SSL::DTLSSocket を追加しています。OpenSSL::SSL::DTLSSocket.new はコンテキストが渡されなければ OpenSSL::SSL::SSLContext.dtls を使います。
