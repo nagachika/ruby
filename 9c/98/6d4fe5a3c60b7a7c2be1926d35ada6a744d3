@@ -1,0 +1,1 @@
+命令を持たない dummy iseq に対して ISeq#to_a を呼ぶと異常終了する不具合を修正しています。460409f073592d938127bfb25a6049f8907cf4ef 以降そうした iseq では insns_info.info が NULL になりますが、rb_iseq_node_ids() が無条件に参照していたため、ruby/debug の ObjectSpace.each_iseq 経由で見つけた iseq に ISeq#to_a を呼ぶと NULL 参照になっていました。iseq.h の rb_iseq_node_ids() で info が NULL ならサイズ 0 の空文字列を返すようにしています。
