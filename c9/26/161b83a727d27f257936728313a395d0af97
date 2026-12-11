@@ -1,0 +1,1 @@
+モジュールを include した時に作られる ICLASS がモジュールのクラス変数のキャッシュテーブル cvc_tbl を alias したまま古いテーブルを指し、GC.compaction 時に解放済みスロットを読んで use-after-free になる可能性があった不具合を修正しています。ICLASS classext に cvc_tbl をコピーしないようにしています。 [ruby-core:127946] [Bug #22742]
