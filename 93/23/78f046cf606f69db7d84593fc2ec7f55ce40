@@ -1,0 +1,1 @@
+NEWS.md の Stdlib updates 節に OpenSSL::PKey::PKey#encapsulate と OpenSSL::PKey::PKey#decapsulate による ML-KEM 対応、OpenSSL::HPKE の追加、rubygems の ML-DSA による gem 署名など、耐量子暗号関連の変更を追記しています。
