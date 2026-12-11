@@ -1,0 +1,1 @@
+拡張ライブラリ openssl で AWS-LC でも OpenSSL 3.x と同様に読み込み BIO の BIO_eof() が真のときだけ予期しない EOF を報告するようになったため、bio_bread0() の BIO_FLAGS_IN_EOF 設定と bio_ctrl() の BIO_CTRL_EOF 処理を AWS-LC でも有効にしています。
