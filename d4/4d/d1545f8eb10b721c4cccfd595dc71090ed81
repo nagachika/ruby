@@ -1,0 +1,1 @@
+test/ruby/test_io.rb の test_readpartial_gc_compact で、子プロセスが ensure 節を実行できずに終了した時に、fork した writer プロセスがパイプを開いたまま生き続けてテストがハングする不具合を修正しています。writer 側で delays パイプの書き込み側を閉じるようにしています。
