@@ -1,0 +1,1 @@
+time.c の gmtimew() で閏秒を含むタイムゾーンの分岐で result->zone を設定しておらず、未初期化の値が write barrier に渡される可能性があった不具合を修正しています。
