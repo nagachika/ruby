@@ -1,0 +1,1 @@
+ここから変換や callback の呼び出し先で receiver が freeze されても破壊的操作が進んでしまう不具合の修正が続きます。まず String#slice! で、インデックスの to_int の中で receiver が freeze されても文字が削除されてしまう不具合を修正しています。実際に削除する直前に str_modify_keep_cr() で変更可能か確認し直し、FrozenError を発生させるようにしています。
