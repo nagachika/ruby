@@ -1,0 +1,1 @@
+NEWS.md の Core classes updates 節に、未実装の抽象メソッドが呼ばれたときに使う新しい例外クラス AbstractMethodError の導入を追記しています。 [ruby-core:109207] [Feature #18915]
