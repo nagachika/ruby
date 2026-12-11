@@ -1,0 +1,1 @@
+gems/bundled_gems と NEWS の bundled gems のバージョンリストの debug, power_assert, rexml, net-imap のバージョンを更新しています。debug は 1.11.2 のリリースにより commit hash の指定を外し、test-unit は 3.8.0 で typeprof のテストのため commit hash 指定で固定しています。
