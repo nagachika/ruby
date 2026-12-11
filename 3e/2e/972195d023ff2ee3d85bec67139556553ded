@@ -1,0 +1,1 @@
+Ractor.shareable_proc、Ractor.shareable_lambda、Ractor.new が unshareable な外側の変数を参照するブロックに対して送出する Ractor::IsolationError のメッセージにオブジェクトの inspect 結果を含めていたため、巨大なオブジェクトグラフでは inspect が終わらず test-unit 3.8.0 経由の TypeProf のシナリオテストが実行できなかったのを、NoMethodError と同様に inspect せずクラス名を使うように変更しています。 https://github.com/ruby/ruby/pull/20664
