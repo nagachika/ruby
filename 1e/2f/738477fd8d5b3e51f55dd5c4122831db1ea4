@@ -1,0 +1,1 @@
+Ractor#monitor と Ractor#unmonitor に Ractor::Port でない引数を渡すと異常終了する不具合を修正しています。引数の型を確認せずに構造体 ractor_port として扱っていたので Ractor::Port でなければ TypeError を発生させるようにしています。
