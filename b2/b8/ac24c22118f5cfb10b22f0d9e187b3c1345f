@@ -1,0 +1,1 @@
+YJIT の arm64 バックエンドで 64 ビット未満のメモリオペランドの displacement が 9 ビットに収まらない場合に assertion に失敗して異常終了する不具合を修正しています。最後に保存した SP から 32 スロット以上上にある静的 Symbol の receiver の guard で起きていました。split_memory_address() でのアドレス計算を 64 ビットで行いロード側は元の幅を保つようにしています。 [ruby-core:127922] [Bug #22736]
