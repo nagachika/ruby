@@ -1,0 +1,1 @@
+rubyspec の Proc#source_location の spec に、仮引数リストが複数行にまたがる lambda リテラルが -> の行を返すことのテストを追加しています。 ee37bd0708a09cb44fd13664ea7000c82dec1b80 に対応するテストですね。 [ruby-core:127812] [Bug #22709]
