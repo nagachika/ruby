@@ -1,0 +1,1 @@
+prism で RubyVM::InstructionSequence.compile_prism や RubyVM::InstructionSequence.compile_file_prism に frozen_string_literal: オプションを渡しても、RubyVM::InstructionSequence.compile_option の既定値に上書きされて無視されてしまう不具合を修正しています。pm_options_frozen_string_literal_init() の呼び出しをソース読み込み時からオプション初期化時に移し、既定値を入れた後に呼び出し固有のオプションで上書きする順序にしています。
