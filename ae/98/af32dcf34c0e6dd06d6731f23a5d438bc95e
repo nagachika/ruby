@@ -1,0 +1,1 @@
+同じく拡張ライブラリ openssl の DTLS 対応で、#if 0 で無効化されていた DTLS 用の定数 OpenSSL::SSL::OP_NO_QUERY_MTU、OpenSSL::SSL::OP_COOKIE_EXCHANGE、OpenSSL::SSL::OP_CISCO_ANYCONNECT を定義するようにしています。ただし OpenSSL::SSL::OP_NO_QUERY_MTU と OpenSSL::SSL::OP_COOKIE_EXCHANGE は必要な MTU や cookie callback を Ruby から設定できないため現時点では使えません。
