@@ -1,0 +1,1 @@
+同じく拡張ライブラリ openssl の DTLS 対応で、OpenSSL 3.2 で追加された SSL_get_event_timeout() と SSL_handle_events() を OpenSSL::SSL::DTLSSocket#event_timeout と OpenSSL::SSL::DTLSSocket#handle_events として追加し、ノンブロッキング利用時にハンドシェイクメッセージの再送タイマーを扱えるようにしています。
