@@ -1,0 +1,1 @@
+IO::Buffer.for で既に IO 処理などの tmplock 中の文字列に対して入れ子で呼び出して失敗した際に、外側のロックまで解除してしまっていた不具合を修正しています。rb_str_locktmp() に成功した場合だけ ensure 節で rb_str_unlocktmp() するようにしています。
