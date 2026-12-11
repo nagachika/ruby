@@ -1,0 +1,1 @@
+GC の sweep 性能が劣化したため 09cfdea5da228b2ec76d1545f55e7557d49dd637 の valgrind 対策を revert しています。 [ruby-core:127945] [Bug #22741]
