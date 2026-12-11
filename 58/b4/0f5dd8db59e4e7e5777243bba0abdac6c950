@@ -1,0 +1,1 @@
+7738c3fc7efee0960d49e974de4dfc2bbe471e41 の続きで、拡張ライブラリ date の Init_date_core() で作られて全 Ractor で使われる Rational の half_days_in_day と day_in_nanoseconds が freeze されているだけで Ractor shareable ではなかったのを、rb_ractor_make_shareable() で shareable にするようにしています。別 Ractor で Marshal された Date を読み込んだときにメイン Ractor の unshareable なオブジェクトを参照してしまう不具合の修正です。
