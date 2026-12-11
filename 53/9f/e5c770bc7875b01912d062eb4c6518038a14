@@ -1,0 +1,1 @@
+同じく拡張ライブラリ openssl の DTLS 対応で、OpenSSL::SSL::SSLContext のアロケータ ossl_sslctx_s_alloc() の本体を sslctx_alloc() に切り出し、SSL_CTX_new() に渡す SSL_METHOD を呼び出し側が選べるようにリファクタリングしています。
