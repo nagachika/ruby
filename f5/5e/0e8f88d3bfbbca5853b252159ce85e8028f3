@@ -1,0 +1,1 @@
+ZJIT で GC の root mark の際に JITFrame が参照する ISeq を mark する時間を gc_time に計上するようにしています。
