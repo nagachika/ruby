@@ -1,0 +1,1 @@
+NEWS.md の更新された default gems と bundled gems の節に、手作業で更新されていた rexml と rss のバージョンと、RubyGems、bundler、psych の最新のリリースリンクを追記しています。
