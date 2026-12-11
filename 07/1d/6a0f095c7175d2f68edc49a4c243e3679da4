@@ -1,0 +1,1 @@
+VM の opt_new 命令で Hash.new(capacity: -1) のように負の capacity が渡された時に巨大なサイズとして解釈されないよう rb_hash_alloc_with_capacity_estimate() で 0 として扱うようにしています。
