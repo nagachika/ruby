@@ -1,0 +1,1 @@
+rb_profile_frame_absolute_path() が返す "<cfunc>" と get_eval_default_path() が返す "(eval)" のパス文字列を、初回呼び出し時の遅延初期化ではなく起動時に fstring として作成するようにして、Ractor 間のデータ競合をなくしています。"<cfunc>" は frozen になります。
