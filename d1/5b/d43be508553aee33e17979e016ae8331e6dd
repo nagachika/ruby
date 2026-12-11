@@ -1,0 +1,1 @@
+ZJIT で中間表現 HIR の IsBitEqual 命令の両辺の型が一致しない場合に false に定数畳み込みするようにしています。 https://github.com/ruby/ruby/pull/20214
