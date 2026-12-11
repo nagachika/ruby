@@ -1,0 +1,1 @@
+同じく拡張ライブラリ openssl の DTLS 対応で、OpenSSL::SSL::SSLContext#min_version= と OpenSSL::SSL::SSLContext#max_version= および OpenSSL::SSL::SSLSocket の同名メソッドで :DTLS1、:DTLS1_2、:DTLS1_3 を受け付けるようにし、定数 OpenSSL::SSL::DTLS1_VERSION、OpenSSL::SSL::DTLS1_2_VERSION、OpenSSL::SSL::DTLS1_3_VERSION（OpenSSL 4.1 以降）を追加しています。
