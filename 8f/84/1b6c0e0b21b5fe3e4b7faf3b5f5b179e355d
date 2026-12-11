@@ -1,0 +1,1 @@
+prism で、メソッド呼び出しのキーワード引数部分を表す KeywordHashNode に、すべての要素がキーワード splat であることを示す CONTAINS_ONLY_SPLATS フラグを追加しています。CRuby のコンパイラが高速パスを使い分けるための情報を parser 側で持てるようにするものです。 https://github.com/ruby/prism/pull/4549
