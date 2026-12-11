@@ -1,0 +1,1 @@
+ZJIT で命令プロファイラが Object Space の slot への割り当てを行わなくなったため、プロファイリング中に GC を無効化する必要がなくなったのでやめています。 https://github.com/ruby/ruby/pull/20601
