@@ -1,0 +1,1 @@
+rubygems の Gem::RequestSet::GemDependencyAPI で、group や platform によって除外される git gem のリポジトリまで clone されてしまう不具合を修正しています。git ソースの gem がオプション処理時点で git set に登録されていたのを、除外判定を通過した後で登録するようにしています。
