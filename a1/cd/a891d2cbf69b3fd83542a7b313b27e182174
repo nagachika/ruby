@@ -1,0 +1,1 @@
+51b05c306b75bc02484c7d5ff0332b8812ae7fdd の続きで、file.c の apply2files() の失敗時処理を errnum とパスとコールバック引数を受け取るハンドラを引数で渡す形に一般化し、utime_failed() の特殊扱いと File.unlink の recursive: true 時の RuntimeError の送出をそれぞれのハンドラに移しています。
