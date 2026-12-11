@@ -1,0 +1,1 @@
+d44dd1545f8eb10b721c4cccfd595dc71090ed81 の続きで、test/ruby/test_io.rb の test_readpartial_gc_compact で ensure 節で reader スレッドを join しないようにして、join 時に reader の例外が再送出されて assert_nothing_raised の失敗を上書きしエラーとして報告されるのを防いでいます。
