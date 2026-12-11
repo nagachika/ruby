@@ -1,0 +1,1 @@
+VM 命令 opt_new で特異クラスに対して Hash.new や String.new の特殊化を使わないようにして、{}.singleton_class.new などが TypeError にならずにオブジェクトを割り当ててしまっていた不具合を修正しています。
