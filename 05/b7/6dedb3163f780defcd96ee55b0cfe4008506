@@ -1,0 +1,1 @@
+68138fbe13878d79bcb048520ab0bb4d7c185732 の続きで、tool/update-bundled_gems.rb の pinned に test-unit を追加し、日次の bundled gems 自動更新で test-unit が 3.8.0 に上がって typeprof のテストが失敗し他の gem の更新まで止まるのを防いでいます。
