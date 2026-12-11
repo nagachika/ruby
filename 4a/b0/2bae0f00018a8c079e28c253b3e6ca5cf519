@@ -1,0 +1,1 @@
+TracePoint のフックの :raise イベントの中で例外が発生すると raised フラグが立ったまま残り、次に raise すると fatal になりスレッドへの割り込みも無視されるようになっていた不具合を、vm_trace.c の exec_hooks_protected() でフックから例外で脱出する場合はフラグを立て直さないようにして修正しています。
