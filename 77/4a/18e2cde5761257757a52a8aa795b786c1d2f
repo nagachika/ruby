@@ -1,0 +1,1 @@
+prism で解決できない明示的なエンコーディング名や ASCII 非互換なソースエンコーディングを ArgumentError にするよう修正し、node の inspect でソースエンコーディングを尊重するようにし、"4.0." のような空のパッチ番号を持つバージョン文字列を拒否するようにしています。 https://github.com/ruby/prism/pull/4548
