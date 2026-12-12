@@ -1,0 +1,1 @@
+Encoding#ascii_compatible? の rdoc 用コメントで ASCII 互換とは ASCII 文字が US-ASCII の 1 バイトで表されることである一方、0x00..0x7F のバイトが常に ASCII 文字とは限らないことなど詳しく説明しています。
