@@ -1,0 +1,1 @@
+拡張ライブラリ openssl で OpenSSL::Digest#squeeze を追加しています。SHAKE のような XOF から指定した長さの出力を繰り返し取り出せるようにするもので、OpenSSL 3.3 以降と AWS-LC で利用できます。
