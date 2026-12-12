@@ -1,0 +1,1 @@
+78f7c2012d1193ef4e82454fbe2d942909065b45 の続きで、標準添付ライブラリ ipaddr の凍結した IPAddr のテストを追加し、IPAddr#to_range が正しい範囲を返すことと、prefix= や zone_id= での変更が FrozenError になることを確認しています。 https://github.com/ruby/ipaddr/pull/153
