@@ -1,0 +1,1 @@
+7623b36b62e4b8d07bf01eb0cc160fb90fddcda4 で修正された unicode_properties.rdoc の見出しレベルが再生成で戻らないよう、生成用テンプレート template/unicode_properties.rdoc.tmpl の見出しレベルも修正しています。
