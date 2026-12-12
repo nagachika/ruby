@@ -1,0 +1,1 @@
+compile.c の iseq_set_exception_table() で、catch table の retry エントリに記録する stack の深さが 1 つ深くなっていた不具合を修正しています。continuation ラベルの位置ではなく end ラベルの stack の深さを使うようにしています。
