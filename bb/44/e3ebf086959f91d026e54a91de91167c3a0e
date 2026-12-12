@@ -1,0 +1,1 @@
+拡張ライブラリ zlib の Zlib::Inflate#inflate のブロック渡し方式で前回の呼び出しで保留されていた出力を yield したところでブロックが break や例外で抜けると今回の入力が失われ、後で Zlib::BufError になっていた不具合を修正しています。zstream_run_try() で入力の追加を保留出力の yield より前に行うようにしています。
