@@ -1,0 +1,1 @@
+同じく参照リストの整形で #inspect を呼ぶ部分を rb_protect() から rb_rescue() に置き換えています。StandardError 以外の例外や throw が握りつぶされず伝播するようになります。
