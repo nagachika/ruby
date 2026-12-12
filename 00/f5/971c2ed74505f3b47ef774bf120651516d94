@@ -1,0 +1,1 @@
+使われなくなっていた RJIT 向けの tool/ruby_vm/views/lib/ruby_vm/rjit/instruction.rb.erb を削除しています。
