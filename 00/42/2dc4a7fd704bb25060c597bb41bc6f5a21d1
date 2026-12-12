@@ -1,0 +1,1 @@
+tool/commit-email.rb で sendmail に -i オプションを渡すようにしています。quoted-printable 化でピリオドだけの行ができると sendmail がメッセージの終端とみなして以降を捨ててしまうため。
