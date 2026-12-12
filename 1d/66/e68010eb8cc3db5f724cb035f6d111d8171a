@@ -1,0 +1,1 @@
+ZJIT で inline 化の判定をすべて should_inline() の中に集めるようにリファクタリングしています。非ローカル return を変換できるブロックの判定を呼び出し側から移しています。 https://github.com/ruby/ruby/pull/20679
