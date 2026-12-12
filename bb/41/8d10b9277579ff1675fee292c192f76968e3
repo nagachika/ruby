@@ -1,0 +1,1 @@
+MemoryView の操作をメイン Ractor からのみに制限しています。従来はどの Ractor からでも共有不可なオブジェクトをグローバルな registry に登録して他の Ractor から読めたため Ractor の隔離が破れていました。非メイン Ractor からの呼び出しは Ractor::IsolationError にしています。
