@@ -1,0 +1,1 @@
+minor GC の sweep が遅くなっていた件への対応として GC の sweep ループを高速化しています。gc_sweep_register_free_slot() の条件付き書き込みを呼び出し元に移し、free region の状態をローカル変数で扱うようにして sweep 時間を短縮しています。 [ruby-core:127945] [Bug #22741]
