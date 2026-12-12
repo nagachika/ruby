@@ -1,0 +1,1 @@
+拡張ライブラリ psych のテストでインスタンス変数つきバイナリ文字列の dump 結果を Psych.load で読み戻していたのは、!ruby/string タグを許可しないため失敗するので Psych.unsafe_load で読み戻すように修正しています。
