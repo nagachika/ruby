@@ -1,0 +1,1 @@
+st.c で st_replace_no_check() を st_replace() に統合するリファクタリング。2d6a40d02df7755d2fec1bb7899ff9b4ed2d93a1 でチェックが削除され両者が実質同じになっていたためです。
