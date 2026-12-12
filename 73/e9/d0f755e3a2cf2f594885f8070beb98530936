@@ -1,0 +1,1 @@
+拡張ライブラリ openssl で OpenSSL::SSL::SSLContext の #cert_store と #ca_file、#ca_path を組み合わせて設定した場合に警告を出力するようにしています。#ca_file、#ca_path は設定済みの OpenSSL::X509::Store を書き換えてしまい、信頼する CA の集合が書き方で変わる危険な挙動になるためで、将来エラーにする予定の非推奨化です。
