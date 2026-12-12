@@ -1,0 +1,1 @@
+拡張ライブラリ openssl で出力長が不明な OpenSSL::Digest に対して #digest を呼んだ場合に OpenSSL::Digest::DigestError を発生させるようにしています。OpenSSL 3.4 以降の SHAKE では EVP_MD_CTX_size() が -1 を返すためで、OpenSSL::Digest#inspect が例外にならないようにもしています。
