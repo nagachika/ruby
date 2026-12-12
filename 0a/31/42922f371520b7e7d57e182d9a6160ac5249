@@ -1,0 +1,1 @@
+ZJIT で inline 化されたブロック内の非ローカル return を、条件を満たす場合に throw ではなく通常の return にコンパイルできるようにしています。ensure 節や TracePoint の return/b_return イベントに影響しない場合に限り、ブロックと yield するメソッドのフレームを畳んで return しインタプリタへの再入を回避します。 https://github.com/ruby/ruby/pull/20197
