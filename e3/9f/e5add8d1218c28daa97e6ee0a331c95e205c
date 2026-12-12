@@ -1,0 +1,1 @@
+UnboundMethod#inspect でサブクラスで alias や可視性変更をした ZSUPER メソッドについて定義クラスだけが表示され、実際には存在しないメソッド名のように見えていた不具合を修正しています。owner が defined_class と異なる場合は "B(A)#foo" のように owner も表示するようにして、Method#inspect と一致させています。 [ruby-core:127809] [Bug #22708]
