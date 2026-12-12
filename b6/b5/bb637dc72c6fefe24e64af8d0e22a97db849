@@ -1,0 +1,1 @@
+String#grapheme_clusters などが使う UTF-8 用の \X 正規表現のキャッシュを複数の Ractor が同時に初回利用すると両方が compile して片方が leak したり、公開の順序が保証されなかったりする race condition を修正しています。CAS で atomic に公開し、先を越された場合は自分の分を解放するようにしています。
