@@ -1,0 +1,1 @@
+拡張ライブラリ json の rdoc 用コメントで信頼できない入力に対して使うと危険な parse/generate のオプションにその旨を明記しています。max_nesting や allow_duplicate_key、allow_nan、object_class などについて注記し、decimal_class と on_load の説明も追加しています。
