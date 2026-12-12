@@ -1,0 +1,1 @@
+File.unlink の recursive: true による再帰削除に one_file_system オプションを追加しています。デフォルトが true で、トップレベルの引数と異なるファイルシステム上のディレクトリには再帰せず skip します。 [ruby-core:127866] [Feature #22726]
