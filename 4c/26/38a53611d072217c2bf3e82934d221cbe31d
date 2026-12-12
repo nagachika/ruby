@@ -1,0 +1,1 @@
+Refinements の using_iclasses を記録する隠し WeakMap を Ractor shareable にしています。複数の Ractor からアクセスされ得るうえ、弱参照マップのため所有 Ractor の GC 中にエントリが変更されることがあったため、rb_wmap_new_hidden_shareable() で作成するようにしています。
