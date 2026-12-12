@@ -1,0 +1,1 @@
+標準添付ライブラリ ipaddr で、IPAddr.new("192.168.1.0/24").freeze.succ のように凍結した IPAddr から非破壊的に新しいインスタンスを返すメソッドが FrozenError になっていた不具合を修正しています。複製に clone(freeze: false) を使うことで、receiver を変更せずに新しいアドレスを組み立てられるようにしています。
