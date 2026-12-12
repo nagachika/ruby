@@ -1,0 +1,1 @@
+同じく Linux では statx(2) の stx_mnt_id を使ってファイルシステムのマウント境界を判定するようにしています。st_dev の比較だけでは同じデバイス上の bind mount を見分けられないためです。 [ruby-core:127866] [Feature #22726]
