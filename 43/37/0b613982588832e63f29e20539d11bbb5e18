@@ -1,0 +1,1 @@
+特異クラスを持つ Set や Range で Marshal.dump が失敗したり Range が Struct としてダンプされたり、Set の Ractor 間コピーが失敗したりする不具合を修正しています。compat allocator の検索で特異クラスを除外していたのを、rb_class_real() で実クラスの allocator を引くようにし、検索を rb_marshal_compat_lookup() に一本化しています。
