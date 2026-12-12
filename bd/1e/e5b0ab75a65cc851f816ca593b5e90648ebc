@@ -1,0 +1,1 @@
+Ruby 4.1 のリリースに向けて、.github/workflows/sync_default_gems.yml で default gems の自動同期を無効化しています。
