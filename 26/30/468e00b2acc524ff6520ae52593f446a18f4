@@ -1,0 +1,1 @@
+tool/update-bundled_gems.rb で test-unit のバージョンを固定していた 05b76dedb3163f780defcd96ee55b0cfe4008506 を revert しています。
