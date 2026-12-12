@@ -1,0 +1,1 @@
+拡張ライブラリ psych で 2 GiB 以上の scalar を libyaml に渡す際に例外を発生させるようにしています。長さを int に cast していたため切り詰められ、libyaml に誤った長さをコピーさせる可能性があったのを RSTRING_LENINT() を使うように修正しています。
