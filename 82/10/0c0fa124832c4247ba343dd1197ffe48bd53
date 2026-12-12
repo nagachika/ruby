@@ -1,0 +1,1 @@
+Process::Status#initialize_copy が定義されておらず、dup や clone したオブジェクトが pid も status も 0 の未初期化状態になっていた不具合を修正しています。元の構造体の内容を複製先にコピーするようにしています。
