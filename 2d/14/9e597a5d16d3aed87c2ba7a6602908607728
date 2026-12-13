@@ -1,0 +1,1 @@
+ZJIT でメソッドとブロックの両方を inline 化した場合にブロック内の break も throw ではなく jump にコンパイルできるようにしています。ensure 節や TracePoint の return/b_return イベントに影響する場合は従来どおり throw を残します。 https://github.com/ruby/ruby/pull/20687
