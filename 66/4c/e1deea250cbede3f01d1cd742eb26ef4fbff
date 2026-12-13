@@ -1,0 +1,1 @@
+prism で Unicode 18 の文字属性を扱えるようにし Ruby 4.1 以降でのみ有効になる大文字や数字をバージョンごとに判定できるようにしています。ああーそうか Unicode の更新は parser の実装にも影響するのか。 https://github.com/ruby/prism/pull/4550
