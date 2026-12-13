@@ -1,0 +1,1 @@
+prism の構文木の構造やノード ID の割り当て方の互換性を表す AST version を導入し pm_ast_version() と Ruby::Prism::AST_VERSION で取得できるようにしています。 https://github.com/ruby/prism/pull/4551
