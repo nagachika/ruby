@@ -1,0 +1,1 @@
+rb_intern() に文字列リテラルを渡した場合や CONST_ID で ID をキャッシュする static 変数へのアクセスが複数の Ractor から同時に行なわれると data race になっていた不具合を修正しています。include/ruby/internal/symbol.h で atomic な load/store を使うようにしています。
