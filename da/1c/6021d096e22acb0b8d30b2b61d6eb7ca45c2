@@ -1,0 +1,1 @@
+rb_integer_unpack() にワード数 0 と INTEGER_PACK_2COMP を渡すと、符号判定でバッファの手前を読んでしまう不具合を修正しています。bignum.c の高速パスの符号判定に src_size と num_bdigits が 0 でないことのチェックを追加しています。通常の Ruby メソッドから呼ばれる場合には通りませんが C API で直接呼ぶと発生する可能性があり AddressSanitizer や valgrind で検出されていたようです。
