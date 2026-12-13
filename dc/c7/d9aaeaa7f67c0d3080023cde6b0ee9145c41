@@ -1,0 +1,1 @@
+ZJIT の Rust 製テストで、結果を使わない Object.new が最適化により削除されて GC が起きず、テストが意図どおりに動かなくなる可能性があったため、Object.new.freeze に変更しています。 https://github.com/ruby/ruby/pull/20701
