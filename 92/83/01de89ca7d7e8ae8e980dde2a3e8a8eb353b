@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで構造体 rb_iseq_param_flags の 15 個のビットフィールドを unsigned int から bool に変更して 2 バイトに収まるようにしています。パラメータ情報を 1 ワードに詰めるための下準備です。
