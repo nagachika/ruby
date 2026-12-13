@@ -1,0 +1,1 @@
+IO#isatty の rdoc 用コメントのサンプルコードで isatty の戻り値である true/false に対して close を呼んでた間違いを修正しています。
