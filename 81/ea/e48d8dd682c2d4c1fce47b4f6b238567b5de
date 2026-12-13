@@ -1,0 +1,1 @@
+ここから ISeq のパラメータ情報のメモリ使用量を削減する修正が続きます。まず vm_core.h で構造体 rb_iseq_constant_body の中に無名で入れ子になっていたパラメータ関連の構造体を、構造体 rb_iseq_param_flags、構造体 rb_iseq_param_keyword、構造体 rb_iseq_parameters として名前付きで切り出すリファクタリング。
