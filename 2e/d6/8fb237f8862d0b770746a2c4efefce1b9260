@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで構造体 rb_iseq_param_keyword の table フィールドを削除し、キーワード引数名のテーブルを local_table から計算するアクセサ iseq_param_keyword_table() で取得するようにしています。table は独立したバッファではなく local_table の一部を指すだけになっていたため。
