@@ -1,0 +1,1 @@
+Dir オブジェクトが使用中の Thread を保持する using_thread への書き込みで RGenGC 用の Write Barrier が設定されておらず、old 世代の Dir から young 世代の Thread への参照が remember set に記録されない不具合を修正しています。dir.c で RB_OBJ_WRITE() や RB_OBJ_WRITTEN() を使うようにしています。
