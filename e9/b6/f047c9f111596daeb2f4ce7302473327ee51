@@ -1,0 +1,1 @@
+Time.new の rdoc 用コメントで秒に Float や Rational を渡す例の出力が引数と食い違っていたのを修正しています。
