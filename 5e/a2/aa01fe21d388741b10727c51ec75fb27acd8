@@ -1,0 +1,1 @@
+キーワード引数を持つ iseq では構造体 rb_iseq_parameters と rb_iseq_param_keyword をひとつのバッファにまとめて確保するようにして keyword へのポインタ経由の参照をなくしています。
