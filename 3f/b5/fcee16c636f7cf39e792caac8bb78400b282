@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで、構造体 rb_iseq_constant_body のフィールドを並べ替えてフレーム push 時に読む iseq_encoded、stack_max、local_table_size、パラメータワード、local_table を先頭 32 バイトに集め、1 回の呼び出しで触れるキャッシュラインを 1 本にしています。
