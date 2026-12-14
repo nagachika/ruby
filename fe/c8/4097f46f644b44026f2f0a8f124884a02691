@@ -1,0 +1,1 @@
+同じく引数に文字を指定した String#lstrip!、String#rstrip!、String#strip! でもマルチバイト文字を取り除いて結果が ASCII 文字のみになっても coderange が VALID のまま残り、String#hash が等しい文字列と一致しなくなる不具合を修正しています。文字列を短くした場合に coderange をクリアするようにしています。
