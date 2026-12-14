@@ -1,0 +1,1 @@
+YJIT で true、false、nil に対する == が特殊化されず通常のメソッド呼び出しとしてコンパイルされていたので特殊化しています。TrueClass、FalseClass、NilClass に専用の == が追加された際に特殊化の割り当てが漏れていたのを修正しています。 https://github.com/ruby/ruby/pull/20702
