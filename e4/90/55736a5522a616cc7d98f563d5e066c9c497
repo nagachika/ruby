@@ -1,0 +1,1 @@
+ビルドシステムで生成物の前提条件や依存ファイルの変化を make が追跡できるようにしています。uncommon.mk の生成時に common.mk の !include 行を GNU make の include 行に変換し、make 自身に読み込ませるようにするなどしています。
