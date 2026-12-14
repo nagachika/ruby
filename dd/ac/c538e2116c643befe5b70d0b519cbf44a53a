@@ -1,0 +1,1 @@
+Method と UnboundMethod の clone および dup で、initialize_clone や initialize_dup が呼ばれる時点ではまだ内部データが初期化されておらず、その中で name や owner などを呼ぶと異常終了する可能性があった不具合を修正しています。複製先のデータを先に初期化してから rb_obj_clone_setup() や rb_obj_dup_setup() を呼ぶようにしています。
