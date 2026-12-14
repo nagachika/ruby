@@ -1,0 +1,1 @@
+d3d141a7d16e320679d6e83ce0c0dd8f3d4c029e からの続きで、tool/lastrev と win32/lastrev.bat でも upstream にまだ無いローカルコミットの最新タイトルを RUBY_LAST_COMMIT_TITLE として出力するようにしています。ブランチ名の長さ制限の -l/--limit オプションも追加しています。
