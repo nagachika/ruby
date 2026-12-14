@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで、ruby 定義のメソッドの呼び出し経路で構造体 rb_iseq_constant_body へのポインタを構造体 rb_method_iseq_t にキャッシュするようにして ISeq オブジェクト自体に触れずに呼び出せるようにしています。
