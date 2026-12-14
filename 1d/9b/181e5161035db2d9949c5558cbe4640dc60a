@@ -1,0 +1,1 @@
+String#force_encoding の rdoc 用コメントの例で valid_encoding? の結果が誤って true と書かれていた行を削除しています。
