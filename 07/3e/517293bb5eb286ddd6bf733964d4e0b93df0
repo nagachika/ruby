@@ -1,0 +1,1 @@
+RubyVM::InstructionSequence.load_from_binary が失敗して body が未確保の ISeq がヒープに残っていると、TracePoint を有効化した際に YJIT/ZJIT がその body を読んで異常終了する不具合を修正し、rb_jit_for_each_iseq() で実行可能でない ISeq を skip するようにしています。
