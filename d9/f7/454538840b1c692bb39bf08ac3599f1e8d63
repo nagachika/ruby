@@ -1,0 +1,1 @@
+NEWS に拡張ライブラリ coverage で branch カバレッジと method カバレッジの結果のキーとして使われる配列が frozen になったことを追記しています。
