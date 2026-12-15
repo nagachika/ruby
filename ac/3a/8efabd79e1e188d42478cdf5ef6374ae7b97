@@ -1,0 +1,1 @@
+417caed781add88218846295f70586989022578e からの続きで拡張ライブラリ psych で !ruby/struct タグのクラス名が Struct のサブクラスでない任意のクラスでも allocate して組み立てられてしまう不具合を修正しています。resolve_class から resolve_subclass に変更して Struct のサブクラスであることを確認し、そうでなければ ArgumentError を発生させるようにしています。
