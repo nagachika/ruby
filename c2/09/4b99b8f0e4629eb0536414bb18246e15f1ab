@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで、ISeq の構造体 rb_iseq_constant_body に外側スコープのローカル変数へのアクセス情報を rb_id_table で事前に保持していたのをやめ、アクセスがあるかどうかを示す 1 bit のフラグだけを保持し、Ractor.make_shareable や ZJIT が必要としたときに命令列を decode して表を構築するようにしています。
