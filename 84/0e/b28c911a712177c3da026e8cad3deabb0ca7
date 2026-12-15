@@ -1,0 +1,1 @@
+NEWS に、Class.allocate が TypeError を発生させるようになったことと、Class#initialize が削除され Class.new が Class の特異メソッドになったことを追記しています。
