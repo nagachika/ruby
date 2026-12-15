@@ -1,0 +1,1 @@
+件数指定付きの Enumerable#min、Enumerable#max、Enumerable#min_by、Enumerable#max_by で each に渡されたブロックが保存されて比較の最中に再入されると、内部バッファの再確保で異常終了する可能性がある不具合を修正しています。再入を検出して RuntimeError を発生させるようにし each が返った後のブロック呼び出しは無視するようにしています。
