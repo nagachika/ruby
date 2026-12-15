@@ -1,0 +1,1 @@
+標準添付ライブラリ ipaddr で IPAddr の succ などの複製を作るメソッドが clone(freeze: false) を呼ぶため、位置引数1つの initialize_clone を定義したサブクラスでは receiver が frozen でなくても ArgumentError になる不具合を修正しています。frozen な場合だけ clone(freeze: false) を呼ぶようにしています。
