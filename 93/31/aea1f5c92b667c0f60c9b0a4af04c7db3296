@@ -1,0 +1,1 @@
+073e517293bb5eb286ddd6bf733964d4e0b93df0 からの続きで、同じく load_from_binary の失敗で残った未ロードの ISeq を Coverage.result などでカバレッジを外す処理が読んで異常終了する不具合を修正し、remove_coverage_i() で未ロードの ISeq を skip するようにしています。
