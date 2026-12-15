@@ -1,0 +1,1 @@
+拡張ライブラリ strscan の rdoc 用コメントで、helper methods ページへのリンクが壊れる場合があったため、gemspec の rdoc_options に --page-dir=doc を追加して生成パスを揃え、リンクを strscan/helper_methods.md に変更しています。 https://github.com/ruby/strscan/pull/228
