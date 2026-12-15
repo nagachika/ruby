@@ -1,0 +1,1 @@
+NEWS でチケット参照を修正しています。Ruby::Prism の参照を Bug #22379 から Feature #22379 に変更し、不足していたリンク定義や Thread::Backtrace::Location#source_range などへのチケット参照を追記、C API の項目のセクションを移動しています。
