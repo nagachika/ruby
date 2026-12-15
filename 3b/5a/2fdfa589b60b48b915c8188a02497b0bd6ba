@@ -1,0 +1,1 @@
+a0efb783db245f23635b8e6ecb26ca7fa4d7cf98 からの続きで、Dir.mkdir / Dir.rmdir の parents: や File.unlink / File.delete の recursive: など再帰的なファイル操作を、今後の改善予定があるため実験的機能とし、NEWS と rdoc 用コメントにその旨を追記しています。 [ruby-core:126687] [Feature #22312]
