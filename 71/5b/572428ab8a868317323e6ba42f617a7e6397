@@ -1,0 +1,1 @@
+拡張ライブラリ socket で glibc の getaddrinfo(3) が数値の service を16ビットに切り詰めるため、TCPServer.new("127.0.0.1", 70000) がポート 4464 で listen してしまう不具合を修正しています。65535 を超える数値ポートは getaddrinfo(3) を呼ぶ前に Socket::ResolutionError にするようにしています。 https://github.com/ruby/ruby/pull/20374
