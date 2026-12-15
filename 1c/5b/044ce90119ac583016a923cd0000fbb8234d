@@ -1,0 +1,1 @@
+GC の incremental marking の途中で Ractor.new しても mark が完了しないことを確認するテストで、Ractor.new 中のオブジェクト確保によって偶然 mark が完了してしまう場合があるため、最大3回までやり直すようにしてテストの不安定な失敗を避けています。
