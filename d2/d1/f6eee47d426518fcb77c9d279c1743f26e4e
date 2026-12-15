@@ -1,0 +1,1 @@
+拡張ライブラリ strscan で UTF-8 文字列で StringScanner#get_byte の後に正規表現でマッチする既存コードが文字の途中からのマッチを nil にする変更で壊れたため、後方互換の workaround としてエンコーディング UTF-8 の場合だけ文字途中からのマッチを再び許可しています。 https://github.com/ruby/strscan/pull/238
