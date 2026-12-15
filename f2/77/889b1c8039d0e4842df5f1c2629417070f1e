@@ -1,0 +1,1 @@
+gems/bundled_gems の rbs のバージョンを 4.3.0 に更新し、tool/rbs_skip_tests と tool/rbs_skip_tests_windows のテストの skip リストも調整しています。 https://github.com/ruby/ruby/pull/20597
