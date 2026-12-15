@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで、親を持たないメソッドなどの ISeq では parent_iseq と local_iseq が不要なため、親を持つ ISeq の場合だけ構造体 rb_iseq_parent_link を body の直後に確保してそこに保持するようにし、親を持たない ISeq の body を 16 バイト縮小しています。
