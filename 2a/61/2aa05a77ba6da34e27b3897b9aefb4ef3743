@@ -1,0 +1,1 @@
+ファイルのトップレベルや class/module 本体の ISeq は一度しか実行されませんがその下のブロックやネストしたクラス本体、Proc、binding などから参照されている限り生き続けてしまうため、ローカル変数も script_lines も持たない祖先 ISeq への参照を弱参照にしています。GC で解放された場合は不死の空の TOP ISeq である rb_iseq_freed_root を指すようにして、parent_iseq や local_iseq をたどる処理がそのまま動くようにしています。
