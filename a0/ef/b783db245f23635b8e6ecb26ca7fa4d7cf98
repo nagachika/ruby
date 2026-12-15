@@ -1,0 +1,1 @@
+dir.rb で Dir.mkdir と Dir.rmdir の rdoc 用コメントの記法を Markdown 形式に合わせて手直ししています。 [ruby-core:126687] [Feature #22312]
