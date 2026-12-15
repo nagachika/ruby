@@ -1,0 +1,1 @@
+拡張ライブラリ strscan で StringScanner#scan_until などに String パターンを渡した場合にバイト単位の検索でマルチバイト文字の途中からマッチしてしまう不具合を修正しています。エンコーディング Shift_JIS のように2バイト目に ASCII バイトが現れうるエンコーディングで、文字の途中にマッチした場合は次の文字から検索し直すように修正しています。 https://github.com/ruby/strscan/pull/231
