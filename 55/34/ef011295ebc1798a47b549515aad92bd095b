@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで、parent_iseq と local_iseq の格納場所を後で変更できるように、読み出しに ISEQ_PARENT() と ISEQ_LOCAL() のアクセサを使うようにリファクタリングしています。
