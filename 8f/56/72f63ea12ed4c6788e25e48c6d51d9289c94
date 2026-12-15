@@ -1,0 +1,1 @@
+NEWS に --disable-ipv6 でビルドした Ruby ではホスト名解決が IPv4 アドレスのみを返し、Socket.ip_address_list に IPv6 アドレスが含まれず、IPv6 アドレスを指定する操作が Socket::ResolutionError で失敗するようになったことを追記しています。 https://github.com/ruby/ruby/pull/20760
