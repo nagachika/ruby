@@ -1,0 +1,1 @@
+標準添付ライブラリ ipaddr で内部ヘルパである IPAddr#clone_for_update に :nodoc: を付けて RDoc の出力対象から外しています。
