@@ -1,0 +1,1 @@
+ここから拡張ライブラリ psych の修正が続きます。libyaml バックエンドの Psych::Emitter で、anchor や tag、値が妥当な UTF-8 でない場合などに yaml_*_event_initialize() が失敗しても戻り値を無視して未初期化のイベントを emit していたため、不正なアドレスへのアクセスや double free が発生する可能性があった不具合を修正しています。すべての呼び出しで戻り値を確認し、失敗したら RuntimeError を発生させるようにしています。
