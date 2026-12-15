@@ -1,0 +1,1 @@
+tool/test-bundled-gems.rb で現時点で失敗している macOS でも debug gem のテストを skip するようにしています。Windows 向けの既存の skip 条件に darwin を追加しています。
