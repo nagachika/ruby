@@ -1,0 +1,1 @@
+2a612aa05a77ba6da34e27b3897b9aefb4ef3743 からの続きで、Process.warmup の時点で生きているトップレベルや class / module 本体の ISeq はその後も生き続けるとみなして、弱参照をやめて強参照に戻すようにしています。これにより以後の major GC で弱参照の holder を処理するコストがなくなります。
