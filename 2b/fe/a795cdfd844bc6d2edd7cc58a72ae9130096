@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、frozen な StringIO に対する StringIO#ungetc と StringIO#ungetbyte が位置や内部文字列を変更できていたのを、IO と同じく FrozenError を発生させるようにしています。 https://github.com/ruby/stringio/pull/268
