@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、文字列の末尾で途中で切れたマルチバイト文字に対して StringIO#getc が残りのバイトを 1 バイトずつ返していたのを、IO#getc と同じくまとめて返すようにしています。 https://github.com/ruby/stringio/pull/246
