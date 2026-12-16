@@ -1,0 +1,1 @@
+構造体 rb_class_cc_entries の call cache 配列の初期容量を callable method entry のみをキャッシュする場合は 0 個にして未使用スロットのメモリを削減しています。
