@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、StringIO#gets、StringIO#getc、StringIO#read などが返す部分文字列の両端が文字境界にある場合は VALID coderange を保持するようにし、coderange を必要とする操作で全体を再スキャンする性能低下を解消しています。 https://github.com/ruby/stringio/pull/253
