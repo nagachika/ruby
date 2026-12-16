@@ -1,0 +1,1 @@
+ISeq のバイナリフォーマットの dump/load で Symbol が static symbol と dynamic symbol のどちらとして定義されているかはプロセスごとに異なりうるため、mark bits が必要かどうかを dump 時と load 時に判断し直すようにしています。従来は mark bits がない ISeq に dynamic symbol が現れると RuntimeError になっていました。 [ruby-core:128029] [Bug #22774]
