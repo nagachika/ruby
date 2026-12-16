@@ -1,0 +1,1 @@
+文字列の hash 値の最上位 bit でエンコーディングを混ぜたかどうかを表すようにし、fstring テーブルの hash では常にエンコーディングを混ぜるようにして、fstring の coderange が書き換えられても hash 値が変わらず GC が concurrent set から削除できなくなる異常終了を防いでいます。
