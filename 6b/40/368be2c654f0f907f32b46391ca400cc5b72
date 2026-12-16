@@ -1,0 +1,1 @@
+433d029767b94c1e7d8819da6079e924a3c9aa6a からの続きで、rb_define_alloc_func() と rb_undef_alloc_func() で既存のクラスに立てる RCLASS_ALLOCATOR_DEFINED フラグを rb_obj_flags_update_atomic() で atomic に設定するようにしています。
