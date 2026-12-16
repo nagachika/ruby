@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、StringIO#each_line で 1 行ごとに読み取り可能かどうかを確認し直すようにし、ブロックの中で close や読み取れないストリームへの reopen があっても読み続けていた不具合を修正しています。 https://github.com/ruby/stringio/pull/258
