@@ -1,0 +1,1 @@
+e777ff43ade4733ab86fe672ae47628de0f616b2 の続きで、GC の mmtk 実装では String.new(capacity: 10_000) の容量がちょうど 10,000 にならないため、テストで Bug::String.cstr_noembed を使ってちょうど 10,000 バイトの非埋め込み文字列を作るようにしています。
