@@ -1,0 +1,1 @@
+Ractor.new が experimental 警告を出さないようにし、NEWS にその旨を追記しています。ただし Ractor API 自体は依然として experimental です。 [ruby-core:127911] [Feature #22732]
