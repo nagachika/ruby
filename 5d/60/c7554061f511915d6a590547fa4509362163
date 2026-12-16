@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、StringIO#gets、StringIO#each_line、StringIO#readlines で引数を変換してから読み取り可能かどうかを確認するようにし、IO と同じく閉じたストリームでも StringIO#each_line がブロックなしで Enumerator を返すようにしています。 https://github.com/ruby/stringio/pull/257
