@@ -1,0 +1,1 @@
+c1ff1efd4d54b53f476cc9ea253764ec42b399cd からの続きで、Array#pack の指示子 "p" や "P" で関連付けた文字列を Array ではなく TypedData pack/associates の dmark handler で pin するようにして GC コンパクションで移動しないようにし、文字列のフラグビットを消費する STR_FIXED_BUFFER 方式を元に戻しています。 [ruby-core:127794] [Bug #22701]
