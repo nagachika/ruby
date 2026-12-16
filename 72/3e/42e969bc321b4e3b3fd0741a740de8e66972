@@ -1,0 +1,1 @@
+433d029767b94c1e7d8819da6079e924a3c9aa6a からの続きで、freeze されていない shareable なオブジェクトへの FL_FINALIZE の設定と解除、クラスの fields オブジェクトの shape id の書き換え、コアクラスの RCLASS_SET_PRIME_CLASSEXT_WRITABLE()、既存のクラスへの RCLASS_IS_ROOT の設定を atomic に行なうようにしています。
