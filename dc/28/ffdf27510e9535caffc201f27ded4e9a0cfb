@@ -1,0 +1,1 @@
+string.c の rb_str_modify_expand() で size_t と rb_len_t の比較による -Wsign-compare の警告が出ていたのを、キャストを追加して抑止しています。
