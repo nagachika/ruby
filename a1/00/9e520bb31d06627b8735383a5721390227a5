@@ -1,0 +1,1 @@
+doc/extension.ja.rdoc で世代別 GC と Embedded TypedData の付録へのリンク切れを修正しています。 https://github.com/ruby/ruby/pull/20675
