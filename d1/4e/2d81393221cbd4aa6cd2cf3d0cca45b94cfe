@@ -1,0 +1,1 @@
+433d029767b94c1e7d8819da6079e924a3c9aa6a からの続きで、モジュールの include 時に rb_class_set_initialized() で立てる RCLASS_IS_INITIALIZED フラグを rb_obj_flags_update_atomic() で atomic に設定し、他の Ractor の freeze と競合して FL_FREEZE が失われる可能性をなくしています。
