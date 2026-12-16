@@ -1,0 +1,1 @@
+ZJIT の x64 バックエンドのテスト用ヘルパー split_binop_disasm_lines() など disasm feature 有効時にしか存在しない CodeBlock::disasm() を呼ぶものに #[cfg(feature = "disasm")] を付け、disasm feature なしでテストをビルドしたときのコンパイルエラーを修正しています。 https://github.com/ruby/ruby/pull/20619
