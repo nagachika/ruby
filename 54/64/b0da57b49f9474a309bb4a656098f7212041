@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、StringIO#seek で whence を変換してから閉じているかどうかを確認するようにし、IO#seek と同じく閉じたストリームに不正な whence を渡すと変換のエラーが発生するようにしています。 https://github.com/ruby/stringio/pull/262
