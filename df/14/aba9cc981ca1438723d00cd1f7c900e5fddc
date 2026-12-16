@@ -1,0 +1,1 @@
+134666df1ed3ab703bfc440dfc555ef8d8d1a92d からの続きで、拡張ライブラリ openssl で DTLS-SRTP 用に OpenSSL::SSL::SSLContext#srtp_profiles= と OpenSSL::SSL::DTLSSocket#srtp_profile を追加しています。 https://github.com/ruby/openssl/issues/1169
