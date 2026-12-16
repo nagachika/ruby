@@ -1,0 +1,1 @@
+ここから拡張ライブラリ stringio の同期が続きます。まず段落モードの StringIO#gets で段落の後ろの空行を 1 つだけ含めて残りの空行を読み飛ばし、先頭の改行を読み飛ばしてから limit を適用するようにして、IO や String と同じ挙動にしています。改行だけが残っている場合は pos を終端に進めてから nil を返すようにしています。 https://github.com/ruby/stringio/pull/244
