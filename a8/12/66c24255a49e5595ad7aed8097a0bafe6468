@@ -1,0 +1,1 @@
+GC で incremental な major mark 中に既に mark 済みのオブジェクトに対して rb_gc_declare_weak_references() が呼ばれた場合に weak_references リストへ直接追加するようにして、弱参照が処理されず参照先が解放されて dangling reference になる可能性があった不具合を修正しています。
