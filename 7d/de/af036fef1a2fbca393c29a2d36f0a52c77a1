@@ -1,0 +1,1 @@
+952570237bb097bb71c11165d4a31dde762cf493 からの続きで、GC の page pool の reclaim を minor と major に分け、minor reclaim ではその GC が解放したページだけを処理するようにしています。
