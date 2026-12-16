@@ -1,0 +1,1 @@
+fd2f1dd56edf30ddeaf72618fb3e656e2339aec4 からの続きで、ZJIT の weakref オブジェクトを shareable に設定し、その処理を global GC まで延期するようにして、メイン以外の Ractor で作られた CREF への参照が Ractor 隔離に違反する不具合を修正しています。
