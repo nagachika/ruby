@@ -1,0 +1,1 @@
+ここから拡張ライブラリ openssl の修正が続きます。拡張ライブラリ openssl で OpenSSL::SSL::DTLSSocket#mtu= を追加して、DTLS のハンドシェイクメッセージを最小の 256 バイトずつに分割してしまう場合に MTU を指定できるようにしています。有効にするには OpenSSL::SSL::SSLContext#options= で OpenSSL::SSL::OP_NO_QUERY_MTU の設定も必要です。
