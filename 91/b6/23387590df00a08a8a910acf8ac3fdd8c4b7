@@ -1,0 +1,1 @@
+de8acb2c996271dba55d230bee812c0a2b1dc5be の続きで、同じ変更を含む prism がまだリリースされていないため、GitHub Actions の各 workflow で test-bundled-gems における prism のテスト失敗を一時的に許容しています。
