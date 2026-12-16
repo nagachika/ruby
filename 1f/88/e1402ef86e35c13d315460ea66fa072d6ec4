@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、StringIO#ungetc と StringIO#ungetbyte で引数の変換後にデータを取得し直して読み取り可能かどうかも確認し直すようにし、変換中に reopen されると解放済みの構造体 StringIO を使う可能性があった不具合を修正しています。 https://github.com/ruby/stringio/pull/270
