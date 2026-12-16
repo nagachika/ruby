@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで、ISeq の GC mark 用の bitmap を構造体 rb_iseq_constant_body の mark_bits から iseq_encoded の直後に配置するようにして構造体のサイズを 184 バイトから 176 バイトに、親リンク付きでは 200 バイトから 192 バイトに縮小し jemalloc のサイズクラスも下げています。なおこの配置変更が後の [Bug #22774] の原因になったみたいです。
