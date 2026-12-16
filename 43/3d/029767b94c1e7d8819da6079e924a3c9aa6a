@@ -1,0 +1,1 @@
+ここから shareable なオブジェクトのフラグ類を atomic に更新する修正が続きます。特異クラスの作成時にスーパークラスへ立てる RCLASS_HAS_SUBCLASSES フラグを class_associate_super() で rb_obj_flags_update_atomic() を使って atomic に設定し、他の Ractor の freeze と競合して FL_FREEZE が失われる可能性をなくしています。
