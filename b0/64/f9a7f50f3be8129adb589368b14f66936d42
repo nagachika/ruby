@@ -1,0 +1,1 @@
+ここから callable method table の Ractor 安全性に関する修正が続きます。Refinements 経由の検索と method_missing の検索で callable method table への検索と挿入をロックなしで行っていたため、複数の Ractor が同時にテーブルを拡張してヒープを壊す可能性があった不具合を修正し、VM ロック下で検索と挿入を行うようにしています。
