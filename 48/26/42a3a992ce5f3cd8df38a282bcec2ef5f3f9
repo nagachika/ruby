@@ -1,0 +1,1 @@
+NEWS に GC.stat や GC::Profiler の変更、Ractor の互換性に関する変更、GC チューニング用環境変数の改名などを追記しています。
