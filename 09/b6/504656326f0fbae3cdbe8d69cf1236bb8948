@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで、構造体 rb_iseq_constant_body の iseq_size、ic_size、ivc_size、icvarc_size、ci_size を flag bit と同じ 64 bit word に bit-field として詰め、収まらない場合は構造体 rb_iseq_variable の末尾に格納するようにして、YJIT+ZJIT ビルドで 200 バイトから 184 バイトに縮小しています。
