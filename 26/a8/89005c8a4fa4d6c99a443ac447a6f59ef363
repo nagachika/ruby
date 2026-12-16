@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、close 済みや書き込み専用のストリームに対する StringIO#lineno= と StringIO#set_encoding が状態を書き換えていたのを、IO と同じく IOError を発生させるようにしています。 https://github.com/ruby/stringio/pull/276
