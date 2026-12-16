@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、IO#seek と同じく StringIO#seek の whence に :SET、:CUR、:END を受け付けるようにしています。 https://github.com/ruby/stringio/pull/261
