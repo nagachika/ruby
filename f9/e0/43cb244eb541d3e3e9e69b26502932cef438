@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで、構造体 rb_iseq_constant_body の cref_binding を atomic な jit_flags の bit に移動して、ZJIT が実行時に書き換える際に他の flag をロックなしで読む別 Ractor と data race になる不具合を修正しています。
