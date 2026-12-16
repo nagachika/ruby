@@ -1,0 +1,1 @@
+134666df1ed3ab703bfc440dfc555ef8d8d1a92d からの続きで、拡張ライブラリ openssl で OpenSSL::SSL::SSLSocket に対する SSL_*() の呼び出しが callback などから再入したり別 thread から重なったりした場合に SSLError を発生させて拒否するようにしています。
