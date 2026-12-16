@@ -1,0 +1,1 @@
+ZJIT で真偽判定による条件分岐を Test と CondBranch の 2 命令から新しい終端命令 CondBranchTest の 1 命令に融合し、真偽値をレジスタに作ってから再度テストする無駄をなくしています。 https://github.com/ruby/ruby/pull/20579
