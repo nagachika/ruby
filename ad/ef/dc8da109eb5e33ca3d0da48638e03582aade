@@ -1,0 +1,1 @@
+433d029767b94c1e7d8819da6079e924a3c9aa6a からの続きで、shareable な MatchData への MATCH_BUSY フラグの設定を rb_obj_flags_update_atomic() で atomic に行なうようにしています。
