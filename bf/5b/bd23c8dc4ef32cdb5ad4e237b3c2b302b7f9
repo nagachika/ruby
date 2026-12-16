@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、StringIO#gets、StringIO#each_line、StringIO#readlines で区切り文字列がマルチバイト文字の途中でもマッチしてしまっていた不具合を修正し、文字境界でのマッチだけを受け付けるようにしています。 https://github.com/ruby/stringio/pull/249
