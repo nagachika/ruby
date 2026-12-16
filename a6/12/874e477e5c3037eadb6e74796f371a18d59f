@@ -1,0 +1,1 @@
+433d029767b94c1e7d8819da6079e924a3c9aa6a からの続きで、Ractor ローカルの GC が shareable なオブジェクトの FL_PROMOTED を設定や解除する際に rvalue_flags_update_atomic() の CAS ループで atomic に更新するようにし、他の Ractor の flags 更新と競合して更新が失われる可能性をなくしています。
