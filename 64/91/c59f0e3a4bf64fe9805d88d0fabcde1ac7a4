@@ -1,0 +1,1 @@
+NEWS に Method#source_range、UnboundMethod#source_range、Proc#source_range と Method#syntax_tree、UnboundMethod#syntax_tree、Proc#syntax_tree、Thread::Backtrace::Location#syntax_tree の追加を追記しています。
