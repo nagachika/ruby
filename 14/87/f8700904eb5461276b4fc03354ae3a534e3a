@@ -1,0 +1,1 @@
+ZJIT で Integer === x のような IsA 命令を NilClass、TrueClass、FalseClass、Integer、Float、Symbol に対して即値のタグ検査としてコンパイルするようにしています。 https://github.com/ruby/ruby/pull/20704
