@@ -1,0 +1,1 @@
+NEWS にメソッド仮引数の末尾カンマや Dir.scan、Enumerator::Lazy#tap_each、Thread::Monitor 化、C API の追加/非推奨化など、記載漏れだった項目を追記しています。
