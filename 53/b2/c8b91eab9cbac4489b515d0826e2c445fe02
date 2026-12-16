@@ -1,0 +1,1 @@
+433d029767b94c1e7d8819da6079e924a3c9aa6a からの続きで、rb_obj_freeze_inline() で FL_FREEZE と frozen shape id を atomic に設定するようにし、複数 Ractor から到達可能なクラスを freeze する際の flags への書き込みの競合を避けています。
