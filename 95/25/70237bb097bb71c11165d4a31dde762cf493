@@ -1,0 +1,1 @@
+ここから GC の page_pool_reclaim() の改善が続きます。まず完全に空いた arena を先に munmap してから残った arena の空き body を madvise するように順序を入れ替え、不要な madvise 呼び出しを避けています。
