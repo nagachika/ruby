@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで、ISeq の構造体メンバー is_entries の並びを [ TS_IVC | TS_IC | TS_ICVARC ] に変更して、IC の位置計算で icvarc_size を読まなくて済むようにしています。
