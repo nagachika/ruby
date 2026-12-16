@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで、JIT 状態を構造体 rb_iseq_constant_body から必要になったときに確保する構造体 rb_iseq_jit_data に移し、JIT コンパイルされない ISeq でも確保していた 32 バイトを削減しています。構造体 rb_iseq_constant_body は 176 バイトから 136 バイトになっています。
