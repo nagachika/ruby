@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、frozen な StringIO でも位置や行番号を変更する StringIO#getc、StringIO#read、StringIO#gets、StringIO#each_line などが動いてしまっていたのを FrozenError を発生させるようにし、状態を変更しない StringIO#eof? と StringIO#pread は引き続き使えるようにしています。 https://github.com/ruby/stringio/pull/269
