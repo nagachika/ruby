@@ -1,0 +1,1 @@
+File::Constants の rdoc 用コメントの各定数を個別の見出しに書き換えて rdoc-ref でリンクできるようにし、File::FNM_* 定数からのリンクも新しい anchor に合わせています。 https://github.com/ruby/ruby/pull/20731
