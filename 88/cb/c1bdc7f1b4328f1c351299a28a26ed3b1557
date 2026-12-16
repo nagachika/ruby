@@ -1,0 +1,1 @@
+433d029767b94c1e7d8819da6079e924a3c9aa6a からの続きで、rb_str_mark_shared_root() で shareable な文字列を公開する前に STR_SHARED_ROOT を立てておくようにし、dup の際に毎回 flags へ書き込むことによる複数 Ractor 間での競合を避けています。STR_SET_SHARED() はフラグが立っていない場合だけ書き込むようにしています。
