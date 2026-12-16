@@ -1,0 +1,1 @@
+rb_str_modify_expand() で容量が既に十分なヒープ文字列まで len + expand に realloc して String.new(capacity: 100) のように大きく確保したバッファを縮めていたので、容量が足りない場合だけ拡張するように修正しています。
