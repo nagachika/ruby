@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで、構造体 rb_iseq_constant_body の jit_flags にあった ISEQ_JIT_EP_ESCAPE_RECORDED、ISEQ_CREF_BOUND、ISEQ_CREF_REBOUND を ISeq オブジェクト自身のフラグビットに移し、構築後に書き換えられるフィールドを減らしています。cref の bind 記録時に遅延ロード中の ISeq の body をロードする必要もなくなっています。
