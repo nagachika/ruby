@@ -1,0 +1,1 @@
+GitHub Actions の macOS 版 workflow で /Library/Developer/CoreSimulator を削除すると test-bundled-gems が遅くなることがわかったため、macOS CI の SDK 削除ステップを削除して eef2121cf3e755cdf33538647d40993d296f9a04 を revert しています。
