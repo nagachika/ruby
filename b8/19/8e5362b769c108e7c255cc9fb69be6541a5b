@@ -1,0 +1,1 @@
+fd2f1dd56edf30ddeaf72618fb3e656e2339aec4 からの続きで、flonum を使わない 32-bit 環境などで Complex の初期化に使う Float の 0.0 を shareable に設定して、別 Ractor で Complex に書き込む際に WB assertion が失敗する不具合を修正しています。
