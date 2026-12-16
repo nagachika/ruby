@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、JRuby 版で位置が文字列の末尾より後ろにあるときの StringIO#readlines と StringIO#each_line の修正。ruby/ruby 側にはテストのみが同期されています。 https://github.com/ruby/stringio/pull/254
