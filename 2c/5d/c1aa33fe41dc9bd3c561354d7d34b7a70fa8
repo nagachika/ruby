@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで、構造体 rb_iseq_constant_body の iseq_size、ic_size、ivc_size、icvarc_size、ci_size の読み出しに iseq_body_iseq_size() などの accessor を、書き込みに rb_iseq_set_iseq_size() と rb_iseq_set_cache_sizes() を使うようにリファクタリングしています。
