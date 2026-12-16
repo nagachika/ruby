@@ -1,0 +1,1 @@
+433d029767b94c1e7d8819da6079e924a3c9aa6a からの続きで、shareable なオブジェクトで object_id の記録に伴う shape id の書き込みを atomic に行なうようにし、他の Ractor の flags 更新と競合して object_id が変わる可能性があった不具合を修正しています。レイアウトビットも含めた full shape id を書く RBASIC_SET_FULL_SHAPE_ID_ATOMIC() を追加しています。
