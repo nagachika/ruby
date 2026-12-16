@@ -1,0 +1,1 @@
+482642a3a992ce5f3cd8df38a282bcec2ef5f3f9 からの続きで、NEWS で GC のサイズプールが 12 になったのは 64-bit プラットフォームであることと、Ractor.select が Ractor::ClosedError を発生させるのは閉じたポートに未受信のメッセージが残っていない場合であることを明確にしています。
