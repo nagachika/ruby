@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、JRuby 版で StringIO#ungetc や StringIO#ungetbyte の不具合の修正を取り込んでいます。ruby/ruby 側にはテストのみが同期されています。 https://github.com/ruby/stringio/pull/251
