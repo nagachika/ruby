@@ -1,0 +1,1 @@
+b064f9a7f50f3be8129adb589368b14f66936d42 からの続きで、callable method table を marked id table に変更し、Ractor が存在する場合はコピーに対して挿入・削除して置き換えるようにして、GC の mark 中にバッファが解放される可能性をなくしています。
