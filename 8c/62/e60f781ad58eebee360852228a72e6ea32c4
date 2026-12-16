@@ -1,0 +1,1 @@
+String#encode で xml: :attr の後ろに改行デコレータやエンコーダが続く場合に変換エラー時の置換文字列が開き引用符の前に置かれていた不具合を修正し、rb_econv_insert_output() で失敗した transcoder 以降の最初の encoder の入力に置換文字列を挿入するようにしています。
