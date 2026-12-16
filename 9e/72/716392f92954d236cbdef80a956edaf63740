@@ -1,0 +1,1 @@
+GC::Profiler.raw_data でキーワード引数 "limit" と "since" の ID を初回呼び出し時に static 配列へ格納していたため別の Ractor が初期化途中の状態を見て "since" の ID として 0 を渡す可能性があった不具合を修正しています。rb_intern() のキャッシュを利用してキーワード配列をスタック上で組み立てるようにし GC::Profiler.configure の "max_records" も同様にしています。
