@@ -1,0 +1,1 @@
+rubyspec の StringIO#each_line の段落モードの spec を stringio 3.2.1 の挙動変更に合わせ、3.2.1 未満では段落後の改行をすべて残す旧挙動を、3.2.1 以上では改行を 2 つだけ残す新挙動を期待するようにしています。 https://github.com/ruby/stringio/pull/244
