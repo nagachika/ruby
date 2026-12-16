@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、JRuby 版の StringIO#gets、StringIO#each_line、StringIO#readlines の互換性を再確認する修正を取り込んでいます。ruby/ruby 側にはテストのみが同期されています。 https://github.com/ruby/stringio/pull/273
