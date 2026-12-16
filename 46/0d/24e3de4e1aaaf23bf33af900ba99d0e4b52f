@@ -1,0 +1,1 @@
+433d029767b94c1e7d8819da6079e924a3c9aa6a からの続きで、既に shareable なオブジェクトに対しても coderange 計算や STR_SHARED_ROOT の設定など flags への書き込みを行なっていたのを、rb_obj_set_shareable_no_assert() の冒頭で早期に return するようにして複数 Ractor 間での競合を避けています。
