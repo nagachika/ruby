@@ -1,0 +1,1 @@
+tool/sync_default_gems.rb で default gem の自動同期の際に前回同期したコミットを探す正規表現が、複数行の Co-authored-by 行と一致しなかった不具合を修正しています。
