@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、transcoder やエンコーディングのロード中に reopen される場合に備え、StringIO#write、StringIO#ungetc、StringIO#set_encoding_by_bom でロード後にデータを取得し直すようにし、解放済みの構造体 StringIO を使う可能性があった不具合を修正しています。 https://github.com/ruby/stringio/pull/275
