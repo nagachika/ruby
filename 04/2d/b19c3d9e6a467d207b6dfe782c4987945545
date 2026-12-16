@@ -1,0 +1,1 @@
+952570237bb097bb71c11165d4a31dde762cf493 からの続きで、GC の page_pool に free_count を追加して、page_pool_reclaim() で arena リスト全体を走査して空き body の合計を求めなくて済むようにしています。
