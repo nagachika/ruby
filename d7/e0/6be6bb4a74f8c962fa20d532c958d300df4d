@@ -1,0 +1,1 @@
+30a234d4d70c861aeba0a7c02fec0695c9fb0879 からの続きで、StringIO#set_encoding で frozen かどうかを変換前に確認し、エンコーディング引数の変換とロードが終わってからデータを取得するようにして、変換中に reopen されると解放済みの構造体を使う可能性があった不具合を修正しています。 https://github.com/ruby/stringio/pull/272
