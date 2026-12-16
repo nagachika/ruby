@@ -1,0 +1,1 @@
+macOS で debug gem のテストがどのように失敗するかを確認するため、043c01dae567be9908a2e539fd5579c63b0a4cfa を revert しています。
