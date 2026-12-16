@@ -1,0 +1,1 @@
+433d029767b94c1e7d8819da6079e924a3c9aa6a からの続きで、fstring として登録する既に shareable な root 文字列への RSTRING_FSTR フラグの設定を rb_obj_flags_update_atomic() で atomic に行ない、coderange の書き直しも shareable でない場合に限定しています。
