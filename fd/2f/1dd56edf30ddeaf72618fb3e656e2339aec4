@@ -1,0 +1,1 @@
+ここから Ractor 隔離関係の修正が続きます。GC で rb_gc_impl_writebarrier() に foreign なオブジェクトは shareable であることなどを検査するデバッグ用ビルドでのみ有効な assertion を追加しています。
