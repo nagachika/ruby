@@ -1,0 +1,1 @@
+MatchData#[] に LONG_MAX 付近の長さを渡すと beg + len がオーバーフローして長さが丸められず "array size too big" になっていた不具合を修正しています。
