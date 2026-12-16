@@ -1,0 +1,1 @@
+NEWS に IO::Buffer#advance、IO::Buffer#bit_count、IO::Buffer#source と IO::Buffer::MAP_ALIGNMENT の追加、および IO::Buffer::LOCKED の削除を追記しています。
