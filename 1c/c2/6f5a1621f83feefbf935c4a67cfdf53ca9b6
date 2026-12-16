@@ -1,0 +1,1 @@
+81eae48d8dd682c2d4c1fce47b4f6b238567b5de からの続きで、ISeq の JIT 呼び出し回数と payload の読み出しを集約し、拡張ライブラリ objspace では rb_jit_iseq_entry_calls() で一度だけ読んだ値を使うようにしています。rb_iseq_mark_and_move() でも jit_payload を冒頭で一度だけ読み込むようにしています。
