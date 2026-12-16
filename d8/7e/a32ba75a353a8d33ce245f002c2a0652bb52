@@ -1,0 +1,1 @@
+ZJIT のバックエンドで Not、ByteSwap、シフト、LoadSExt のオペランドや出力がスタックへ spill されたまま emit に渡されレジスタ不足時に panic する不具合を修正しています。spill された入力を scratch レジスタにロードしてから処理し出力も scratch レジスタから書き戻すようにし、メモリを直接読む LoadSExt はベースだけを scratch レジスタに下ろしています。
