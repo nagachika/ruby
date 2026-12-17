@@ -1,0 +1,1 @@
+7ddeaf036fef1a2fbca393c29a2d36f0a52c77a1 からの続きで、Ractor が動いている間も major GC や global GC のタイミングで page pool の reclaim を行なって空きページを OS に返すようにし、Ractor 終了時にも minor reclaim を行なうようにしています。
