@@ -1,0 +1,1 @@
+ZJIT で inline 化されたメソッドの中のブロックからの非局所 return も、throw ではなく inline 化されたフレームの continuation への jump にコンパイルできるようにしています。 https://github.com/ruby/ruby/pull/20708
