@@ -1,0 +1,1 @@
+String#gsub に Hash を渡す呼び出しかたで置換値の #to_s の中で Hash に default_proc が設定されると、スタック上に確保した fake string がキーとして default_proc の呼び出しに渡されて外へ漏れて操作され、異常終了する可能性があった不具合を修正しています。マッチごとに default_proc が無いことを再確認し、条件が崩れていたら本物の String をキーにする通常の経路に切り替えるようにしています。
