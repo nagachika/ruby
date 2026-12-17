@@ -1,0 +1,1 @@
+Pathname#chmod の rdoc 用コメントで、リンク切れになっていたヘルパーメソッドへの参照を削除し、例を自己完結した形に書き換えています。 https://github.com/ruby/ruby/pull/20674
