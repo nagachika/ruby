@@ -1,0 +1,1 @@
+1547030a13b1dfbd1f62fc93ca33b24da0c218ad の続きで、vm_core.h の構造体 rb_iseq_constant_body のレイアウトを確認する STATIC_ASSERT が、uint64_t が8バイト境界にアラインされる32ビットプラットフォームでパディングのために失敗してビルドできなくなっていた不具合を修正しています。 [ruby-core:128042] [Bug #22778]
