@@ -1,0 +1,1 @@
+17d57afbcfe446ab8c143a131795827e11e4f180 の続きで、test/ruby/test_iseq.rb の test_load_from_binary_dynamic_symbol_loaded_as_static_symbol で JIT が有効な場合に memsize の比較が失敗することがあったため、メソッド呼び出しの確認を memsize の比較の後ろに移動してテストを安定化しています。
