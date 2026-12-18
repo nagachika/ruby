@@ -1,0 +1,1 @@
+ここから標準添付ライブラリ uri の修正が続きます。まず URI::Generic.use_proxy? で no_proxy の IPv6 アドレスがコロンで分断されて無視されていた不具合を、エントリごとに形式で分岐して parse するようにして修正しています。 https://github.com/ruby/uri/issues/218
