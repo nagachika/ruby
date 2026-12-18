@@ -1,0 +1,1 @@
+ZJIT でメソッドの外で super を実行するとプロファイラが NULL のメソッドエントリを記録して異常終了する不具合を修正しています。メソッドエントリがない場合はプロファイルせず、NoMethodError が発生するようにしています。 [ruby-core:128009] [Bug #22760] https://github.com/ruby/ruby/pull/20835
