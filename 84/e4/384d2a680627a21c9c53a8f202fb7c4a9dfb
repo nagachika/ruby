@@ -1,0 +1,1 @@
+c780f1f838f3e38b9bf5f742f6655302839bc435 からの続きで標準添付ライブラリ fileutils の FileUtils::Entry_#descendant_directory? で File.identical? だけに頼るとファイル ID が読めない環境や存在しない親では自分自身へのコピーを拒否できなくなっていた不具合を、展開後のパスの比較を先に行い File.identical? はシンボリックリンク経由の検出に使うようにして修正しています。
