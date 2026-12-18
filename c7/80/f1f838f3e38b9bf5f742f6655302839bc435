@@ -1,0 +1,1 @@
+ここから標準添付ライブラリ fileutils の修正が続きます。まず FileUtils.remove_entry_secure で同一性チェック中の File.unlink が発生させる Errno::EISDIR がディレクトリを開けないプラットフォーム向けの rescue に捕まってパスベースの chown/chmod に進んでいた不具合を、unlink を rescue の外で行うようにして修正しています。
