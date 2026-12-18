@@ -1,0 +1,1 @@
+Ractor.make_shareable(copy: true) で Time のようなオブジェクトと共有可能な Proc を含む配列をコピーしようとすると Ractor::Error になっていた不具合を修正しています。独自のコピー処理をやめて Ractor#send と同じ courier を使うようにし、String や Array のサブクラスが親クラスに戻ったり Hash のキーが rehash されなかったりする不具合も直しています。特異クラスはコピーされなくなります。 [ruby-core:126507] [Bug #22267]
