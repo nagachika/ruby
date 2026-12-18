@@ -1,0 +1,1 @@
+他の Ractor の Ractor local GC で GC_ENTER/GC_EXIT の TracePoint が自分自身を無効化するテストで固定の 1 秒だけ待っていたため負荷の高い環境で失敗していたのを、他の Ractor で無効化されるまで待つように修正しています。
