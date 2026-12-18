@@ -1,0 +1,1 @@
+8fc578a370e43ebe7ce548f4d640908971ae757a の続きで、IO#syswrite、IO#write、IO#pwrite でも rb_str_tmp_frozen_acquire() の代わりに rb_str_no_gvl_safe_acquire() を使うようにしています。凍結した埋め込み文字列のバッファをそのまま write(2) などに渡していたため、GVL を解放している間に GC.compact が走ると slot の移動によりバッファが不正なメモリアクセスになりシステムコールが EFAULT で失敗する可能性がありました。
