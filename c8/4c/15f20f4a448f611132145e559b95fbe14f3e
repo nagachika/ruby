@@ -1,0 +1,1 @@
+387d37d72dcfe31172935ce232c8e7a1e5625e5d からの続きで拡張ライブラリ zlib で gzip ヘッダの未知フラグ 0x80 のエラーメッセージが符号拡張されて "unknown flags 0xffffff80" になっていた不具合を、flags を unsigned char にして修正しています。
