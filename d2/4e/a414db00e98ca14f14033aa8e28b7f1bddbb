@@ -1,0 +1,1 @@
+chilled string への String#[]= や String#bytesplice で deprecated 警告時のフック Warning.warn の中から同じ文字列を変更されると古い長さやポインタのまま書き込んで異常終了する可能性があった不具合を修正しています。rb_str_update() と rb_str_bytesplice() の先頭で str_modifiable() を呼ぶようにしています。
