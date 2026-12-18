@@ -1,0 +1,1 @@
+Range#step で String や Symbol の範囲に負や 0 の Integer の step を渡すと要素が途中で止まったり無限ループになったりする不具合を修正しています。Ruby 3.3 と同様に ArgumentError を発生させるようにしています。
