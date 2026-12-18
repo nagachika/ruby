@@ -1,0 +1,1 @@
+GitHub Actions の compilers workflow で GCC 15 LTO ステップの timeout を 10 分から 15 分に延ばしています。遅い runner では make test 中に 10 分の制限に達することがあったためです。
