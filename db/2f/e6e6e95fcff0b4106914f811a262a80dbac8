@@ -1,0 +1,1 @@
+ZJIT の String#setbyte のガードで使う STR_DEPENDANT_MASK を Rust 側で組み立て直していたのをやめ、定義を internal/string.h へ移して bindgen 経由で C 側の定義をそのまま使うようにリファクタリングしています。 https://github.com/ruby/ruby/pull/20832
