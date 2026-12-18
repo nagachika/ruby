@@ -1,0 +1,1 @@
+387d37d72dcfe31172935ce232c8e7a1e5625e5d からの続きで拡張ライブラリ zlib の Zlib::Inflate#inflate で入力と同じ String を buffer: に渡すと入力が消えて空文字列が返っていた不具合を、入力を先に変換して同一オブジェクトなら ArgumentError を発生させるようにして修正しています。
