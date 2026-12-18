@@ -1,0 +1,1 @@
+ここから th->root_fiber 関係の整理が続きます。ルート Fiber のオブジェクトはスレッド生成時に確保されるのに th->root_fiber の設定が最初の Fiber 切り替えまで遅延していたため NULL の意味が変わってしまっていた不整合を修正し、rb_threadptr_root_fiber_setup() で設定するようにしています。
