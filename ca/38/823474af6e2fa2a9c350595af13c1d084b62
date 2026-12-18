@@ -1,0 +1,1 @@
+ZJIT で attr_writer への super 呼び出しを最適化しています。Send の場合と同様に shape ガード付きでインスタンス変数へ直接書き込むコードを生成します。 https://github.com/ruby/ruby/pull/20217
