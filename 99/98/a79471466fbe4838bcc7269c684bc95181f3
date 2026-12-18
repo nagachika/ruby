@@ -1,0 +1,1 @@
+ZJIT でインライン化された yield の前に NoEPEscape の PatchPoint を追加しています。EP が escape してブロックハンドラが Proc に置き換わった後にガードなしで直接呼び出して誤った値を読む可能性があった不具合を修正し、escape 時には side-exit するようにしています。 https://github.com/ruby/ruby/pull/20802
