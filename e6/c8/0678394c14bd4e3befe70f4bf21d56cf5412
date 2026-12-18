@@ -1,0 +1,1 @@
+ZJIT の x86_64 バックエンドで Not、ByteSwap、shift 命令の入力オペランドのコピーを不要にして、無駄な mov 命令を減らしています。 https://github.com/ruby/ruby/pull/20817
