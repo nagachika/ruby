@@ -1,0 +1,1 @@
+GitHub Actions の tarball-ubuntu workflow で debug.gem の remote コンソールのテストが Errno::EIO で失敗していたため、RUBY_DEBUG_TEST_NO_REMOTE=1 を設定してテストを skip するようにしています。
