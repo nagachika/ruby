@@ -1,0 +1,1 @@
+cb4207e7ebf5abc3566cdc241efb3398951d888f からの続きで標準添付ライブラリ resolv の Resolv::DNS::MessageEncoder で DNS メッセージを常にバイナリ文字列として組み立てるように修正しています。非 ASCII 文字を含む名前で Encoding::CompatibilityError になる不具合の修正です。 [ruby-core:113676] [Bug #19697]
