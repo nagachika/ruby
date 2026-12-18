@@ -1,0 +1,1 @@
+cb4207e7ebf5abc3566cdc241efb3398951d888f からの続きで標準添付ライブラリ resolv の UDP 応答受信でデータグラムがないのに読み込み可能と報告された場合にブロックし続ける不具合を修正しています。nonblock 受信を使い、読めるものがなければ残りの timeout で待ち直すようにしています。 https://github.com/ruby/resolv/pull/176
