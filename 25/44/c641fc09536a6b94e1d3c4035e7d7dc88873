@@ -1,0 +1,1 @@
+2789a22206ac5e7d4caeb06f9b00dc9df83a2cb0 からの続きで標準添付ライブラリ uri の URI::Generic#to_s でホストがなくパスが "//" で始まる URI を文字列化する際に空の authority の "//" を出力せず、再 parse するとパスが authority として解釈されてしまう不具合を修正しています。
