@@ -1,0 +1,1 @@
+387d37d72dcfe31172935ce232c8e7a1e5625e5d からの続きで拡張ライブラリ zlib で構造体 zstream の buf_head は Zlib::GzipReader だけが進めるという前提を RUBY_ASSERT で表明しています。
