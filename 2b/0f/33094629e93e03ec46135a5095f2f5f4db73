@@ -1,0 +1,1 @@
+ZJIT の attr_writer 呼び出し最適化で receiver の shape ガードが失敗しても side-exit するだけだったのを、再コンパイルして新しい shape に合わせたコードを生成するようにしています。 https://github.com/ruby/ruby/pull/20839
