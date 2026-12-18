@@ -1,0 +1,1 @@
+60f9f02f05ed4953585fd4eef393ca39a178f2f9 からの続きで呼び出し元がなくなった rb_threadptr_root_fiber_release() を削除しています。
