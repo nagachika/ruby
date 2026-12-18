@@ -1,0 +1,1 @@
+cb4207e7ebf5abc3566cdc241efb3398951d888f からの続きで標準添付ライブラリ resolv でリクエスト ID がすべて使用中のときに Resolv::DNS.allocate_request_id が無限ループする不具合を修正しています。ID が残っていない場合は Resolv::ResolvError を発生させるようにしています。
