@@ -1,0 +1,1 @@
+default gems 等の同期用 GitHub Actions workflow で GC の実装の mmtk の同期を有効化しています。 mmtk は実験的なのでリリース前に同期を止める必要はないという判断です。
