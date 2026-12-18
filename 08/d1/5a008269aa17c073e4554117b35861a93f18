@@ -1,0 +1,1 @@
+cb4207e7ebf5abc3566cdc241efb3398951d888f からの続きで標準添付ライブラリ resolv で名前付きクラスのない型のリソースが Resolv::DNS#getresources などで返らなかった不具合を修正しています。クラスの同一性ではなく型番号とクラス値で比較するようにしています。 https://github.com/ruby/resolv/pull/151
