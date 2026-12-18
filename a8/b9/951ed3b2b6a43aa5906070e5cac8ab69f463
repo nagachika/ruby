@@ -1,0 +1,1 @@
+Float#to_s と Marshal.dump の Float 出力のバッファサイズを <float.h> の DBL_DECIMAL_DIG などから導出するようにしています。サブノーマル数や 3 桁を超える指数も考慮し、binary64 以外の double でも桁数が足りなくなる可能性をなくしています。 https://github.com/ruby/ruby/pull/20735
