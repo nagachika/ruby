@@ -1,0 +1,1 @@
+387d37d72dcfe31172935ce232c8e7a1e5625e5d からの続きで拡張ライブラリ zlib で出力バッファ内の追加元の offset を long で保持していたのを、mswin のように rb_len_t が long より広い環境でも収まるように rb_len_t に変更しています。
