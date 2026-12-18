@@ -1,0 +1,1 @@
+cb4207e7ebf5abc3566cdc241efb3398951d888f からの続きで標準添付ライブラリ resolv の Resolv::DNS::Requester::ConnectedUDP#recv_reply で recv_nonblock の代わりに recvfrom_nonblock を使うように修正しています。JRuby で閉じたポートへの問い合わせが即座に失敗せず timeout まで待たされる不具合の修正です。
