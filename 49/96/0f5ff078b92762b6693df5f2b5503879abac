@@ -1,0 +1,1 @@
+efea191467a1bbc40721bc234aa70476df1d318b からの続きで正規表現エンジン Onigmo の警告を溜める reg_onig_warnings を TLS 上の構造体からヒープ上に確保するようにして、libruby の TLS ブロックを小さくしています。 [ruby-core:128023] [Bug #22771]
