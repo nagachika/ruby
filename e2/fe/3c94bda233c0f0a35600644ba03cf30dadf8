@@ -1,0 +1,1 @@
+c780f1f838f3e38b9bf5f742f6655302839bc435 からの続きで標準添付ライブラリ fileutils でコピー先がコピー元へのシンボリックリンク経由だと再帰コピーを拒否できず無限再帰になっていた不具合を、FileUtils::Entry_#descendant_directory? で File.identical? により実体を比較するようにして修正しています。
