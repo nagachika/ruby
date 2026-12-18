@@ -1,0 +1,1 @@
+ZJIT の function_stub_hit() で VM ロックの外で IseqCall の参照カウントを操作していたため複数 Ractor が同じスタブを踏むと競合して use-after-free や double free を起こす可能性があった不具合を修正しています。参照カウントの操作は VM ロック内でのみ行うようにしています。 https://github.com/ruby/ruby/pull/20836
