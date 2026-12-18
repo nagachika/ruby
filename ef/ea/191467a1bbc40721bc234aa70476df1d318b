@@ -1,0 +1,1 @@
+ここから libruby の Thread Local Storage 関係の修正が続きます。glibc 2.39 以降で dlopen() 後に __tls_get_addr() が DTV を malloc() や free() で更新するためシグナルハンドラからスレッドローカル変数を読むと異常終了する可能性があった不具合を修正しています。シグナルハンドラから読まれる ruby_current_ec、ruby_native_thread、ruby_nt_serial に initial-exec TLS モデルを使うようにしています。 [ruby-core:128023] [Bug #22771]
