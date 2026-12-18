@@ -1,0 +1,1 @@
+ここから static な ID 配列の遅延初期化による Ractor 間の競合の修正が続きます。GC.verify_compaction_references でキーワード引数名の ID を static 配列にキャッシュしていたため複数 Ractor から同時に呼ぶと競合する不具合を修正し、呼び出しごとにローカル配列を rb_intern() で初期化するようにしています。
