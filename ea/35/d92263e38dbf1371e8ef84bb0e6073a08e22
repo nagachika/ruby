@@ -1,0 +1,1 @@
+IO.pipe で encoding、external_encoding、internal_encoding のキーワード引数が黙って無視されていた不具合を修正しています。位置引数とキーワード引数の両方でエンコーディングを指定した場合は File.open と同様に ArgumentError を発生させます。
