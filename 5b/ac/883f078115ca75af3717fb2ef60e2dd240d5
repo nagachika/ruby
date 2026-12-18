@@ -1,0 +1,1 @@
+1a783906cde9b50a8ba08002e1e52ad45b1a528c からの続きで raise の cause: キーワードの ID を static 配列に遅延初期化していたため複数 Ractor から競合する不具合を修正しています。初期化済みの id_cause を使うようにしています。
