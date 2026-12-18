@@ -1,0 +1,1 @@
+2789a22206ac5e7d4caeb06f9b00dc9df83a2cb0 からの続きで標準添付ライブラリ uri の RFC 3986 parser で authority が不正な相対参照を "//" で始まる path-absolute として解析してしまう不具合を、相対参照の正規表現で path-absolute が "//" で始まらないようにして修正しています。
