@@ -1,0 +1,1 @@
+377599d47943793bc615cbf12a88d2772776c5fe からの続きで YJIT の invokesuper 特殊化でも super で呼び出すメソッドの self の is-a チェックを行なうようにしています。検査が必要な場合は rb_obj_is_kind_of() を呼んで失敗したら side-exit しインタプリタに TypeError を発生させるようにしています。
