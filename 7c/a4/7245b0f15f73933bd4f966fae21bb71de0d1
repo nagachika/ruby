@@ -1,0 +1,1 @@
+377599d47943793bc615cbf12a88d2772776c5fe からの続きでモジュールのメソッドから super を呼ぶ際に self の検査が甘く instance_exec で差し替えた Integer を self にして Array#first のようなクラスのメソッドを実行できてしまう不具合を修正しています。super が着地するメソッドを基準に UnboundMethod#bind と同じ規則で self が着地先のクラスの kind_of かを検査するようにしています。 [ruby-core:127562] [Bug #22562]
