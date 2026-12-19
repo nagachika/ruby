@@ -1,0 +1,1 @@
+91e713b6c4fdf5215f4283f928fa17485f3bc73d の続きで compile.c と prism_compile.c の両方に重複していた ensure の範囲除外のループを add_ensure_range() 自体に統合するリファクタリングをしています。 [ruby-core:120034] [Bug #20917]
