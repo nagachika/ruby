@@ -1,0 +1,1 @@
+377599d47943793bc615cbf12a88d2772776c5fe からの続きで ZJIT の InvokeSuper 最適化でも super の self の is-a チェックを行なうようにしています。着地先のクラスに対する IsA と GuardType を出力しガード失敗時は side-exit してインタプリタに TypeError を発生させるようにしています。
