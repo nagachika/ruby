@@ -1,0 +1,1 @@
+377599d47943793bc615cbf12a88d2772776c5fe からの続きで C で書かれたメソッドが super するための rb_call_super() でも self の is-a チェックを行なうようにしています。refinement で可視性だけを変えたメソッド経由でも Integer を self にして Array#hash を実行できてしまう不具合を修正しています。 [ruby-core:127562] [Bug #22562]
