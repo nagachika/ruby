@@ -1,0 +1,1 @@
+正規表現リテラルの名前付きキャプチャをローカル変数に代入する際に名前の intern で GC が起きると、走査中の Regexp が名前テーブルごと解放されて use-after-free になる可能性があった不具合を修正しています。parse.y と ruby_parser.c の両方で onig_foreach_name() の後に RB_GC_GUARD() を置いて走査が終わるまで Regexp を生存させるようにしています。
