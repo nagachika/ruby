@@ -1,0 +1,1 @@
+ZJIT の likely_a() でプロファイルが多相の場合に単一の代表型が得られず本来可能な特殊化が行なわれなかったのをすべての型の union が対象の型の部分型であれば likely とみなすようにしています。megamorphic な場合は従来どおり特殊化しません。 https://github.com/ruby/ruby/pull/20810
