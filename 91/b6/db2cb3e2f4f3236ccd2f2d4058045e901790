@@ -1,0 +1,1 @@
+rubygems と bundler に vendoring している uri、net-http、fileutils のバージョンをそれぞれ 1.1.4、0.11.1、1.8.2 に更新しています。
