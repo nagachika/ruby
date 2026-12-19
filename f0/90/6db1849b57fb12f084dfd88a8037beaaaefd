@@ -1,0 +1,1 @@
+GitHub Actions の各 workflows で bundled gems のテストにおける prism の失敗許容をやめ prism のテストが失敗したら CI が失敗するようにし gems/bundled_gems の prism のテスト用の commit hash の指定を更新しています。
