@@ -1,0 +1,1 @@
+ここから super の is-a チェックのシリーズが続きます。まずは UnboundMethod#bind で refinement のメソッドを bind できる receiver の規則をテストで固定しています。クラスを refine したメソッドはそのクラスとサブクラスのインスタンスにだけ bind できモジュールを refine したメソッドは任意のオブジェクトに bind できることを確認するテストを追加しています。
