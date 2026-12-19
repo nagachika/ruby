@@ -1,0 +1,1 @@
+ZJIT で Send 命令を特殊化する type_specialize() をメソッドの種類ごとに type_specialize_iseq()、type_specialize_bmethod()、type_specialize_ivar()、type_specialize_attrset()、type_specialize_optimized()、type_specialize_cfunc() に分割し共通部分を type_specialize_send() に集約するようにリファクタリングしています。 https://github.com/ruby/ruby/pull/20850
