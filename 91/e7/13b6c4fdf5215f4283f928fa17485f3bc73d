@@ -1,0 +1,1 @@
+複数の ensure を break や next、redo で一度に抜けるときに展開される ensure 本体のコピーの中で起きたジャンプを外側の ensure が捕まえて、その本体を二度実行してしまう不具合を修正しています。コピーの範囲を今回展開したすべての ensure の範囲から除外するように compile.c と prism_compile.c の両方を修正しています。 [ruby-core:120034] [Bug #20917]
