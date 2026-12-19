@@ -1,0 +1,1 @@
+a0bf967b1f1a0f6925d72f602b38cf824d3534eb からの続きで String#bitwise_and! などの破壊的ビット演算で receiver が chilled string のときに警告を出している最中のフック Warning.warn の中から引数の文字列が短くされると、長さチェックを通過した後なので範囲外読み込みになる可能性があった不具合を修正しています。rb_str_modify() を引数の長さチェックより前に行なうようにしています。
