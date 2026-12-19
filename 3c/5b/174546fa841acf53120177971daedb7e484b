@@ -1,0 +1,1 @@
+モジュール内で Object のメソッドを alias_method する際に新しいエントリに defined_class が設定されてしまい include 先のクラスに対する refinement でメソッドキャッシュの扱いが壊れる不具合を修正しています。モジュールの場合は owner をモジュール自身にして defined_class を設定しないようにしています。
