@@ -1,0 +1,1 @@
+rubygems で Gem::RequestSet::GemDependencyAPI#gem の余分な空白を詰める書式の修正だけを取り込んでいます。gem dependencies の対象から除外された git gem を clone しない修正自体は既に入っていたみたいです。
