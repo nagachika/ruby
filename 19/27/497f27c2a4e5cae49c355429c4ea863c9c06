@@ -1,0 +1,1 @@
+prism で shareable_constant_value が有効な定数代入のハッシュリテラルで **h の後のペアのような2つ目以降のチャンクがあると、ペアが receiver より前に積まれて core#hash_merge_bang_ptr などがハッシュ自身に送られ NoMethodError になっていた不具合を修正しています。prism_compile.c の pm_compile_hash_elements() で shareable constant の場合もペアを anchor にコンパイルするようにしています。
