@@ -1,0 +1,1 @@
+69c074329a54de7f931751191975da424fdfd660 の続きで tool/sync_default_gems.rb でコミットメッセージ内の上流コミットハッシュの URL 化と Upstream-commit トレーラーで食い違っていた省略長を定数 MESSAGE_ABBREVIATION_LENGTH で 12 桁に揃えています。
