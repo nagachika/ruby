@@ -1,0 +1,1 @@
+prism を使う eval や Binding#eval でファイル名に NUL バイトが含まれていても ArgumentError にならず、後で caller や Exception#backtrace が ArgumentError を起こしたり警告でファイル名が切れたりしていた不具合を修正しています。pm_eval_make_iseq() で parse.y と同じくソースのエンコーディングの次にファイル名を検査するようにしています。
