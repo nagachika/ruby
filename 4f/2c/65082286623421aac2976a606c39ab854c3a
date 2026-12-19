@@ -1,0 +1,1 @@
+parse.y でブロックや lambda、ensure 節をまたいだ retry が外側の rescue に到達できないのに受理されていた不具合を修正しています。retry if false のような死んだコードも含めて、retry と rescue の間にあるブロックの数を追跡して到達できない retry を構文エラーにするようにしています。 [ruby-core:128006] [Bug #22757]
