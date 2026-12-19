@@ -1,0 +1,1 @@
+昨日に続いて chilled string の警告フック関係の修正です。chilled string の deprecated 警告時のフック Warning.warn の中で文字列を書き換えるテストで使われていたプロセス起動の書き方を、tool/lib/core_assertions.rb に追加したテストヘルパー with_chilled_string_warning を使う形に置き換えています。
