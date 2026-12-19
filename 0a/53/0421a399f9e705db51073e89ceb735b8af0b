@@ -1,0 +1,1 @@
+GitHub Actions の dependabot_automerge.yml を削除して Dependabot の PR の自動マージを停止しています。リポジトリのシークレットを使って実行されるアクションの更新も含めマージ前に人間が確認するようにするためです。
