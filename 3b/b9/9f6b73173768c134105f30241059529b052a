@@ -1,0 +1,1 @@
+ZJIT の HIR を可視化する tool/zjit_iongraph.rb で HIR の JSON を HTML に埋め込む際に < を \u003c にエスケープし String#sub! のブロック形式を使うようにして </script> や後方参照で埋め込みが壊れる不具合を修正しています。tool/zjit_iongraph.html も上流 iongraph の新しい版で再生成しています。 https://github.com/ruby/ruby/pull/20897
